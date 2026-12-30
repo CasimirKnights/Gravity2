@@ -1,0 +1,257 @@
+{
+  "version": "Lean (version 4.29.0-rc8, arm64-apple-darwin24.6.0, commit 513160ea59dfd60defec325636bbc5215a8a6e7e, Release)",
+  "toolchain": "leanprover/lean4:v4.29.0-rc8",
+  "project_modules": 121,
+  "project_results_sha256": "2dba750a4e2ad4ab5f15c46f3409655c08a0d659a6397344d92ee7eb6acd2851",
+  "audit": {
+    "FrameAudit.lean": {
+      "command": [
+        "lean",
+        "-t2",
+        "-DautoImplicit=false",
+        "FrameAudit.lean"
+      ],
+      "sha256": "e4cb33362f352cb0ebe955918c7bfd3aeabbd4c4940336783cbb41342a405e56",
+      "dependencies": {
+        "Frame.shift": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Frame.congruence": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Frame.wick": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Frame.extend_cubic": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Frame.cubic_smul": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Frame.integer_certificate": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Frame.no_real": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "BoundaryAudit.lean": {
+      "command": [
+        "lean",
+        "-t2",
+        "-DautoImplicit=false",
+        "BoundaryAudit.lean"
+      ],
+      "sha256": "6a6cc2fedddcd26b612643737defc2ea273396bb8ae8fbca42da3010465909ac",
+      "dependencies": {
+        "filled_continuous": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "filled_endpoints": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "filled_nonsingular": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "wall_and_interior": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "regular_metric": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "signed_family": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "null_normal_full_rank": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ordinary_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "stress_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "causal_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "reciprocal_product": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ratio_limit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ClockAudit.lean": {
+      "command": [
+        "lean",
+        "-t2",
+        "-DautoImplicit=false",
+        "ClockAudit.lean"
+      ],
+      "sha256": "2913629f897d6653eb62207dd5e73959b95714bb83224707910da369e81e0d68",
+      "dependencies": {
+        "Clock.along_orbit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Clock.fixed_unique": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Clock.escape_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Clock.clock_below": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Clock.clock_above": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Clock.det_pos": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Clock.det_limit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Clock.step_pos": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Clock.step_continuous": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Clock.comparison": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Clock.supercritical": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Clock.fixed_point": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Clock.diverges": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Clock.shrinks": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Clock.converges": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Clock.subcritical": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Clock.finite_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "BoxAudit.lean": {
+      "command": [
+        "lean",
+        "-t2",
+        "-DautoImplicit=false",
+        "BoxAudit.lean"
+      ],
+      "sha256": "a0f481e5e7928f660a07b5588e44cefae6c14a84355586469cc78efb087e692d",
+      "dependencies": {
+        "Box.trace_square": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Box.trace_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Box.initial_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Box.box_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Box.contraction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  }
+}

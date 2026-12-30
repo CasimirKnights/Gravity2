@@ -1,0 +1,721 @@
+{
+  "dpi": 108,
+  "matplotlib": "3.9.4",
+  "numpy": "2.0.2",
+  "documents": {
+    "a_sphere_doubling": {
+      "pages": [
+        14,
+        14
+      ],
+      "layout_text_identical": true,
+      "words_identical": true,
+      "differing_pixels_by_page": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dimensions_height_width": [
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ]
+      ],
+      "pixel_match": true,
+      "figure_order": [
+        "sphere_tears",
+        "one_in_eight",
+        "sign_table",
+        "left_and_right",
+        "which_counts_attract",
+        "stasis_horizon_xi_sixth",
+        "three_cell_ignition_fez",
+        "tech_tree_fez"
+      ],
+      "warnings": [
+        "Package epstopdf Warning: Shell escape feature is not enabled.",
+        "LaTeX Warning: Marginpar on page 5 moved.",
+        "LaTeX Warning: Marginpar on page 7 moved.",
+        "LaTeX Warning: Marginpar on page 7 moved.",
+        "LaTeX Warning: `h' float specifier changed to `ht'.",
+        "LaTeX Warning: `h' float specifier changed to `ht'."
+      ],
+      "underfull": 2
+    },
+    "the_dark_cell": {
+      "pages": [
+        11,
+        11
+      ],
+      "layout_text_identical": true,
+      "words_identical": true,
+      "differing_pixels_by_page": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dimensions_height_width": [
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ],
+        [
+          [
+            1188,
+            918
+          ],
+          [
+            1188,
+            918
+          ]
+        ]
+      ],
+      "pixel_match": true,
+      "figure_order": [
+        "cube_three_spheres_cell",
+        "dark_cell_four_proofs_fez",
+        "simons_observatory_and_impulse",
+        "hypothesis_network_ledger"
+      ],
+      "warnings": [
+        "Package epstopdf Warning: Shell escape feature is not enabled.",
+        "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+        "Package hyperref Warning: Token not allowed in a PDF string (Unicode):"
+      ],
+      "underfull": 2
+    }
+  },
+  "generators": {
+    "paper_figures_sphere_doubling.py": {
+      "inputs": [],
+      "generated": [
+        "left_and_right.pdf",
+        "one_in_eight.pdf",
+        "sign_table.pdf",
+        "sphere_tears.pdf",
+        "which_counts_attract.pdf"
+      ],
+      "matplotlib": "3.10.8",
+      "errors_reported": [
+        "|qx|^2 = |q|^2|x|^2 + 2<d,[b,c*,a*]> on 400 random pairs of sedenions: worst relative error 7.6e-16",
+        "the split 4 : 8 : 4 at 1 - delta, 1, 1 + delta on 900 unit sedenions: worst error 2.7e-15"
+      ]
+    },
+    "ym160_paper_figures_parts_two_and_three.py": {
+      "inputs": [
+        "ym156_stasis_horizon_xi_sixth_evaporation_and_chip_experiment_results.json",
+        "ym158_unification_capstone_instant_verifier_results.json",
+        "ym159_live_ibm_fez_capstone4_results.json",
+        "ym153_hardened_ibm_live_rank_1_results.json",
+        "ym153_hardened_ibm_live_rank_2_results.json"
+      ],
+      "generated": [
+        "stasis_horizon_xi_sixth.pdf",
+        "tech_tree_fez.pdf",
+        "three_cell_ignition_fez.pdf"
+      ],
+      "matplotlib": "3.9.4",
+      "errors_reported": []
+    },
+    "ym164_dark_cell_companion_figures.py": {
+      "inputs": [
+        "ym156_stasis_horizon_xi_sixth_evaporation_and_chip_experiment_results.json",
+        "ym159_live_ibm_fez_capstone4_results.json",
+        "ym153_hardened_ibm_live_rank_2_results.json"
+      ],
+      "generated": [
+        "cube_three_spheres_cell.pdf",
+        "dark_cell_four_proofs_fez.pdf",
+        "hypothesis_network_ledger.pdf",
+        "simons_observatory_and_impulse.pdf"
+      ],
+      "matplotlib": "3.9.4",
+      "errors_reported": []
+    }
+  },
+  "figures": {
+    "sphere_tears": {
+      "pages": [
+        1,
+        1
+      ],
+      "layout_text_identical": false,
+      "words_identical": true,
+      "differing_pixels_by_page": [
+        null
+      ],
+      "dimensions_height_width": [
+        [
+          [
+            289,
+            596
+          ],
+          [
+            291,
+            596
+          ]
+        ]
+      ],
+      "pixel_match": false,
+      "clipped_path_and_size_pairs": 30,
+      "max_path_error_points": 0.0,
+      "marker_count": 36,
+      "max_marker_error_points": 0.0,
+      "distinct_marker_centers": 30
+    },
+    "one_in_eight": {
+      "pages": [
+        1,
+        1
+      ],
+      "layout_text_identical": true,
+      "words_identical": true,
+      "differing_pixels_by_page": [
+        null
+      ],
+      "dimensions_height_width": [
+        [
+          [
+            262,
+            511
+          ],
+          [
+            263,
+            511
+          ]
+        ]
+      ],
+      "pixel_match": false,
+      "clipped_path_and_size_pairs": 38,
+      "max_path_error_points": 0.0,
+      "marker_count": 1120,
+      "max_marker_error_points": 0.0
+    },
+    "sign_table": {
+      "pages": [
+        1,
+        1
+      ],
+      "layout_text_identical": true,
+      "words_identical": true,
+      "differing_pixels_by_page": [
+        null
+      ],
+      "dimensions_height_width": [
+        [
+          [
+            426,
+            435
+          ],
+          [
+            428,
+            435
+          ]
+        ]
+      ],
+      "pixel_match": false,
+      "identical_embedded_images": 1
+    },
+    "left_and_right": {
+      "pages": [
+        1,
+        1
+      ],
+      "layout_text_identical": true,
+      "words_identical": true,
+      "differing_pixels_by_page": [
+        null
+      ],
+      "dimensions_height_width": [
+        [
+          [
+            172,
+            559
+          ],
+          [
+            174,
+            559
+          ]
+        ]
+      ],
+      "pixel_match": false,
+      "identical_embedded_images": 4
+    },
+    "which_counts_attract": {
+      "pages": [
+        1,
+        1
+      ],
+      "layout_text_identical": true,
+      "words_identical": true,
+      "differing_pixels_by_page": [
+        null
+      ],
+      "dimensions_height_width": [
+        [
+          [
+            288,
+            491
+          ],
+          [
+            289,
+            493
+          ]
+        ]
+      ],
+      "pixel_match": false,
+      "clipped_path_and_size_pairs": 197,
+      "max_path_error_points": 0.0,
+      "marker_count": 0,
+      "max_marker_error_points": null
+    },
+    "stasis_horizon_xi_sixth": {
+      "pages": [
+        1,
+        1
+      ],
+      "layout_text_identical": true,
+      "words_identical": true,
+      "differing_pixels_by_page": [
+        0
+      ],
+      "dimensions_height_width": [
+        [
+          [
+            278,
+            478
+          ],
+          [
+            278,
+            478
+          ]
+        ]
+      ],
+      "pixel_match": true
+    },
+    "three_cell_ignition_fez": {
+      "pages": [
+        1,
+        1
+      ],
+      "layout_text_identical": true,
+      "words_identical": true,
+      "differing_pixels_by_page": [
+        0
+      ],
+      "dimensions_height_width": [
+        [
+          [
+            261,
+            523
+          ],
+          [
+            261,
+            523
+          ]
+        ]
+      ],
+      "pixel_match": true
+    },
+    "tech_tree_fez": {
+      "pages": [
+        1,
+        1
+      ],
+      "layout_text_identical": true,
+      "words_identical": true,
+      "differing_pixels_by_page": [
+        0
+      ],
+      "dimensions_height_width": [
+        [
+          [
+            262,
+            590
+          ],
+          [
+            262,
+            590
+          ]
+        ]
+      ],
+      "pixel_match": true
+    },
+    "cube_three_spheres_cell": {
+      "pages": [
+        1,
+        1
+      ],
+      "layout_text_identical": true,
+      "words_identical": true,
+      "differing_pixels_by_page": [
+        0
+      ],
+      "dimensions_height_width": [
+        [
+          [
+            260,
+            490
+          ],
+          [
+            260,
+            490
+          ]
+        ]
+      ],
+      "pixel_match": true
+    },
+    "dark_cell_four_proofs_fez": {
+      "pages": [
+        1,
+        1
+      ],
+      "layout_text_identical": true,
+      "words_identical": true,
+      "differing_pixels_by_page": [
+        0
+      ],
+      "dimensions_height_width": [
+        [
+          [
+            428,
+            547
+          ],
+          [
+            428,
+            547
+          ]
+        ]
+      ],
+      "pixel_match": true
+    },
+    "simons_observatory_and_impulse": {
+      "pages": [
+        1,
+        1
+      ],
+      "layout_text_identical": true,
+      "words_identical": true,
+      "differing_pixels_by_page": [
+        0
+      ],
+      "dimensions_height_width": [
+        [
+          [
+            289,
+            525
+          ],
+          [
+            289,
+            525
+          ]
+        ]
+      ],
+      "pixel_match": true
+    },
+    "hypothesis_network_ledger": {
+      "pages": [
+        1,
+        1
+      ],
+      "layout_text_identical": true,
+      "words_identical": true,
+      "differing_pixels_by_page": [
+        0
+      ],
+      "dimensions_height_width": [
+        [
+          [
+            256,
+            640
+          ],
+          [
+            256,
+            640
+          ]
+        ]
+      ],
+      "pixel_match": true
+    }
+  },
+  "inputs_sha256": {
+    "gravity_2/a_sphere_doubling.tex": "213a69649eb2459f34202772cff65814ec6c249ac944c9da3e1e8f7b77aea29b",
+    "gravity_2/a_sphere_doubling.pdf": "de4c0c22a0dddef5d798a86fe9e230447e705562bdcfb88b008baa912b9fbf1f",
+    "gravity_2/the_dark_cell.tex": "5aec07324a1200a65bb12052fbf355433c7886bfddf1d4801b2e033f1bd3b745",
+    "gravity_2/the_dark_cell.pdf": "76b5e2ae29e6fe221790b8d9a0036e34215cce9e5ee05b24aafd10e4b3b61755",
+    "python_algos/sedenion_sm/generations_going_up.py": "02f2cd510d49f092ad55d4dfa3d0385c87bbf0cd5bcde05c22d3ee5490ac0d57",
+    "python_algos/sedenion_sm/cd_core.py": "dea74dbc352628f23934fe81419a4f595c641537fa902654244e9d9e43ac0b2e",
+    "python_algos/sedenion_sm/sphere_tear_and_the_machine.py": "858e5485f517961fcd1bd87946d93a8a91aa737b2cd2c7ea6d887413deb6ada4",
+    "python_algos/sedenion_sm/paper_figures_sphere_doubling.py": "07feb46d4c77a3eddb932619ce868ea91850ad01ba4ef1b2d004a627c4b4b8c2",
+    "python_algos/door1_horizon/ym160_paper_figures_parts_two_and_three.py": "53ea549ac4631ad5b7a0cd79b2e46060bcdb432b3a7f619b59b66dbe4a7959fb",
+    "ym_closure_20261213/ym156_stasis_horizon_xi_sixth_evaporation_and_chip_experiment_results.json": "1444f6f16c098124521c44f00c2bb3baddb46e040a4ea1242734f53cfb20fe0b",
+    "ym_closure_20261213/ym158_unification_capstone_instant_verifier_results.json": "ef8b2f604da4045158cb67878972ac88b5df3906764d970ff6684d2c3cd14a21",
+    "ym_closure_20261213/ym159_live_ibm_fez_capstone4_results.json": "ed2048a32bc52449f07029d4ef7e3bd7d371d1377e5a74d0e14332282c33b46d",
+    "ym_closure_20261213/ym153_hardened_ibm_live_rank_1_results.json": "5718b9150491488e416d19b41d6d42f09eefec1eb48954d305c4f7245e2eaaf5",
+    "ym_closure_20261213/ym153_hardened_ibm_live_rank_2_results.json": "9c3204af84aa3a4de08ffffce4cb7b81aca2aeda59cb43902510048207ce8a5b",
+    "python_algos/door1_horizon/ym164_dark_cell_companion_figures.py": "54a1ca2727299a59022ca5432b24bdd219533cc0b7357b5877c140946a92f6ae",
+    "gravity_2/figures/sphere_tears.pdf": "976205a5d9d0eb067b3ee3b4de9c8a9897fd6f94f9936d6fa03e5ac53319e1a9",
+    "gravity_2/figures/one_in_eight.pdf": "cb2827c5d4f4804ef4bc19de8141c5a64bdaf6366ada40147438ca05b9287b09",
+    "gravity_2/figures/sign_table.pdf": "b77caf7daa5ac53721a9946a133d970ce6a9b0e72068f3fea416e4a2f2f043f7",
+    "gravity_2/figures/left_and_right.pdf": "7f4a5bd5e6916944e969a2803ced2de982841334ab1e56d60c248d4712643442",
+    "gravity_2/figures/which_counts_attract.pdf": "48d32bd9eed576587c447002fb14359d3da173d6fd700311add52022f0c91383",
+    "gravity_2/figures/stasis_horizon_xi_sixth.pdf": "d9aadf69791a26d0caf3211f3fd5b8424d32ca08663ca25e70efbea79ed8fb4e",
+    "gravity_2/figures/three_cell_ignition_fez.pdf": "13a7a9393cda44347e5626ce965cf67f642675512d6e41e289d2a4d12236d10d",
+    "gravity_2/figures/tech_tree_fez.pdf": "ac6b543c3638c3291101d79162795b16f15def7898d65a037fb1cb6af286f3e4",
+    "gravity_2/figures/cube_three_spheres_cell.pdf": "7b1809f8032bc3c44d052945880fc3a27abb99ebc80a40237d38c356b5f712b9",
+    "gravity_2/figures/dark_cell_four_proofs_fez.pdf": "4f5cde7067677f52c7225bf2c287753e74c3b40df8034958f486c1389e63fcef",
+    "gravity_2/figures/simons_observatory_and_impulse.pdf": "7b3ad40c1a87802678f1e10efd55197c22008780e71a83323258e32a453d2fe6",
+    "gravity_2/figures/hypothesis_network_ledger.pdf": "33eb3fd6e6c58022c9377e9cd41ac2d1479e96ba088181eb72d8008fbd0668de"
+  }
+}

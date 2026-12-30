@@ -1,0 +1,4780 @@
+{
+  "versions": [
+    "3.12.12",
+    "2.4.6",
+    "1.18.1"
+  ],
+  "graph": {
+    "vertices": 721,
+    "edges": 4440
+  },
+  "run_test_4a_cutoff_universality": {
+    "runtime_seconds": 4.093,
+    "t184_p3_sqlite_audit": {
+      "N_2loop_n3_xi_sixth_all_h1_to_8_span": [
+        0.602101,
+        1.953701
+      ],
+      "N_2loop_n3_xi_sixth_h8_span": [
+        0.618116,
+        1.953701
+      ],
+      "ad_hoc_cutoff_mismatch_sign_flip_window_N_over_48": [
+        0.012544,
+        0.040702
+      ],
+      "ad_hoc_cutoff_mismatch_sign_flip_pct": [
+        1.254,
+        4.07
+      ]
+    },
+    "rung64_commutant_and_proper_time_universality_theorem": {
+      "rung64_bundle_proof": {
+        "rung64_real_dimension": 64,
+        "factorization": "R^64 ~= C^2_Lorentz (x) C^16_sedenion (3 Rung-256 right-cosets = 48 Weyl states)",
+        "n_lorentz_generators": 6,
+        "n_sm_gauge_generators": 12,
+        "sm_generator_gram_rank": 12,
+        "max_commutator_norm_C32": 0.0,
+        "max_commutator_norm_R64": 0.0,
+        "sum_Y_exact": 0,
+        "sum_Y3_exact": 0,
+        "tr_su3_sq_Y": 0.0,
+        "tr_su2_sq_Y": -2.7755575615628914e-17
+      },
+      "one_loop_weights_at_xi_sixth": {
+        "48_Weyl_fermions": 48.000000000000014,
+        "12_SM_vectors_plus_ghosts": -48.000000000000014,
+        "32_conformal_scalars_xi_sixth": 0.0,
+        "net_1loop_sum": 0.0
+      },
+      "universal_proper_time_moments_5_profiles": {
+        "sharp_step_theta_x_ge_1": {
+          "M2_moment": 1.0,
+          "Lambda_F_sq_over_Lambda_V_sq": 1.0,
+          "mismatch_pct": 0.0
+        },
+        "schwinger_exp_m1_over_x": {
+          "M2_moment": 1.0,
+          "Lambda_F_sq_over_Lambda_V_sq": 1.0,
+          "mismatch_pct": 0.0
+        },
+        "gaussian_1_m_exp_mx2": {
+          "M2_moment": 1.7724538409,
+          "Lambda_F_sq_over_Lambda_V_sq": 1.0,
+          "mismatch_pct": 0.0
+        },
+        "rational_x2_over_1px2": {
+          "M2_moment": 1.5707963168,
+          "Lambda_F_sq_over_Lambda_V_sq": 1.0,
+          "mismatch_pct": 0.0
+        },
+        "pauli_villars_double_sub": {
+          "M2_moment": 1.3862943511,
+          "Lambda_F_sq_over_Lambda_V_sq": 1.0,
+          "mismatch_pct": 0.0
+        }
+      },
+      "exact_species_cutoff_mismatch_pct": 0.0,
+      "strictly_below_1p255pct_T184_threshold": true
+    },
+    "discrete_cochain_and_h4_quasicrystal_verification": {
+      "periodic_4d_cochain_complex": {
+        "d_squared_zero_max_err": 4.77e-16,
+        "Delta_p_minus_khat2_max_err": 3.55e-15,
+        "D_KD_squared_minus_khat2_I16_max_err": 3.55e-15,
+        "W0_scalar_0cochain": 0.154933390231,
+        "W0_vector_1cochain": 0.154933390231,
+        "W0_Kahler_Dirac_fermion_all_16_cochains": 0.154933390231,
+        "Lambda_F2_over_Lambda_V2_cochain_exact": 1.0,
+        "cochain_cutoff_mismatch_pct": 0.0,
+        "contrast_naive_symmetric_diff_W0_per_doubler": 0.038733347558,
+        "contrast_naive_Lambda_F2_over_Lambda_V2": 0.25,
+        "finite_a_4torus_curved_DEC_Hodge_duality_err_p04_p13": [
+          0.0,
+          1.78e-09
+        ],
+        "finite_a_4torus_d2_lndet_per_degree_p0_to_4": [
+          0.00083746,
+          0.02315523,
+          0.04463553,
+          0.02315522,
+          0.00083746
+        ]
+      },
+      "single_721site_E8_to_H4_quasicrystal_complex": {
+        "kahler_dirac_2skeleton_dim": 14281,
+        "d1_d0_exact_nilpotency_norm": 1.2129427524375329e-14,
+        "D_KD_squared_minus_Hodge_block_diag_norm": 9.65e-14,
+        "XV_orthonormal_1form_match_err": 2.07e-16,
+        "W0_scalar_vs_KD_0form_H4": [
+          0.3763612313,
+          0.3763612313
+        ],
+        "W0_vector_1form_vs_KD_1form_H4": [
+          0.1522406165,
+          0.1522406165
+        ],
+        "shared_proper_time_graph_regulator_W0_tau0p05": 0.3304496153,
+        "shared_proper_time_Lambda_F2_over_Lambda_V2_H4": 1.0,
+        "shared_proper_time_mismatch_pct_H4": 0.0
+      }
+    },
+    "adversarial_unmatched_wilson_vs_chiral_overlap_audit": {
+      "periodic_4d_bz_unmatched_wilson_sweep": [
+        {
+          "r_W": 0.25,
+          "W0_Wilson_4D_BZ": 0.36826015,
+          "W0_cochain_4D_BZ": 0.15421197,
+          "effective_Lambda_F2_over_Lambda_V2": 2.388013,
+          "unmatched_mismatch_pct": 138.801,
+          "exceeds_1p26pct_T184_threshold": true,
+          "spurious_1loop_residual_48r_minus_48": 66.6246
+        },
+        {
+          "r_W": 0.5,
+          "W0_Wilson_4D_BZ": 0.20229865,
+          "W0_cochain_4D_BZ": 0.15421197,
+          "effective_Lambda_F2_over_Lambda_V2": 1.311822,
+          "unmatched_mismatch_pct": 31.182,
+          "exceeds_1p26pct_T184_threshold": true,
+          "spurious_1loop_residual_48r_minus_48": 14.9675
+        },
+        {
+          "r_W": 1.0,
+          "W0_Wilson_4D_BZ": 0.08460643,
+          "W0_cochain_4D_BZ": 0.15421197,
+          "effective_Lambda_F2_over_Lambda_V2": 0.548637,
+          "unmatched_mismatch_pct": -45.136,
+          "exceeds_1p26pct_T184_threshold": true,
+          "spurious_1loop_residual_48r_minus_48": -21.6654
+        },
+        {
+          "r_W": 1.5,
+          "W0_Wilson_4D_BZ": 0.04645417,
+          "W0_cochain_4D_BZ": 0.15421197,
+          "effective_Lambda_F2_over_Lambda_V2": 0.301236,
+          "unmatched_mismatch_pct": -69.876,
+          "exceeds_1p26pct_T184_threshold": true,
+          "spurious_1loop_residual_48r_minus_48": -33.5407
+        }
+      ],
+      "single_721site_H4_wilson_rW_sweep": [
+        {
+          "r_W": 0.5,
+          "W0_coincident_trace_H4": 0.77315423,
+          "c_TT_wave_coeff_H4": -0.09193142
+        },
+        {
+          "r_W": 1.0,
+          "W0_coincident_trace_H4": 0.35656664,
+          "c_TT_wave_coeff_H4": -0.11873674
+        },
+        {
+          "r_W": 1.5,
+          "W0_coincident_trace_H4": 0.21227072,
+          "c_TT_wave_coeff_H4": -0.13172366
+        }
+      ],
+      "H4_unmatched_wilson_W0_rel_shift_rW_0p5_to_1p5_pct": 157.3,
+      "H4_unmatched_wilson_cTT_rel_shift_rW_0p5_to_1p5_pct": 33.51,
+      "neuberger_overlap_ginsparg_wilson_identity_max_err": 0.0,
+      "shared_overlap_kernel_W0_Lambda_F2_over_Lambda_V2": 1.0,
+      "honest_conclusion": "Raw un-matched Wilson-Dirac discretization breaks chiral symmetry at O(a) via the free parameter r_W, shifting W_0 by 157.3% and c_TT by 33.5% across r_W in [0.5, 1.5] (far exceeding the 1.26%-4.07% T184(p3) sign-flip window). In contrast, on a single Rung-64 commutant bundle regulated by one shared covariant proper-time / K\u00e4hler-Dirac (D_KD^2 = (+) Delta_p, r_W = 0) or Ginsparg-Wilson overlap kernel H_W^2, r_Lambda = Lambda_F^2 / Lambda_V^2 == 1 identically (0.000% < 1.255%), locking 48 - 48 = 0."
+    }
+  },
+  "run_test_4b_k4_weyl_bach_and_horizon_stability": {
+    "runtime_seconds": 0.248,
+    "gilkey_seeley_dewitt_a4_sympy_proof": {
+      "per_species_C2_E4_R2_formulas": {
+        "real_scalar_xi": "(1/120)*C2 + (-1/360)*E4 + (1/2)*R2*xi^2 + (-1/6)*R2*xi + (1/72)*R2",
+        "weyl_fermion": "(1/40)*C2 + (-11/720)*E4",
+        "gauge_vector_plus_2_FP_ghosts": "(1/10)*C2 + (-31/180)*E4"
+      },
+      "rung16_SM_plus_8_doublets_N_S_32_N_W_48_N_V_12": {
+        "gamma_W_Weyl_squared_exact": "8/3",
+        "gamma_W_float": 2.66666667,
+        "gamma_E_Euler_Gauss_Bonnet_exact": "26/9",
+        "beta_R_Ricci_squared_at_xi_sixth_exact": "0",
+        "beta_R_Ricci_squared_at_xi_zero_exact": "4/9",
+        "starobinsky_spin0_R2_mode_decouples_identically_at_xi_sixth": true
+      }
+    },
+    "exact_sympy_bach_tensor_geometry_proof": {
+      "exterior_schwarzschild_vacuum": {
+        "Ricci_tensor_zero": true,
+        "Weyl_squared_C2_exact": "((12)*r_s^2) / (r^6)",
+        "div_Weyl_nabla_s_C_mnrs_zero": true,
+        "Bach_tensor_B_mn_identically_zero": true
+      },
+      "interior_schwarzschild_3sphere_constant_density_cap_YM156": {
+        "metric_form": "-(A - B cos(chi))^2 dt^2 + R_c^2 (d chi^2 + sin^2(chi) dOmega_2^2)",
+        "Weyl_tensor_C_abcd_identically_zero": true,
+        "Weyl_squared_C2_exact": "0",
+        "Bach_tensor_B_mn_identically_zero": true,
+        "ultrastatic_S3_Ricci_scalar": "(6) / (R_c^2)"
+      },
+      "positive_control_reissner_nordstrom": {
+        "Bach_B00_over_f_exact": "((6)*r^2*q_rn + (-6)*r*r_s*q_rn + (6)*q_rn^2) / (r^8)",
+        "non_zero_confirms_engine_fidelity": true
+      }
+    },
+    "sympy_linearized_stelle_weyl_pole_and_horizon_wall_stability": {
+      "sympy_quadratic_TT_inv_m2_sq": "32*pi*G*alpha_W",
+      "alpha_W_1loop_full_cell_log": 0.026996,
+      "horizon_wall_models_at_N_star": {
+        "Israel_thin_wall_24a2_sphere": {
+          "R_over_a": 1.381977,
+          "N_star_2deriv_GR": 1.469478,
+          "a_over_l_Pl_at_N_star": 0.976559,
+          "R_over_l_Pl_at_N_star": 1.349581,
+          "alpha_W_1loop_BZ_to_wall": 0.005463,
+          "alpha_W_1loop_propertime_to_wall": 0.013128,
+          "m2_times_l_Pl_1loop_BZ_vs_PT_vs_full": [
+            1.34936,
+            0.87045,
+            0.60702
+          ],
+          "m2_times_R_1loop_BZ_vs_PT": [
+            1.82107,
+            1.17475
+          ],
+          "m2_times_l_Pl_prompt_unsuppressed_benchmark": 0.433013,
+          "exact_bulk_Bach_shift_delta_rs_over_R": 0.0,
+          "finite_wall_jump_delta_rs_over_R_1loop_BZ_vs_PT": [
+            -0.025646,
+            -0.028553
+          ],
+          "linearized_full_BZ_Yukawa_delta_rs_over_R_1loop_PT": -0.552937,
+          "linearized_wall_jump_delta_rs_over_R_prompt_benchmark": -0.030406,
+          "linearized_full_BZ_delta_rs_over_R_prompt_benchmark": -0.918385,
+          "N_star_EW_shifted_wall_1loop_PT": 1.42752,
+          "N_star_EW_shifted_full_lin_1loop_PT": 0.65695,
+          "remains_strictly_inside_2loop_xi_sixth_band_0p602_1p954": true,
+          "quadrupole_l2_lowest_omega_sq_1loop_PT": 0.534569,
+          "quadrupole_l2_lowest_omega_sq_prompt_bench": 0.222938,
+          "radial_binding_restoring_stability": true
+        },
+        "Schwarzschild_3sphere_8a3_ball": {
+          "R_over_a": 1.240701,
+          "N_star_2deriv_GR": 1.389362,
+          "a_over_l_Pl_at_N_star": 0.949565,
+          "R_over_l_Pl_at_N_star": 1.178126,
+          "alpha_W_1loop_BZ_to_wall": 0.003642,
+          "alpha_W_1loop_propertime_to_wall": 0.011307,
+          "m2_times_l_Pl_1loop_BZ_vs_PT_vs_full": [
+            1.65262,
+            0.93793,
+            0.60702
+          ],
+          "m2_times_R_1loop_BZ_vs_PT": [
+            1.947,
+            1.105
+          ],
+          "m2_times_l_Pl_prompt_unsuppressed_benchmark": 0.433013,
+          "exact_bulk_Bach_shift_delta_rs_over_R": 0.0,
+          "finite_wall_jump_delta_rs_over_R_1loop_BZ_vs_PT": [
+            0.010002,
+            0.011837
+          ],
+          "linearized_full_BZ_Yukawa_delta_rs_over_R_1loop_PT": -0.580289,
+          "linearized_wall_jump_delta_rs_over_R_prompt_benchmark": 0.012711,
+          "linearized_full_BZ_delta_rs_over_R_prompt_benchmark": -0.96148,
+          "N_star_EW_shifted_wall_1loop_PT": 1.405808,
+          "N_star_EW_shifted_full_lin_1loop_PT": 0.58313,
+          "remains_strictly_inside_2loop_xi_sixth_band_0p602_1p954": true,
+          "quadrupole_l2_lowest_omega_sq_1loop_PT": 0.679731,
+          "quadrupole_l2_lowest_omega_sq_prompt_bench": 0.224202,
+          "radial_binding_restoring_stability": true
+        }
+      }
+    }
+  },
+  "run_test_4c_variational_vertex_relaxation": {
+    "runtime_seconds": 107.811,
+    "vacuum_tadpole_stationarity_max_err": 3.11e-09,
+    "analytic_484dof_gradient_check_rel_err": 4.65e-08,
+    "exact_hessian_schur_complement_richardson_k_to_0": {
+      "scalar": {
+        "pinned_V_over_TT": 3.353215,
+        "pinned_S_over_TT": 4.530035,
+        "variational_relaxed_V_over_TT": -0.000176,
+        "variational_relaxed_Fierz_Pauli_S_over_TT": -0.500051,
+        "variational_relaxed_TT_T_over_TT_E": 0.9998271,
+        "TT_stiffness_preservation_ratio_eff_over_pinned": 1.0,
+        "c_long_suppression_factor_on_V": 19083.4,
+        "k0p16_raw_V_over_TT_before_extrap": -0.000139,
+        "k0p16_raw_S_over_TT_before_extrap": -0.499962,
+        "Q_uu_eigenvalues_at_k0p16": [
+          51.15794,
+          51.15794,
+          51.15794,
+          121.35617
+        ]
+      },
+      "vector": {
+        "pinned_V_over_TT": 4.846573,
+        "pinned_S_over_TT": 6.76959,
+        "variational_relaxed_V_over_TT": 0.000493,
+        "variational_relaxed_Fierz_Pauli_S_over_TT": -0.49953,
+        "variational_relaxed_TT_T_over_TT_E": 1.0001785,
+        "TT_stiffness_preservation_ratio_eff_over_pinned": 1.0,
+        "c_long_suppression_factor_on_V": 9829.9,
+        "k0p16_raw_V_over_TT_before_extrap": 0.000401,
+        "k0p16_raw_S_over_TT_before_extrap": -0.500116,
+        "Q_uu_eigenvalues_at_k0p16": [
+          421.85782,
+          421.857822,
+          421.857825,
+          820.30878
+        ]
+      },
+      "fermion": {
+        "pinned_V_over_TT": 3.14387,
+        "pinned_S_over_TT": 4.215621,
+        "variational_relaxed_V_over_TT": 0.001097,
+        "variational_relaxed_Fierz_Pauli_S_over_TT": -0.498539,
+        "variational_relaxed_TT_T_over_TT_E": 0.9998555,
+        "TT_stiffness_preservation_ratio_eff_over_pinned": 1.0,
+        "c_long_suppression_factor_on_V": 2867.0,
+        "k0p16_raw_V_over_TT_before_extrap": 0.000871,
+        "k0p16_raw_S_over_TT_before_extrap": -0.498866,
+        "Q_uu_eigenvalues_at_k0p16": [
+          -855.188759,
+          -346.044598,
+          -346.044598,
+          -346.044598
+        ]
+      },
+      "rung16_SM_content": {
+        "pinned_V_over_TT": 1.183086,
+        "pinned_S_over_TT": 1.274524,
+        "variational_relaxed_V_over_TT": 0.001854,
+        "variational_relaxed_Fierz_Pauli_S_over_TT": -0.497325,
+        "variational_relaxed_TT_T_over_TT_E": 0.9994872,
+        "TT_stiffness_preservation_ratio_eff_over_pinned": 1.0,
+        "c_long_suppression_factor_on_V": 638.3,
+        "k0p16_raw_V_over_TT_before_extrap": 0.001461,
+        "k0p16_raw_S_over_TT_before_extrap": -0.497378,
+        "Q_uu_eigenvalues_at_k0p16": [
+          -10195.40018,
+          -3038.144756,
+          -3038.144725,
+          -3038.144693
+        ]
+      }
+    },
+    "direct_nonlinear_lbfgs_484dof_cold_start_finite_wave_relaxation_k0p16": {
+      "V1_transverse_diffeo": {
+        "cold_start_initial_theta_norm": 0.0,
+        "lbfgs_iterations": 61,
+        "pinned_scalar_DeltaGamma_over_V_k2": 2.744312,
+        "lbfgs_484dof_cold_start_scalar_DeltaGamma_over_V_k2": -0.0,
+        "scalar_diffeo_suppression_pinned_over_lbfgs": 14597956195.2,
+        "lbfgs_residual_over_TT_wave_stiffness": 2e-06,
+        "all_species_at_lbfgs_vertices_DeltaGamma_over_V_k2": {
+          "scalar": 0.0,
+          "vector": 0.0,
+          "fermion": 0.0,
+          "rung16_SM_content": 8e-07
+        },
+        "discovered_wave_polarization_a1_dot_e1_over_eps": -0.70711,
+        "exact_analytic_comoving_target_m1_over_sqrt2": -0.70711,
+        "discovered_wave_polarization_a1_dot_khat_over_eps": -0.0,
+        "interior_120site_600cell_spontaneous_comoving_rms_rel_err": 0.0
+      },
+      "TTE1_graviton": {
+        "cold_start_initial_theta_norm": 0.0,
+        "lbfgs_iterations": 17,
+        "pinned_scalar_DeltaGamma_over_V_k2": 2.740403,
+        "lbfgs_484dof_cold_start_scalar_DeltaGamma_over_V_k2": 2.5153423,
+        "scalar_diffeo_suppression_pinned_over_lbfgs": 1.1,
+        "lbfgs_residual_over_TT_wave_stiffness": 27320.728855,
+        "all_species_at_lbfgs_vertices_DeltaGamma_over_V_k2": {
+          "scalar": 2.5153423,
+          "vector": 23.5403098,
+          "fermion": -17.1114268,
+          "rung16_SM_content": -118.1291561
+        },
+        "discovered_wave_polarization_a1_dot_e1_over_eps": -0.0,
+        "exact_analytic_comoving_target_m1_over_sqrt2": -0.70711,
+        "discovered_wave_polarization_a1_dot_khat_over_eps": -3e-05,
+        "interior_120site_600cell_spontaneous_comoving_rms_rel_err": 1.02614
+      },
+      "TTT12_graviton": {
+        "cold_start_initial_theta_norm": 0.0,
+        "lbfgs_iterations": 30,
+        "pinned_scalar_DeltaGamma_over_V_k2": 2.740403,
+        "lbfgs_484dof_cold_start_scalar_DeltaGamma_over_V_k2": 2.5153423,
+        "scalar_diffeo_suppression_pinned_over_lbfgs": 1.1,
+        "lbfgs_residual_over_TT_wave_stiffness": 27320.728853,
+        "all_species_at_lbfgs_vertices_DeltaGamma_over_V_k2": {
+          "scalar": 2.5153423,
+          "vector": 23.5403104,
+          "fermion": -17.1114292,
+          "rung16_SM_content": -118.1292057
+        },
+        "discovered_wave_polarization_a1_dot_e1_over_eps": -0.0,
+        "exact_analytic_comoving_target_m1_over_sqrt2": -0.70711,
+        "discovered_wave_polarization_a1_dot_khat_over_eps": -3e-05,
+        "interior_120site_600cell_spontaneous_comoving_rms_rel_err": 1.02614
+      }
+    }
+  },
+  "schur_check": {
+    "scalar": {
+      "rows": [
+        {
+          "k": 0.16,
+          "pinned_coeff": [
+            -0.0004169889414633951,
+            -0.00030866448838717255,
+            -9.206717286239811e-05,
+            -9.205485416590375e-05
+          ],
+          "V": 1.2804979613703211e-08,
+          "TT": -9.206101351424717e-05,
+          "inferred_scalar": 4.602699858678429e-05,
+          "phases": {
+            "cos": {
+              "hh": [
+                50.6896995256526,
+                50.65305394500767,
+                50.58043902019211,
+                50.58043916704855
+              ],
+              "hu": [
+                [
+                  21.80310137888123,
+                  -43.60620269083993,
+                  65.40930403966652,
+                  -32.70465209068279
+                ],
+                [
+                  69.39511033342163,
+                  9.100998041286992,
+                  -13.651497099664416,
+                  6.825748508036196
+                ],
+                [
+                  1.897927339183652e-08,
+                  -1.8221054689253363e-08,
+                  -1.8215092009865827e-08,
+                  1.3951451029191326e-09
+                ],
+                [
+                  1.8952239883914962e-08,
+                  8.944804038073375e-09,
+                  1.2646716378644287e-08,
+                  2.1506626186459363e-08
+                ]
+              ],
+              "uu": [
+                [
+                  109.88237089382923,
+                  -17.152526195110696,
+                  25.72878923298212,
+                  -12.864394662236897
+                ],
+                [
+                  -17.15252619511066,
+                  135.61115998718836,
+                  -51.45757834438508,
+                  25.728789275616332
+                ],
+                [
+                  25.72878923298213,
+                  -51.45757834438504,
+                  178.49247481782987,
+                  -38.593183826821786
+                ],
+                [
+                  -12.864394662236883,
+                  25.728789275616272,
+                  -38.5931838268217,
+                  120.60269970081956
+                ]
+              ],
+              "displacement_spectrum": [
+                101.30610759666831,
+                101.30610769894925,
+                101.30610777034765,
+                240.67038233370187
+              ],
+              "schur": [
+                18.59249092327616,
+                2.196507935536829e-07,
+                50.58043902019211,
+                50.58043916704855
+              ]
+            },
+            "sin": {
+              "hh": [
+                0.4642415883389258,
+                0.5048858836211187,
+                0.5854968732453507,
+                0.5854969537623803
+              ],
+              "hu": [
+                [
+                  -0.17512982263348925,
+                  0.35025961810450706,
+                  -0.525389438405581,
+                  0.26269472926218257
+                ],
+                [
+                  -0.6916976866918465,
+                  -0.0907144564183577,
+                  0.13607166511254662,
+                  -0.06803582127280257
+                ],
+                [
+                  -3.789968093336902e-08,
+                  -1.7738796872078734e-08,
+                  -2.13417994888488e-08,
+                  -1.1732188106090972e-09
+                ],
+                [
+                  1.1883806892760792e-09,
+                  1.6563889680787342e-08,
+                  -3.5571149163665772e-09,
+                  -2.013618618692022e-08
+                ]
+              ],
+              "uu": [
+                [
+                  1.0732907034435393,
+                  -0.12703815665769916,
+                  0.19055728823824147,
+                  -0.09527865423078377
+                ],
+                [
+                  -0.12703815665769935,
+                  1.263847933671091,
+                  -0.3811145186262517,
+                  0.19055725161466408
+                ],
+                [
+                  0.1905572882382408,
+                  -0.38111451862625284,
+                  1.5814433869655846,
+                  -0.2858358856892379
+                ],
+                [
+                  -0.095278654230784,
+                  0.19055725161466408,
+                  -0.2858358856892379,
+                  1.152689565523533
+                ]
+              ],
+              "displacement_spectrum": [
+                1.0097715711936706,
+                1.0097716131843584,
+                1.009771638062341,
+                2.041956767163377
+              ],
+              "schur": [
+                0.22016451205832918,
+                2.5304758988209386e-07,
+                0.5854968732453486,
+                0.5854969537623796
+              ]
+            }
+          },
+          "hh0": [
+            51.16933434416344,
+            51.1693342399505,
+            51.169334571537114,
+            51.16933434416344
+          ],
+          "scalar_relaxed": 18.812655435334488,
+          "scalar_pinned": 51.15394111399153,
+          "scalar_Schur_subtract_full_Q0": -0.8765137100389259
+        },
+        {
+          "k": 0.32,
+          "pinned_coeff": [
+            -0.00041679086809892537,
+            -0.0003085227245559449,
+            -9.205158839011632e-05,
+            -9.205008063675319e-05
+          ],
+          "V": 2.6889868180683498e-09,
+          "TT": -9.20508345134107e-05,
+          "inferred_scalar": 4.599725221521902e-05,
+          "phases": {
+            "cos": {
+              "hh": [
+                49.289337174492005,
+                49.145835122651285,
+                48.8693576591723,
+                48.869357590903135
+              ],
+              "hu": [
+                [
+                  21.267357201413905,
+                  -42.53471453770323,
+                  63.80207173402323,
+                  -31.901035899947278
+                ],
+                [
+                  67.33020787710561,
+                  8.830191204697634,
+                  -13.245286870563227,
+                  6.622643385217398
+                ],
+                [
+                  -5.891332799713247e-08,
+                  -5.801041820980528e-08,
+                  1.0197010877827473e-07,
+                  -2.5448502845631255e-08
+                ],
+                [
+                  -3.44443898503784e-08,
+                  1.2084783945204558e-08,
+                  5.1680201964225605e-08,
+                  -5.640819053985956e-09
+                ]
+              ],
+              "uu": [
+                [
+                  106.6775358622597,
+                  -16.771731333562702,
+                  25.15759684431704,
+                  -12.578798548696351
+                ],
+                [
+                  -16.771731333562684,
+                  131.83513259638374,
+                  -50.315193932089485,
+                  25.157597012291298
+                ],
+                [
+                  25.157596844316974,
+                  -50.315193932089514,
+                  173.76446048239538,
+                  -37.73639546836974
+                ],
+                [
+                  -12.578798548696343,
+                  25.157597012291262,
+                  -37.73639546836975,
+                  117.15986778893283
+                ]
+              ],
+              "displacement_spectrum": [
+                98.29166983332246,
+                98.29166998903527,
+                98.2916702223929,
+                234.56198668522111
+              ],
+              "schur": [
+                17.954835893843132,
+                1.9135704576456192e-07,
+                48.8693576591723,
+                48.869357590903135
+              ]
+            },
+            "sin": {
+              "hh": [
+                1.818453496655253,
+                1.9779424049731076,
+                2.2863845011818564,
+                2.2863845647134142
+              ],
+              "hu": [
+                [
+                  -0.6879545508928812,
+                  1.375908970453761,
+                  -2.0638635145069486,
+                  1.0319317931315442
+                ],
+                [
+                  -2.709797526034042,
+                  -0.3553832490755192,
+                  0.5330748205910183,
+                  -0.26653746669950107
+                ],
+                [
+                  -2.8528447050802216e-09,
+                  5.462266555824805e-10,
+                  3.337315366227903e-09,
+                  1.100912990744894e-08
+                ],
+                [
+                  4.635535602647964e-09,
+                  3.3078525445110194e-08,
+                  2.1687356383770665e-08,
+                  1.780015201406278e-08
+                ]
+              ],
+              "uu": [
+                [
+                  4.205849782247193,
+                  -0.49993049143821444,
+                  0.7498957853306507,
+                  -0.37494783155738226
+                ],
+                [
+                  -0.49993049143821416,
+                  4.955745352682907,
+                  -1.4997912361213317,
+                  0.7498956257353062
+                ],
+                [
+                  0.7498957853306498,
+                  -1.4997912361213317,
+                  6.205571433330823,
+                  -1.1248434571152732
+                ],
+                [
+                  -0.37494783155738187,
+                  0.7498956257353069,
+                  -1.1248434571152701,
+                  4.518306311290313
+                ]
+              ],
+              "displacement_spectrum": [
+                3.9558844590406843,
+                3.955884546541741,
+                3.955884602111971,
+                8.017819271856846
+              ],
+              "schur": [
+                0.8592372147101868,
+                2.0570089898086508e-07,
+                2.2863845011818564,
+                2.286384564713414
+              ]
+            }
+          },
+          "hh0": [
+            51.16933434416344,
+            51.1693342399505,
+            51.169334571537114,
+            51.16933434416344
+          ],
+          "scalar_relaxed": 18.81407310855332,
+          "scalar_pinned": 51.10779067114726,
+          "scalar_Schur_subtract_full_Q0": -0.2191188266324584
+        },
+        {
+          "k": 0.08,
+          "pinned_coeff": [
+            -0.0004170068310193898,
+            -0.00030867519712785517,
+            -9.20692571927563e-05,
+            -9.203794703948825e-05
+          ],
+          "V": 2.465459872384375e-08,
+          "TT": -9.205360211573731e-05,
+          "inferred_scalar": 4.604294657047878e-05,
+          "phases": {
+            "cos": {
+              "hh": [
+                51.04881518400237,
+                51.03960539453711,
+                51.02122833323456,
+                51.02122840428993
+              ],
+              "hu": [
+                [
+                  21.939981270338325,
+                  -43.87996255067387,
+                  65.81994378704132,
+                  -32.90997196340352
+                ],
+                [
+                  69.92468909338946,
+                  9.170451003811111,
+                  -13.755676512528586,
+                  6.87783832763661
+                ],
+                [
+                  -7.951420479318013e-08,
+                  -3.869115898913072e-08,
+                  -3.820957972443482e-08,
+                  -2.3495978825705988e-08
+                ],
+                [
+                  -1.1847222094112186e-09,
+                  -3.968232959163223e-09,
+                  -2.2769409321806185e-08,
+                  1.32099466166583e-08
+                ]
+              ],
+              "uu": [
+                [
+                  110.70403311490921,
+                  -17.249644927512797,
+                  25.874467212112698,
+                  -12.937233682918166
+                ],
+                [
+                  -17.249644927512747,
+                  136.5785002096849,
+                  -51.748934452702755,
+                  25.874467322640232
+                ],
+                [
+                  25.874467212112705,
+                  -51.7489344527029,
+                  179.7026118856717,
+                  -38.81170090203615
+                ],
+                [
+                  -12.937233682918212,
+                  25.874467322640182,
+                  -38.81170090203614,
+                  121.48506109477263
+                ]
+              ],
+              "displacement_spectrum": [
+                102.0792104434765,
+                102.07921055110756,
+                102.07921067008422,
+                242.23257464037033
+              ],
+              "schur": [
+                18.756935539137324,
+                1.7676007502132052e-07,
+                51.02122833323456,
+                51.02122840428993
+              ]
+            },
+            "sin": {
+              "hh": [
+                0.11667068751895775,
+                0.12688014375413853,
+                0.14725654954177597,
+                0.14725654006787092
+              ],
+              "hu": [
+                [
+                  -0.04398103603092397,
+                  0.08796207087780704,
+                  -0.13194321349026739,
+                  0.0659716262850838
+                ],
+                [
+                  -0.17382674187443728,
+                  -0.022796965285087956,
+                  0.03419541950588115,
+                  -0.017097747648432617
+                ],
+                [
+                  1.8947874757383243e-08,
+                  -1.7763123264655588e-08,
+                  -1.894809197346513e-08,
+                  1.7929905918938311e-13
+                ],
+                [
+                  1.1841586731919422e-09,
+                  -7.55519312070646e-15,
+                  1.1838642694499796e-09,
+                  -1.6579230793867197e-08
+                ]
+              ],
+              "uu": [
+                [
+                  0.26970474065844513,
+                  -0.0318893657843644,
+                  0.04783409486154869,
+                  -0.023917027891085463
+                ],
+                [
+                  -0.03188936578436446,
+                  0.31753876328069525,
+                  -0.09566809735290246,
+                  0.047834041571155866
+                ],
+                [
+                  0.04783409486154881,
+                  -0.09566809735290237,
+                  0.39726221326630295,
+                  -0.07175108840960219
+                ],
+                [
+                  -0.023917027891085504,
+                  0.04783404157115596,
+                  -0.07175108840960216,
+                  0.28963558539127415
+                ]
+              ],
+              "displacement_spectrum": [
+                0.25376001521873465,
+                0.2537600495027011,
+                0.25376006189764366,
+                0.5128611759776378
+              ],
+              "schur": [
+                0.05538134456101347,
+                5.0772285681288665e-08,
+                0.1472565495417719,
+                0.14725654006786992
+              ]
+            }
+          },
+          "hh0": [
+            51.16933434416344,
+            51.1693342399505,
+            51.169334571537114,
+            51.16933434416344
+          ],
+          "scalar_relaxed": 18.812316883698337,
+          "scalar_pinned": 51.16548587152133,
+          "scalar_Schur_subtract_full_Q0": -3.5060915244089266
+        },
+        {
+          "k": 0.24,
+          "pinned_coeff": [
+            -0.00041690523981557513,
+            -0.0003086091643075585,
+            -9.205941514263488e-05,
+            -9.205479563850974e-05
+          ],
+          "V": 2.9114060319699917e-09,
+          "TT": -9.205710539061509e-05,
+          "inferred_scalar": 4.6012873754810535e-05,
+          "phases": {
+            "cos": {
+              "hh": [
+                50.09924766001474,
+                50.01751849670088,
+                49.85744564714721,
+                49.85744587006592
+              ],
+              "hu": [
+                [
+                  21.577599170673647,
+                  -43.15519834384826,
+                  64.7327974877216,
+                  -32.36639875296167
+                ],
+                [
+                  68.52442139299511,
+                  8.986809361315439,
+                  -13.480214023050278,
+                  6.7401069863947365
+                ],
+                [
+                  -1.2824846737317012e-08,
+                  -7.728390820369162e-09,
+                  1.1795153881242176e-08,
+                  -1.845057745193531e-08
+                ],
+                [
+                  1.117695085369484e-10,
+                  2.3832315008242963e-08,
+                  2.304039233814008e-08,
+                  -2.0031264195507735e-08
+                ]
+              ],
+              "uu": [
+                [
+                  108.5312250676042,
+                  -16.992376670841843,
+                  25.488565024547793,
+                  -12.744282540482086
+                ],
+                [
+                  -16.99237667084183,
+                  134.01978991023714,
+                  -50.97712994877766,
+                  25.488565058649122
+                ],
+                [
+                  25.488565024547782,
+                  -50.9771299487776,
+                  176.50073128246964,
+                  -38.232847505206976
+                ],
+                [
+                  -12.744282540482098,
+                  25.488565058649165,
+                  -38.232847505207005,
+                  119.15146066319446
+                ]
+              ],
+              "displacement_spectrum": [
+                100.03503652373902,
+                100.03503669970326,
+                100.0350368090381,
+                238.09809689102497
+              ],
+              "schur": [
+                18.322921567194015,
+                1.6343490472081612e-07,
+                49.85744564714721,
+                49.85744587006592
+              ]
+            },
+            "sin": {
+              "hh": [
+                1.0354588684538053,
+                1.1261829129495684,
+                1.3042425430156888,
+                1.3042424764156169
+              ],
+              "hu": [
+                [
+                  -0.391081246736613,
+                  0.782162420788853,
+                  -1.173243654288298,
+                  0.5866218535914555
+                ],
+                [
+                  -1.542880054068611,
+                  -0.20234492399816514,
+                  0.3035173594382809,
+                  -0.1517586889077678
+                ],
+                [
+                  8.130407802121844e-09,
+                  1.2390039476893763e-08,
+                  -2.6677080964545997e-08,
+                  -3.406785922180717e-08
+                ],
+                [
+                  9.484843794669854e-08,
+                  4.9367273887566034e-08,
+                  -3.640128189700422e-09,
+                  1.0690200910045789e-09
+                ]
+              ],
+              "uu": [
+                [
+                  2.394315579485732,
+                  -0.2838993518855746,
+                  0.42584905175439314,
+                  -0.2129245039143352
+                ],
+                [
+                  -0.2838993518855747,
+                  2.8201646426271707,
+                  -0.8516980559921072,
+                  0.4258490053874484
+                ],
+                [
+                  0.4258490517543928,
+                  -0.8516980559921075,
+                  3.5299131315931156,
+                  -0.6387735573417739
+                ],
+                [
+                  -0.21292450391433473,
+                  0.4258490053874486,
+                  -0.6387735573417738,
+                  2.571752693020837
+                ]
+              ],
+              "displacement_spectrum": [
+                2.2523659006086088,
+                2.2523659363964517,
+                2.252365973183519,
+                4.559048236538276
+              ],
+              "schur": [
+                0.49031252725840546,
+                7.838415116978581e-08,
+                1.3042425430156879,
+                1.3042424764156118
+              ]
+            }
+          },
+          "hh0": [
+            51.16933434416344,
+            51.1693342399505,
+            51.169334571537114,
+            51.16933434416344
+          ],
+          "scalar_relaxed": 18.813234094452422,
+          "scalar_pinned": 51.13470652846855,
+          "scalar_Schur_subtract_full_Q0": -0.3895546820786983
+        },
+        {
+          "k": 0.4,
+          "pinned_coeff": [
+            -0.00041664393262138796,
+            -0.00030841297260365233,
+            -9.204357034596273e-05,
+            -9.204227688667945e-05
+          ],
+          "V": -1.672895814016074e-10,
+          "TT": -9.204292361638269e-05,
+          "inferred_scalar": 4.597527534971847e-05,
+          "phases": {
+            "cos": {
+              "hh": [
+                48.276138861434625,
+                48.055503770257005,
+                47.639393735503,
+                47.63939363814195
+              ],
+              "hu": [
+                [
+                  20.877684822281097,
+                  -41.7553703602043,
+                  62.63305546335021,
+                  -31.316527699386118
+                ],
+                [
+                  65.83644473581211,
+                  8.63428796197891,
+                  -12.951432204499177,
+                  6.475715773773673
+                ],
+                [
+                  5.400906234042482e-08,
+                  -2.270444041347897e-07,
+                  2.3158574868161022e-07,
+                  -7.250050986122991e-08
+                ],
+                [
+                  -3.507967605262907e-08,
+                  1.2204560689963928e-07,
+                  2.382356360545587e-08,
+                  3.378084316613276e-08
+                ]
+              ],
+              "uu": [
+                [
+                  104.35803946388454,
+                  -16.494064262421304,
+                  24.741096008577557,
+                  -12.37054846711116
+                ],
+                [
+                  -16.494064262421322,
+                  129.09913574486242,
+                  -49.48219364889836,
+                  24.74109683511181
+                ],
+                [
+                  24.741096008577614,
+                  -49.4821936488984,
+                  170.3342968689032,
+                  -37.111645011452026
+                ],
+                [
+                  -12.370548467111199,
+                  24.74109683511186,
+                  -37.111645011452055,
+                  114.66682937518674
+                ]
+              ],
+              "displacement_spectrum": [
+                96.11100653806076,
+                96.11100667929324,
+                96.1110076963667,
+                230.1252805391162
+              ],
+              "schur": [
+                17.49719443305878,
+                8.694402708897542e-08,
+                47.639393735503,
+                47.63939363814195
+              ]
+            },
+            "sin": {
+              "hh": [
+                2.797067394594408,
+                3.042673428654384,
+                3.508704543483891,
+                3.5087047118981953
+              ],
+              "hu": [
+                [
+                  -1.0604430272856245,
+                  2.120885322726258,
+                  -3.18132807366563,
+                  1.5906640799114546
+                ],
+                [
+                  -4.168488509203099,
+                  -0.5466868125143209,
+                  0.8200300356074989,
+                  -0.4100153784212789
+                ],
+                [
+                  5.7474996085433896e-08,
+                  -1.846246687930662e-07,
+                  2.4573611892442225e-07,
+                  -9.05495263229728e-08
+                ],
+                [
+                  -5.520783038866784e-08,
+                  1.290489012162687e-07,
+                  6.990773636827816e-08,
+                  5.600100885602581e-08
+                ]
+              ],
+              "uu": [
+                [
+                  6.471170624079522,
+                  -0.7716465718517123,
+                  1.1574702604442508,
+                  -0.5787346959539741
+                ],
+                [
+                  -0.77164657185171,
+                  7.628640620948445,
+                  -2.314938785184311,
+                  1.1574694178086313
+                ],
+                [
+                  1.1574702604442493,
+                  -2.3149387851843164,
+                  9.557756028663382,
+                  -1.736204320823825
+                ],
+                [
+                  -0.5787346959539739,
+                  1.1574694178086333,
+                  -1.7362043208238234,
+                  6.953450147870408
+                ]
+              ],
+              "displacement_spectrum": [
+                6.085346913029911,
+                6.085348042048399,
+                6.08534813091635,
+                12.354974335567103
+              ],
+              "schur": [
+                1.3180068965825171,
+                -1.2554107930995428e-07,
+                3.508704543483882,
+                3.508704711898191
+              ]
+            }
+          },
+          "hh0": [
+            51.16933434416344,
+            51.1693342399505,
+            51.169334571537114,
+            51.16933434416344
+          ],
+          "scalar_relaxed": 18.815201329641297,
+          "scalar_pinned": 51.07320625602903,
+          "scalar_Schur_subtract_full_Q0": -0.1402311590435252
+        },
+        {
+          "k": 0.48,
+          "pinned_coeff": [
+            -0.0004164627371396849,
+            -0.00030827509728848505,
+            -9.203294090564839e-05,
+            -9.203275556068116e-05
+          ],
+          "V": 8.078679006519552e-10,
+          "TT": -9.203284823342141e-05,
+          "inferred_scalar": 4.5951120594893684e-05,
+          "phases": {
+            "cos": {
+              "hh": [
+                47.07967636617059,
+                46.7682339760825,
+                46.196179441654294,
+                46.1961789135543
+              ],
+              "hu": [
+                [
+                  20.415195803936907,
+                  -40.83039457225775,
+                  61.24559183170604,
+                  -30.622795631214952
+                ],
+                [
+                  64.07287385620619,
+                  8.40300050002705,
+                  -12.604501846591479,
+                  6.3022495618189005
+                ],
+                [
+                  2.5838124139390713e-07,
+                  -8.251530764270562e-07,
+                  9.420396064075353e-07,
+                  -4.396650655448411e-07
+                ],
+                [
+                  -1.719818324518436e-07,
+                  6.128535021333225e-07,
+                  1.695603742772112e-07,
+                  1.8839940624762803e-07
+                ]
+              ],
+              "uu": [
+                [
+                  101.61832545878251,
+                  -16.16371676715736,
+                  24.245573660606148,
+                  -12.122788635271178
+                ],
+                [
+                  -16.163716767157375,
+                  125.86390040689392,
+                  -48.491154536736026,
+                  24.24557712992627
+                ],
+                [
+                  24.245573660606205,
+                  -48.49115453673611,
+                  166.27319625841352,
+                  -36.368364907621434
+                ],
+                [
+                  -12.122788635271194,
+                  24.24557712992631,
+                  -36.368364907621455,
+                  111.72064698692488
+                ]
+              ],
+              "displacement_spectrum": [
+                93.5364638895205,
+                93.53646415367191,
+                93.53646873183936,
+                224.8666723359833
+              ],
+              "schur": [
+                16.961031387037885,
+                1.8408784541179557e-07,
+                46.19617944165429,
+                46.19617891355429
+              ]
+            },
+            "sin": {
+              "hh": [
+                3.9512937308863174,
+                4.298679932025189,
+                4.942578400101734,
+                4.9425787624064785
+              ],
+              "hu": [
+                [
+                  -1.5019361287183146,
+                  3.0038692394102,
+                  -4.505803791631364,
+                  2.2529022497844013
+                ],
+                [
+                  -5.889228042243845,
+                  -0.7723571174968706,
+                  1.1585345737760464,
+                  -0.5792686476698099
+                ],
+                [
+                  2.4237486121842245e-07,
+                  -8.154899907731187e-07,
+                  9.5293731687009e-07,
+                  -4.2222415247846986e-07
+                ],
+                [
+                  -1.719779552158078e-07,
+                  5.478651725550675e-07,
+                  1.6501642188219362e-07,
+                  1.9756487996193264e-07
+                ]
+              ],
+              "uu": [
+                [
+                  9.14470701756936,
+                  -1.0946929534070895,
+                  1.6420409036125525,
+                  -0.821018675117237
+                ],
+                [
+                  -1.09469295340709,
+                  10.786746822799767,
+                  -3.2840745851670317,
+                  1.6420374918969065
+                ],
+                [
+                  1.6420409036125534,
+                  -3.2840745851670383,
+                  13.523474592931874,
+                  -2.4630569751068316
+                ],
+                [
+                  -0.8210186751172361,
+                  1.6420374918969078,
+                  -2.4630569751068294,
+                  9.828891504317719
+                ]
+              ],
+              "displacement_spectrum": [
+                8.597358812174068,
+                8.597363358617317,
+                8.597363764372904,
+                17.49173400245443
+              ],
+              "schur": [
+                1.855625062883262,
+                8.431560072352795e-08,
+                4.942578400101628,
+                4.942578762406437
+              ]
+            }
+          },
+          "hh0": [
+            51.16933434416344,
+            51.1693342399505,
+            51.169334571537114,
+            51.16933434416344
+          ],
+          "scalar_relaxed": 18.816656449921147,
+          "scalar_pinned": 51.03097009705691,
+          "scalar_Schur_subtract_full_Q0": -0.0973783695672553
+        }
+      ],
+      "V_to_TT": -0.00017571369679872698,
+      "inferred_S_to_TT": -0.5000511683818759,
+      "V_suppression": 19083.40099310056,
+      "direct_S_first_slope_to_TT": -0.13904580697321586,
+      "sensitivity": [
+        {
+          "count": 2,
+          "degree": 1,
+          "max_k": 0.16,
+          "direct_intercept": 0.013045911257387618,
+          "direct_slope_over_TT": -0.13284013122981234,
+          "fitted_S_over_TT": -0.5002465666619543,
+          "V_over_TT": -0.0003107454655685561
+        },
+        {
+          "count": 3,
+          "degree": 2,
+          "max_k": 0.24,
+          "direct_intercept": 0.013045912256443871,
+          "direct_slope_over_TT": -0.1307226601187972,
+          "fitted_S_over_TT": -0.5002689343838033,
+          "V_over_TT": -0.0003214580103015408
+        },
+        {
+          "count": 4,
+          "degree": 2,
+          "max_k": 0.32,
+          "direct_intercept": 0.013045912143094186,
+          "direct_slope_over_TT": -0.13085544550525058,
+          "fitted_S_over_TT": -0.5002185046737291,
+          "V_over_TT": -0.00031222951017008914
+        },
+        {
+          "count": 4,
+          "degree": 3,
+          "max_k": 0.32,
+          "direct_intercept": 0.01304591228343189,
+          "direct_slope_over_TT": -0.13066165874095062,
+          "fitted_S_over_TT": -0.5002809421039065,
+          "V_over_TT": -0.0003236553905043888
+        },
+        {
+          "count": 6,
+          "degree": 2,
+          "max_k": 0.48,
+          "direct_intercept": 0.013045912079666426,
+          "direct_slope_over_TT": -0.13090165342448845,
+          "fitted_S_over_TT": -0.5001530727409351,
+          "V_over_TT": -0.0002460649910182687
+        },
+        {
+          "count": 6,
+          "degree": 3,
+          "max_k": 0.48,
+          "direct_intercept": 0.013045912097464309,
+          "direct_slope_over_TT": -0.1308934000464777,
+          "fitted_S_over_TT": -0.5002010644914077,
+          "V_over_TT": -0.0002953545424623691
+        }
+      ]
+    },
+    "vector": {
+      "rows": [
+        {
+          "k": 0.16,
+          "pinned_coeff": [
+            -0.004599625147284639,
+            -0.003293267391788082,
+            -0.0006795311639952433,
+            -0.0006796235542546561
+          ],
+          "V": -2.722418332386686e-07,
+          "TT": -0.0006795773591264896,
+          "inferred_scalar": 0.0003398675776476257,
+          "phases": {
+            "cos": {
+              "hh": [
+                418.2203361160978,
+                418.2662117626073,
+                418.35571927902737,
+                418.355716929713
+              ],
+              "hu": [
+                [
+                  179.67554402034335,
+                  -359.3510872074807,
+                  539.0266263065294,
+                  -269.51331601243845
+                ],
+                [
+                  573.028239894821,
+                  75.15124389949969,
+                  -112.72686564852607,
+                  56.363433578232005
+                ],
+                [
+                  -8.193840020155275e-07,
+                  -1.0189736059630794e-06,
+                  1.1404090586885374e-06,
+                  -9.785092143069262e-07
+                ],
+                [
+                  1.1167771343141269e-10,
+                  1.132460903844955e-06,
+                  4.991731017961882e-07,
+                  -9.791234147960764e-07
+                ]
+              ],
+              "uu": [
+                [
+                  885.1326635171545,
+                  -97.20046610256747,
+                  145.80069692749314,
+                  -72.90034955284884
+                ],
+                [
+                  -97.20046610256755,
+                  1030.9333563933792,
+                  -291.60139021291803,
+                  145.8006992000932
+                ],
+                [
+                  145.8006969274931,
+                  -291.60139021291815,
+                  1273.9344890754537,
+                  -218.70104429939795
+                ],
+                [
+                  -72.90034955284885,
+                  145.80069920009333,
+                  -218.70104429939812,
+                  945.8829517583406
+                ]
+              ],
+              "displacement_spectrum": [
+                836.5324199306405,
+                836.5324261092618,
+                836.5324298853517,
+                1626.286184819074
+              ],
+              "schur": [
+                95.64264882547701,
+                -7.031504139831668e-06,
+                418.35571927902737,
+                418.355716929713
+              ]
+            },
+            "sin": {
+              "hh": [
+                3.5892570464514315,
+                3.591608813615417,
+                3.598586452758269,
+                3.598584027225664
+              ],
+              "hu": [
+                [
+                  -1.534319941086237,
+                  3.0686401865620234,
+                  -4.602961378353712,
+                  2.3014799503854775
+                ],
+                [
+                  -4.920537233322111,
+                  -0.6453166665524273,
+                  0.9679741380818494,
+                  -0.4839870969003897
+                ],
+                [
+                  6.063427125746581e-07,
+                  5.863441055122094e-10,
+                  -5.280694879615632e-10,
+                  3.8108110497690224e-08
+                ],
+                [
+                  -2.8413901413496075e-07,
+                  -3.2904751536087565e-10,
+                  -1.373330174636369e-10,
+                  -7.12377917055207e-11
+                ]
+              ],
+              "uu": [
+                [
+                  7.6231062883491205,
+                  -0.879772851365767,
+                  1.3196592001790226,
+                  -0.659829639075436
+                ],
+                [
+                  -0.8797728513657666,
+                  8.942765753172484,
+                  -2.6393188959498475,
+                  1.319660149466714
+                ],
+                [
+                  1.319659200179024,
+                  -2.6393188959498453,
+                  11.14219776534334,
+                  -1.9794893327463203
+                ],
+                [
+                  -0.6598296390754356,
+                  1.319660149466714,
+                  -1.97948933274632,
+                  8.172962623401245
+                ]
+              ],
+              "displacement_spectrum": [
+                7.183217807723503,
+                7.183219770748874,
+                7.183219943580813,
+                14.331374908213
+              ],
+              "schur": [
+                0.9199560244735197,
+                -3.018357582540432e-06,
+                3.598586452758219,
+                3.598584027225653
+              ]
+            }
+          },
+          "hh0": [
+            421.9793892447863,
+            421.9793922006441,
+            421.9793907606108,
+            421.97938939636873
+          ],
+          "scalar_relaxed": 96.56260484995053,
+          "scalar_pinned": 421.8095931625493,
+          "scalar_Schur_subtract_full_Q0": -8.8152518310841
+        },
+        {
+          "k": 0.32,
+          "pinned_coeff": [
+            -0.004596107287883571,
+            -0.003291479876746488,
+            -0.0006794248547215614,
+            -0.0006794305004266084
+          ],
+          "V": -8.371227662894167e-08,
+          "TT": -0.0006794276775740849,
+          "inferred_scalar": 0.00034098695882121745,
+          "phases": {
+            "cos": {
+              "hh": [
+                407.2108956621819,
+                407.40263788164987,
+                407.75068973150877,
+                407.750688722909
+              ],
+              "hu": [
+                [
+                  174.8832854943961,
+                  -349.7665698870751,
+                  524.649851795502,
+                  -262.32492834469724
+                ],
+                [
+                  558.1450493188195,
+                  73.19935080100983,
+                  -109.79902463767847,
+                  54.89951258220642
+                ],
+                [
+                  -9.05388837673086e-07,
+                  -1.3698886775307975e-06,
+                  -2.474570985626351e-07,
+                  2.501329456595522e-07
+                ],
+                [
+                  6.457481393141365e-07,
+                  7.235078978643981e-07,
+                  2.1525942146541461e-07,
+                  7.262722492693976e-07
+                ]
+              ],
+              "uu": [
+                [
+                  862.057263551102,
+                  -94.50397220896406,
+                  141.75595558068062,
+                  -70.87798003241647
+                ],
+                [
+                  -94.5039722089641,
+                  1003.8132116811701,
+                  -283.5119078591558,
+                  141.75595756743627
+                ],
+                [
+                  141.75595558068073,
+                  -283.51190785915577,
+                  1240.0731134725847,
+                  -212.63393251230744
+                ],
+                [
+                  -70.87798003241649,
+                  141.75595756743633,
+                  -212.6339325123074,
+                  921.1222451399116
+                ]
+              ],
+              "displacement_spectrum": [
+                814.8052659652623,
+                814.8052743717292,
+                814.8052764101582,
+                1582.6500170976174
+              ],
+              "schur": [
+                93.18527622207364,
+                -5.514652741567261e-06,
+                407.75068973150877,
+                407.750688722909
+              ]
+            },
+            "sin": {
+              "hh": [
+                14.08982870358974,
+                14.090731767209942,
+                14.128376611513971,
+                14.128375422222351
+              ],
+              "hu": [
+                [
+                  -6.022154740183392,
+                  12.044310101923463,
+                  -18.066463766941343,
+                  9.033231603661477
+                ],
+                [
+                  -19.304427373149927,
+                  -2.5317275501081395,
+                  3.797591631450721,
+                  -1.8987965996960015
+                ],
+                [
+                  -2.1963018989290755e-07,
+                  -5.427745414711598e-07,
+                  6.79352966321558e-07,
+                  -2.3287225905245327e-07
+                ],
+                [
+                  2.036925701431967e-08,
+                  -1.448082883112698e-07,
+                  -5.3963029435433503e-08,
+                  2.4376594179375893e-07
+                ]
+              ],
+              "uu": [
+                [
+                  29.907448987252295,
+                  -3.4519631446602403,
+                  5.177944954177486,
+                  -2.5889717049440195
+                ],
+                [
+                  -3.4519631446602412,
+                  35.085396043897795,
+                  -10.355889283694285,
+                  5.177944474184727
+                ],
+                [
+                  5.1779449541774865,
+                  -10.355889283694285,
+                  43.715300166089754,
+                  -7.766917422843507
+                ],
+                [
+                  -2.58897170494402,
+                  5.177944474184726,
+                  -7.7669174228435125,
+                  32.06492559655362
+                ]
+              ],
+              "displacement_spectrum": [
+                28.181466016743283,
+                28.181467894800978,
+                28.181469206958905,
+                56.22866767529028
+              ],
+              "schur": [
+                3.6089091983142776,
+                -6.846368995283569e-06,
+                14.128376611513952,
+                14.128375422222348
+              ]
+            }
+          },
+          "hh0": [
+            421.9793892447863,
+            421.9793922006441,
+            421.9793907606108,
+            421.97938939636873
+          ],
+          "scalar_relaxed": 96.79418542038792,
+          "scalar_pinned": 421.3007243657716,
+          "scalar_Schur_subtract_full_Q0": -2.202244629748711
+        },
+        {
+          "k": 0.08,
+          "pinned_coeff": [
+            -0.004600963499689345,
+            -0.003294087432839635,
+            -0.0006799819312951361,
+            -0.0006801051179155411
+          ],
+          "V": -9.27660172321383e-07,
+          "TT": -0.0006800435246330557,
+          "inferred_scalar": 0.00033877615931162536,
+          "phases": {
+            "cos": {
+              "hh": [
+                421.0353911275056,
+                421.04673085688233,
+                421.0692609346188,
+                421.0692608588296
+              ],
+              "hu": [
+                [
+                  180.90063530956346,
+                  -361.80126984470166,
+                  542.7019008601968,
+                  -271.35095309303193
+                ],
+                [
+                  576.8375702257846,
+                  75.65082862864101,
+                  -113.47624179323674,
+                  56.738121979856096
+                ],
+                [
+                  -4.889915996961489e-07,
+                  -1.5287535517319583e-06,
+                  3.890337343791656e-07,
+                  -1.268364341403962e-07
+                ],
+                [
+                  -3.4105444083664844e-07,
+                  3.882384782973433e-08,
+                  8.822555223592437e-08,
+                  1.3820289002377538e-07
+                ]
+              ],
+              "uu": [
+                [
+                  891.0386211816118,
+                  -97.89031308692701,
+                  146.83546780116956,
+                  -73.41773642778674
+                ],
+                [
+                  -97.89031308692711,
+                  1037.8740792395283,
+                  -293.67093206934874,
+                  146.835469914365
+                ],
+                [
+                  146.83546780116956,
+                  -293.6709320693485,
+                  1282.599831827157,
+                  -220.25320045548347
+                ],
+                [
+                  -73.41773642778664,
+                  146.8354699143651,
+                  -220.2532004554835,
+                  952.220061579864
+                ]
+              ],
+              "displacement_spectrum": [
+                842.0934495755182,
+                842.0934572126498,
+                842.0934630403225,
+                1637.452223999671
+              ],
+              "schur": [
+                96.2736155689675,
+                -3.1515608043264365e-06,
+                421.0692609346188,
+                421.0692608588296
+              ]
+            },
+            "sin": {
+              "hh": [
+                0.9015367453348011,
+                0.9022608696615781,
+                0.9038544087444332,
+                0.9038519834269136
+              ],
+              "hu": [
+                [
+                  -0.3854014792094545,
+                  0.7708017836473768,
+                  -1.1562016333149001,
+                  0.5781008450993598
+                ],
+                [
+                  -1.2361099311897763,
+                  -0.16211296236784453,
+                  0.24316912143231367,
+                  -0.12158503441243713
+                ],
+                [
+                  -3.031566995990958e-07,
+                  -3.031503029620048e-07,
+                  3.031589916191278e-07,
+                  1.895222146090706e-08
+                ],
+                [
+                  3.031650487886518e-07,
+                  -1.7917827905064573e-12,
+                  -1.895579674844239e-08,
+                  6.252804753179416e-07
+                ]
+              ],
+              "uu": [
+                [
+                  1.9150277091518828,
+                  -0.22100485317637852,
+                  0.33150714710350576,
+                  -0.16575340303901065
+                ],
+                [
+                  -0.2210048531763784,
+                  2.2465357656847873,
+                  -0.6630146163098788,
+                  0.3315074502927005
+                ],
+                [
+                  0.3315071471035055,
+                  -0.6630146163098789,
+                  2.799049698374676,
+                  -0.49726147856418396
+                ],
+                [
+                  -0.16575340303901057,
+                  0.33150745029270035,
+                  -0.497261478564184,
+                  2.053155775505839
+                ]
+              ],
+              "displacement_spectrum": [
+                1.80452515558687,
+                1.8045254948574232,
+                1.804526639124702,
+                3.60019165914819
+              ],
+              "schur": [
+                0.23110785644334542,
+                -5.409629393993143e-06,
+                0.9038544087443041,
+                0.903851983426654
+              ]
+            }
+          },
+          "hh0": [
+            421.9793892447863,
+            421.9793922006441,
+            421.9793907606108,
+            421.97938939636873
+          ],
+          "scalar_relaxed": 96.50472342541084,
+          "scalar_pinned": 421.9369278728404,
+          "scalar_Schur_subtract_full_Q0": -35.26727914998434
+        },
+        {
+          "k": 0.24,
+          "pinned_coeff": [
+            -0.004598127812852548,
+            -0.003292422630151709,
+            -0.0006795015215118473,
+            -0.0006794978715317499
+          ],
+          "V": -5.0715232107188296e-08,
+          "TT": -0.0006794996965221408,
+          "inferred_scalar": 0.00034043005952685487,
+          "phases": {
+            "cos": {
+              "hh": [
+                413.5846220915654,
+                413.68979926863864,
+                413.888833444593,
+                413.88883360149276
+              ],
+              "hu": [
+                [
+                  177.6578818847467,
+                  -355.315763158879,
+                  532.9736411988673,
+                  -266.48682191470226
+                ],
+                [
+                  566.758509114008,
+                  74.32898403678232,
+                  -111.4934760784938,
+                  55.746738881941845
+                ],
+                [
+                  -8.807882153313971e-07,
+                  -1.001573734903562e-06,
+                  6.07987888793901e-07,
+                  -2.1438396791703946e-07
+                ],
+                [
+                  2.146135661629962e-09,
+                  4.5456014132801647e-07,
+                  2.984572434867526e-07,
+                  -2.599960703175776e-07
+                ]
+              ],
+              "uu": [
+                [
+                  875.411987134313,
+                  -96.06477644660212,
+                  144.09716223796295,
+                  -72.04858286603432
+                ],
+                [
+                  -96.06477644660214,
+                  1019.5091383861252,
+                  -288.19432167709414,
+                  144.09716379946929
+                ],
+                [
+                  144.09716223796295,
+                  -288.19432167709425,
+                  1259.6710507874966,
+                  -216.14574272992442
+                ],
+                [
+                  -72.0485828660343,
+                  144.0971637994692,
+                  -216.14574272992436,
+                  935.4524657437386
+                ]
+              ],
+              "displacement_spectrum": [
+                827.3795827584981,
+                827.3795909051702,
+                827.3795975576516,
+                1607.9058708303546
+              ],
+              "schur": [
+                94.60591051620224,
+                -9.168422820948763e-08,
+                413.888833444593,
+                413.88883360149276
+              ]
+            },
+            "sin": {
+              "hh": [
+                8.012850335587638,
+                8.016126942283163,
+                8.03411846324222,
+                8.034117245264865
+              ],
+              "hu": [
+                [
+                  -3.425088583078259,
+                  6.850175704549462,
+                  -10.275264435986404,
+                  5.13763166623937
+                ],
+                [
+                  -10.982165194631257,
+                  -1.4402844206763141,
+                  2.1604262264741068,
+                  -1.080213201248944
+                ],
+                [
+                  1.6372965399633128e-08,
+                  8.672903407974908e-08,
+                  2.3430514774473785e-07,
+                  5.204708223560497e-09
+                ],
+                [
+                  -6.042754666122215e-07,
+                  -2.612529942980502e-08,
+                  -3.2399800339849247e-07,
+                  -2.1075275776475665e-08
+                ]
+              ],
+              "uu": [
+                [
+                  17.01409047218172,
+                  -1.9636673403556855,
+                  2.9455001857940015,
+                  -1.4727502290040917
+                ],
+                [
+                  -1.9636673403556852,
+                  19.95959161448045,
+                  -5.891001365619186,
+                  2.9455002092543037
+                ],
+                [
+                  2.9455001857940024,
+                  -5.891001365619185,
+                  24.86875833855602,
+                  -4.4182507098418355
+                ],
+                [
+                  -1.4727502290040928,
+                  2.9455002092543037,
+                  -4.418250709841836,
+                  18.241383489971994
+                ]
+              ],
+              "displacement_spectrum": [
+                16.032256636031065,
+                16.032257296699235,
+                16.032258288658248,
+                31.98705169380163
+              ],
+              "schur": [
+                2.053174552481093,
+                -4.120682378427887e-06,
+                8.034118463242216,
+                8.03411724526484
+              ]
+            }
+          },
+          "hh0": [
+            421.9793892447863,
+            421.9793922006441,
+            421.9793907606108,
+            421.97938939636873
+          ],
+          "scalar_relaxed": 96.65908506868334,
+          "scalar_pinned": 421.59747242715304,
+          "scalar_Schur_subtract_full_Q0": -3.9167281189332783
+        },
+        {
+          "k": 0.4,
+          "pinned_coeff": [
+            -0.004593498101867826,
+            -0.0032902369428866756,
+            -0.0006793551057116802,
+            -0.0006793551049740363
+          ],
+          "V": -2.579809531356815e-08,
+          "TT": -0.0006793551053428582,
+          "inferred_scalar": 0.0003418186153192164,
+          "phases": {
+            "cos": {
+              "hh": [
+                399.21206322939327,
+                399.5209984729821,
+                400.05333022447417,
+                400.0533306076892
+              ],
+              "hu": [
+                [
+                  171.40046290193396,
+                  -342.80092460128276,
+                  514.2013843176901,
+                  -257.1006934702167
+                ],
+                [
+                  547.3471361136033,
+                  71.78323041800992,
+                  -107.67484572054826,
+                  53.83742345454244
+                ],
+                [
+                  -8.274542307774063e-07,
+                  -1.5651727907703994e-06,
+                  1.6734549405057547e-06,
+                  1.619392186770012e-07
+                ],
+                [
+                  -3.9150233618013557e-07,
+                  7.372879148846227e-07,
+                  4.1124473020981364e-07,
+                  -4.766613136176796e-07
+                ]
+              ],
+              "uu": [
+                [
+                  845.3151852068643,
+                  -92.54636864360387,
+                  138.81955092763604,
+                  -69.4097776760237
+                ],
+                [
+                  -92.54636864360384,
+                  984.1347294622544,
+                  -277.639101336718,
+                  138.81955348227484
+                ],
+                [
+                  138.81955092763593,
+                  -277.6391013367179,
+                  1215.5006223597707,
+                  -208.22932679031288
+                ],
+                [
+                  -69.40977767602362,
+                  138.81955348227476,
+                  -208.22932679031285,
+                  903.1566590642626
+                ]
+              ],
+              "displacement_spectrum": [
+                799.0419860992773,
+                799.0419930671397,
+                799.0419997941934,
+                1550.9812171325411
+              ],
+              "schur": [
+                91.41051313054982,
+                -3.333327470045333e-06,
+                400.05333022447417,
+                400.0533306076892
+              ]
+            },
+            "sin": {
+              "hh": [
+                21.707514133330093,
+                21.699270260199164,
+                21.76931972614684,
+                21.769317978859934
+              ],
+              "hu": [
+                [
+                  -9.27693521585003,
+                  18.553870157063468,
+                  -27.83080513166117,
+                  13.915403468588453
+                ],
+                [
+                  -29.72818545029752,
+                  -3.8987782401951745,
+                  5.848166529311657,
+                  -2.9240836802555314
+                ],
+                [
+                  -2.2390703766331309e-07,
+                  -4.1727885473969816e-07,
+                  5.679103239875453e-07,
+                  -4.1753455089848755e-07
+                ],
+                [
+                  1.5787311563212914e-07,
+                  -4.792666925050839e-07,
+                  2.888514919751466e-07,
+                  3.844313303470668e-07
+                ]
+              ],
+              "uu": [
+                [
+                  46.056716774205825,
+                  -5.316350335302952,
+                  7.974524654625609,
+                  -3.9872620340158136
+                ],
+                [
+                  -5.316350335302957,
+                  54.031242315393946,
+                  -15.949048078083619,
+                  7.974524503572526
+                ],
+                [
+                  7.974524654625613,
+                  -15.949048078083608,
+                  67.32211456991548,
+                  -11.961786489779017
+                ],
+                [
+                  -3.987262034015814,
+                  7.974524503572522,
+                  -11.96178648977902,
+                  49.37943719276683
+                ]
+              ],
+              "displacement_spectrum": [
+                43.39854147648403,
+                43.39854324043432,
+                43.39854376082776,
+                86.59388237453598
+              ],
+              "schur": [
+                5.557414906625404,
+                -2.618809080701112e-06,
+                21.76931972614683,
+                21.769317978859924
+              ]
+            }
+          },
+          "hh0": [
+            421.9793892447863,
+            421.9793922006441,
+            421.9793907606108,
+            421.97938939636873
+          ],
+          "scalar_relaxed": 96.96792803717523,
+          "scalar_pinned": 420.9195773627234,
+          "scalar_Schur_subtract_full_Q0": -1.4086835177167607
+        },
+        {
+          "k": 0.48,
+          "pinned_coeff": [
+            -0.004590344726789953,
+            -0.0032887470422679624,
+            -0.0006793013064044305,
+            -0.0006792976556017176
+          ],
+          "V": -2.7987540892652697e-08,
+          "TT": -0.000679299481003074,
+          "inferred_scalar": 0.00034273385530065193,
+          "phases": {
+            "cos": {
+              "hh": [
+                389.7285849799333,
+                390.18937872941746,
+                390.93599541720914,
+                390.9359936036405
+              ],
+              "hu": [
+                [
+                  167.2700486651583,
+                  -334.5401001391853,
+                  501.81014752504444,
+                  -250.90507575398343
+                ],
+                [
+                  534.5627389877212,
+                  70.10658873926204,
+                  -105.15988448311738,
+                  52.579940945277066
+                ],
+                [
+                  2.0952759499524328e-07,
+                  -2.1384510718408115e-06,
+                  1.4392125638243361e-06,
+                  -1.242056080494626e-06
+                ],
+                [
+                  1.4828454791968652e-07,
+                  1.6107795606294146e-07,
+                  1.438914581516356e-06,
+                  3.448540731760196e-07
+                ]
+              ],
+              "uu": [
+                [
+                  825.4923597483481,
+                  -90.22719743365715,
+                  135.3407905426812,
+                  -67.67039933808434
+                ],
+                [
+                  -90.22719743365712,
+                  960.8331455281993,
+                  -270.68158953619536,
+                  135.3407975844096
+                ],
+                [
+                  135.34079054268108,
+                  -270.6815895361952,
+                  1186.4011155269363,
+                  -203.01119198097504
+                ],
+                [
+                  -67.67039933808431,
+                  135.3407975844095,
+                  -203.011191980975,
+                  881.8843516256959
+                ]
+              ],
+              "displacement_spectrum": [
+                780.3787455527248,
+                780.378752196466,
+                780.3787613547005,
+                1513.4747133252886
+              ],
+              "schur": [
+                89.31845920991015,
+                -4.069369992976135e-06,
+                390.93599541720914,
+                390.9359936036405
+              ]
+            },
+            "sin": {
+              "hh": [
+                30.72572282192744,
+                30.697370677894096,
+                30.81770645112604,
+                30.81770811338363
+              ],
+              "hu": [
+                [
+                  -13.12895157485274,
+                  26.25790042829392,
+                  -39.386851310434736,
+                  19.693425662343873
+                ],
+                [
+                  -42.05566142275871,
+                  -5.515496125506579,
+                  8.273241907192682,
+                  -4.136622879823132
+                ],
+                [
+                  -2.3718305831429638e-07,
+                  -1.4492444087913045e-06,
+                  4.2424440098117636e-07,
+                  -4.592180038601615e-07
+                ],
+                [
+                  4.7014588322681065e-07,
+                  1.1361597545326915e-06,
+                  -3.358022413536894e-07,
+                  -1.59917954835301e-07
+                ]
+              ],
+              "uu": [
+                [
+                  65.15554833855764,
+                  -7.521607157907502,
+                  11.28241142816811,
+                  -5.641203175772214
+                ],
+                [
+                  -7.521607157907501,
+                  76.43795908226014,
+                  -22.564812701510398,
+                  11.282407699203898
+                ],
+                [
+                  11.282411428168107,
+                  -22.564812701510387,
+                  95.24197010514582,
+                  -16.923611204234888
+                ],
+                [
+                  -5.641203175772215,
+                  11.282407699203896,
+                  -16.923611204234895,
+                  69.85655618879812
+                ]
+              ],
+              "displacement_spectrum": [
+                61.39474301796372,
+                61.39475042679313,
+                61.39475114888934,
+                122.50778912111545
+              ],
+              "schur": [
+                7.861856002353878,
+                -5.2291210330679405e-06,
+                30.817706451126007,
+                30.817708113383606
+              ]
+            }
+          },
+          "hh0": [
+            421.9793892447863,
+            421.9793922006441,
+            421.9793907606108,
+            421.97938939636873
+          ],
+          "scalar_relaxed": 97.18031521226402,
+          "scalar_pinned": 420.45430780186075,
+          "scalar_Schur_subtract_full_Q0": -0.977613178409262
+        }
+      ],
+      "V_to_TT": 0.000493042351240792,
+      "inferred_S_to_TT": -0.4995303662449002,
+      "V_suppression": 9829.932839655281,
+      "direct_S_first_slope_to_TT": -3.0768395772713824,
+      "sensitivity": [
+        {
+          "count": 2,
+          "degree": 1,
+          "max_k": 0.16,
+          "direct_intercept": 0.06691083884690079,
+          "direct_slope_over_TT": -3.07352527171379,
+          "fitted_S_over_TT": -0.49751969117354117,
+          "V_over_TT": 0.0016849967412219825
+        },
+        {
+          "count": 3,
+          "degree": 2,
+          "max_k": 0.24,
+          "direct_intercept": 0.06691083962206261,
+          "direct_slope_over_TT": -3.072986772494918,
+          "fitted_S_over_TT": -0.49728383527261727,
+          "V_over_TT": 0.0018128372302169701
+        },
+        {
+          "count": 4,
+          "degree": 2,
+          "max_k": 0.32,
+          "direct_intercept": 0.06691084000253658,
+          "direct_slope_over_TT": -3.073700193178346,
+          "fitted_S_over_TT": -0.4978343762756722,
+          "V_over_TT": 0.0015511636638436284
+        },
+        {
+          "count": 4,
+          "degree": 3,
+          "max_k": 0.32,
+          "direct_intercept": 0.0669108395314736,
+          "direct_slope_over_TT": -3.0728303088163793,
+          "fitted_S_over_TT": -0.4971527950683075,
+          "V_over_TT": 0.0018751209791290514
+        },
+        {
+          "count": 6,
+          "degree": 2,
+          "max_k": 0.48,
+          "direct_intercept": 0.06691083680694844,
+          "direct_slope_over_TT": -3.0747333522581317,
+          "fitted_S_over_TT": -0.4984934997329186,
+          "V_over_TT": 0.0010984822615217613
+        },
+        {
+          "count": 6,
+          "degree": 3,
+          "max_k": 0.48,
+          "direct_intercept": 0.06691084104680532,
+          "direct_slope_over_TT": -3.0737074465538283,
+          "fitted_S_over_TT": -0.49799547759915,
+          "V_over_TT": 0.0014442650111459955
+        }
+      ]
+    },
+    "fermion": {
+      "rows": [
+        {
+          "k": 0.16,
+          "pinned_coeff": [
+            0.0027476371014750287,
+            0.002049073848381986,
+            0.0006517571767704993,
+            0.0006516883973870162
+          ],
+          "V": 5.674169461482383e-07,
+          "TT": 0.0006517227870826074,
+          "inferred_scalar": -0.00032512254567872807,
+          "phases": {
+            "cos": {
+              "hh": [
+                -342.89120133044514,
+                -342.6330505448001,
+                -342.12110595684936,
+                -342.12110652533295
+              ],
+              "hu": [
+                [
+                  -147.49584898769768,
+                  294.99169863190855,
+                  -442.48754715517725,
+                  221.2437739844308
+                ],
+                [
+                  -469.41024403462126,
+                  -61.561998848845924,
+                  92.34299847080108,
+                  -46.171499028361794
+                ],
+                [
+                  1.7988498972332234e-07,
+                  6.743697564144206e-08,
+                  -1.4400010676466715e-07,
+                  2.299502422364874e-07
+                ],
+                [
+                  1.3261494632062684e-07,
+                  -6.711788622451587e-07,
+                  3.578801204851915e-07,
+                  -6.226195195281614e-07
+                ]
+              ],
+              "uu": [
+                [
+                  -747.4672073549267,
+                  124.40179367681814,
+                  -186.60268956570945,
+                  93.30134518294108
+                ],
+                [
+                  124.40179367681814,
+                  -934.0698981496475,
+                  373.2053798516222,
+                  -186.60268966057328
+                ],
+                [
+                  -186.60268956570945,
+                  373.2053798516222,
+                  -1245.0743773629813,
+                  279.9040345940697
+                ],
+                [
+                  93.30134518294108,
+                  -186.60268966057328,
+                  279.9040345940697,
+                  -825.2183278212808
+                ]
+              ],
+              "displacement_spectrum": [
+                -1696.030879322962,
+                -685.2663111553359,
+                -685.2663106157302,
+                -685.2663095948095
+              ],
+              "schur": [
+                -134.45209273016957,
+                1.0453405081989331e-05,
+                -342.12110595684936,
+                -342.12110652533295
+              ]
+            },
+            "sin": {
+              "hh": [
+                -3.1274993158102333,
+                -3.4114382720900274,
+                -3.974966183409392,
+                -3.974968078139308
+              ],
+              "hu": [
+                [
+                  1.1697181080458718,
+                  -2.3394359701145073,
+                  3.509154343605556,
+                  -1.7545771338699725
+                ],
+                [
+                  4.67370943832685,
+                  0.6129452162774734,
+                  -0.9194185634954122,
+                  0.45970860894881327
+                ],
+                [
+                  -1.6103355401270937e-07,
+                  5.872765483727883e-07,
+                  9.586764924153038e-09,
+                  -1.8997117982288054e-08
+                ],
+                [
+                  7.484199390125958e-07,
+                  -1.704630616573442e-07,
+                  -1.6103813739201263e-07,
+                  4.6424023831553835e-07
+                ]
+              ],
+              "uu": [
+                [
+                  -7.2858853369916625,
+                  0.9260002411020778,
+                  -1.3889999635707175,
+                  0.6945001430496898
+                ],
+                [
+                  0.9260002411020778,
+                  -8.67488596383631,
+                  2.778001007960365,
+                  -1.3890013566311485
+                ],
+                [
+                  -1.3889999635707175,
+                  2.778001007960365,
+                  -10.989887628009662,
+                  2.083501016397518
+                ],
+                [
+                  0.6945001430496898,
+                  -1.3890013566311485,
+                  2.083501016397518,
+                  -7.8646359611961305
+                ]
+              ],
+              "displacement_spectrum": [
+                -14.346638727076137,
+                -6.822886101836581,
+                -6.822885446852259,
+                -6.82288461426879
+              ],
+              "schur": [
+                -1.5777351752704813,
+                1.0492904968462113e-05,
+                -3.9749661834093453,
+                -3.9749680781391863
+              ]
+            }
+          },
+          "hh0": [
+            -346.1201302193837,
+            -346.1201307878179,
+            -346.12013188679066,
+            -346.12013181099945
+          ],
+          "scalar_relaxed": -136.02982790544004,
+          "scalar_pinned": -346.01870064625535,
+          "scalar_Schur_subtract_full_Q0": 5.69115980176035
+        },
+        {
+          "k": 0.32,
+          "pinned_coeff": [
+            0.0027462740253332415,
+            0.0020479902831664694,
+            0.0006512386155832895,
+            0.0006512460582077844
+          ],
+          "V": 1.25170174132178e-07,
+          "TT": 0.0006512423368957294,
+          "inferred_scalar": -0.00032552364415526416,
+          "phases": {
+            "cos": {
+              "hh": [
+                -333.4636584128604,
+                -332.452971126952,
+                -330.50245372102006,
+                -330.5024530894109
+              ],
+              "hu": [
+                [
+                  -143.91527540764912,
+                  287.83055213516656,
+                  -431.7458269040533,
+                  215.87291350199257
+                ],
+                [
+                  -455.4636481307918,
+                  -59.732937742599134,
+                  89.59940718514483,
+                  -44.799702604261974
+                ],
+                [
+                  -3.3556192742071705e-07,
+                  1.2354782310634398e-08,
+                  -3.331968894126902e-07,
+                  1.7019892982010157e-07
+                ],
+                [
+                  -1.7543408623033052e-07,
+                  -3.791701684528285e-07,
+                  9.735444488762068e-08,
+                  -5.860047532525263e-08
+                ]
+              ],
+              "uu": [
+                [
+                  -725.7109633919013,
+                  121.60846168338927,
+                  -182.41269132762935,
+                  91.20634670893854
+                ],
+                [
+                  121.60846168338927,
+                  -908.1236552824431,
+                  364.825384355459,
+                  -182.41269268307906
+                ],
+                [
+                  -182.41269132762935,
+                  364.825384355459,
+                  -1212.144805828899,
+                  273.61903818565474
+                ],
+                [
+                  91.20634670893854,
+                  -182.41269268307906,
+                  273.61903818565474,
+                  -801.7162514176971
+                ]
+              ],
+              "displacement_spectrum": [
+                -1652.9754799712373,
+                -664.9067329836486,
+                -664.9067317195196,
+                -664.9067312465347
+              ],
+              "schur": [
+                -129.85289034698795,
+                1.0433282056965254e-05,
+                -330.50245372102006,
+                -330.5024530894109
+              ]
+            },
+            "sin": {
+              "hh": [
+                -12.250954786923401,
+                -13.364751777261368,
+                -15.52151575080266,
+                -15.521515207636781
+              ],
+              "hu": [
+                [
+                  4.59584980618735,
+                  -9.19169851446417,
+                  13.787547976482152,
+                  -6.8937739316330395
+                ],
+                [
+                  18.309841990684173,
+                  2.4012910424375846,
+                  -3.601935466981353,
+                  1.800967973453504
+                ],
+                [
+                  5.500228473443008e-08,
+                  8.987897049447108e-08,
+                  -2.3753002913416238e-07,
+                  5.371784039277331e-07
+                ],
+                [
+                  1.4668001268857792e-07,
+                  -6.088650662534716e-07,
+                  1.1732370142807438e-07,
+                  -3.358596227234431e-07
+                ]
+              ],
+              "uu": [
+                [
+                  -28.551210466722058,
+                  3.6433320184964555,
+                  -5.464998724840876,
+                  2.7324997774630666
+                ],
+                [
+                  3.6433320184964555,
+                  -34.01620779640576,
+                  10.929996622978981,
+                  -5.464998339246021
+                ],
+                [
+                  -5.464998724840876,
+                  10.929996622978981,
+                  -43.124538357603136,
+                  8.197497554440433
+                ],
+                [
+                  2.7324997774630666,
+                  -5.464998339246021,
+                  8.197497554440433,
+                  -30.828293300139848
+                ]
+              ],
+              "displacement_spectrum": [
+                -56.33161809555055,
+                -26.72954463078868,
+                -26.72954397259611,
+                -26.72954322193544
+              ],
+              "schur": [
+                -6.157933374616301,
+                8.049445991531456e-06,
+                -15.52151575080265,
+                -15.521515207636767
+              ]
+            }
+          },
+          "hh0": [
+            -346.1201302193837,
+            -346.1201307878179,
+            -346.12013188679066,
+            -346.12013181099945
+          ],
+          "scalar_relaxed": -136.01082372160425,
+          "scalar_pinned": -345.7146131997838,
+          "scalar_Schur_subtract_full_Q0": 1.422918652057821
+        },
+        {
+          "k": 0.08,
+          "pinned_coeff": [
+            0.002748560758643655,
+            0.002049661793029492,
+            0.0006523256030828373,
+            0.0006523050710709322
+          ],
+          "V": 1.9896931035918904e-06,
+          "TT": 0.0006523153370953628,
+          "inferred_scalar": -0.0003229473912451952,
+          "phases": {
+            "cos": {
+              "hh": [
+                -345.30879154478447,
+                -345.2439109912554,
+                -345.1143698302166,
+                -345.1143711565707
+              ],
+              "hu": [
+                [
+                  -148.41044978039645,
+                  296.82089931743866,
+                  -445.23134813086295,
+                  222.61567451994293
+                ],
+                [
+                  -472.9870904885104,
+                  -62.031093580877034,
+                  93.04664070112803,
+                  -46.52332007264469
+                ],
+                [
+                  -1.7012520226826014e-07,
+                  -5.474299563888266e-07,
+                  9.242831622291448e-08,
+                  6.089897543285853e-07
+                ],
+                [
+                  -1.421097601261856e-07,
+                  1.7167054099561282e-07,
+                  1.6532118405724695e-08,
+                  3.532018710133515e-07
+                ]
+              ],
+              "uu": [
+                [
+                  -753.0450340566706,
+                  125.11431354613886,
+                  -187.67146926771886,
+                  93.83573520623918
+                ],
+                [
+                  125.11431354613886,
+                  -940.7165036214029,
+                  375.3429389315229,
+                  -187.67146969629317
+                ],
+                [
+                  -187.67146926771886,
+                  375.3429389315229,
+                  -1253.5022839308785,
+                  281.50720395721964
+                ],
+                [
+                  93.83573520623918,
+                  -187.67146969629317,
+                  281.50720395721964,
+                  -831.2414787773787
+                ]
+              ],
+              "displacement_spectrum": [
+                -1707.0416693876846,
+                -690.4878775895365,
+                -690.4878769630773,
+                -690.4878764460314
+              ],
+              "schur": [
+                -135.63787009363324,
+                8.304912739731662e-06,
+                -345.1143698302166,
+                -345.1143711565707
+              ]
+            },
+            "sin": {
+              "hh": [
+                -0.7859727570698829,
+                -0.8573038778069848,
+                -0.9997418740482897,
+                -0.9997406613888525
+              ],
+              "hu": [
+                [
+                  0.2937415871026486,
+                  -0.5874832878930878,
+                  0.8812251686879482,
+                  -0.4406125653958298
+                ],
+                [
+                  1.1745226224397107,
+                  0.15403577472982896,
+                  -0.23105406473538675,
+                  0.11552658235685064
+                ],
+                [
+                  -1.515815908881687e-07,
+                  2.9368812434373497e-07,
+                  3.180383040257695e-12,
+                  -3.221145108139274e-07
+                ],
+                [
+                  1.6105687996569493e-07,
+                  -1.4210920065631607e-07,
+                  4.642232507266583e-07,
+                  -1.3263536967016184e-07
+                ]
+              ],
+              "uu": [
+                [
+                  -1.8308433496440866,
+                  0.2324582631795603,
+                  -0.3486869352837586,
+                  0.17434332553399579
+                ],
+                [
+                  0.2324582631795603,
+                  -2.179531497585699,
+                  0.6973741642602698,
+                  -0.34868739003224636
+                ],
+                [
+                  -0.3486869352837586,
+                  0.6973741642602698,
+                  -2.760674128615338,
+                  0.5230309903077375
+                ],
+                [
+                  0.17434332553399579,
+                  -0.34868739003224636,
+                  0.5230309903077375,
+                  -1.9761304000649667
+                ]
+              ],
+              "displacement_spectrum": [
+                -3.6033358623259137,
+                -1.7146150787888244,
+                -1.7146145130450794,
+                -1.7146139217502743
+              ],
+              "schur": [
+                -0.39685611131901743,
+                1.0057566974697174e-05,
+                -0.9997418740481667,
+                -0.9997406613887677
+              ]
+            }
+          },
+          "hh0": [
+            -346.1201302193837,
+            -346.1201307878179,
+            -346.12013188679066,
+            -346.12013181099945
+          ],
+          "scalar_relaxed": -136.03472620495225,
+          "scalar_pinned": -346.09476430185435,
+          "scalar_Schur_subtract_full_Q0": 22.76410844469828
+        },
+        {
+          "k": 0.24,
+          "pinned_coeff": [
+            0.0027470682003275402,
+            0.0020485827429964874,
+            0.0006515097956992029,
+            0.000651479227121962
+          ],
+          "V": 2.539532959318494e-07,
+          "TT": 0.0006514945114112669,
+          "inferred_scalar": -0.0003254249842232935,
+          "phases": {
+            "cos": {
+              "hh": [
+                -338.91619160880674,
+                -338.3405008322989,
+                -337.2116535120945,
+                -337.21165423338954
+              ],
+              "hu": [
+                [
+                  -145.9889029652933,
+                  291.97780643696115,
+                  -437.96670829976404,
+                  218.98335501181168
+                ],
+                [
+                  -463.5295001981023,
+                  -60.79075418462335,
+                  91.18613146750566,
+                  -45.59306570531384
+                ],
+                [
+                  2.744862678353647e-07,
+                  3.537029198060852e-08,
+                  -1.4081355196686e-07,
+                  6.076518305568138e-07
+                ],
+                [
+                  4.73179739853465e-07,
+                  6.033025242343133e-08,
+                  -1.7183165807131232e-07,
+                  3.154154546575194e-08
+                ]
+              ],
+              "uu": [
+                [
+                  -738.2949270201343,
+                  123.22693370151404,
+                  -184.84040009375047,
+                  92.42020025477764
+                ],
+                [
+                  123.22693370151404,
+                  -923.1353262516288,
+                  369.6808002006071,
+                  -184.84040038477656
+                ],
+                [
+                  -184.84040009375047,
+                  369.6808002006071,
+                  -1231.20265689581,
+                  277.26059984008174
+                ],
+                [
+                  92.42020025477764,
+                  -184.84040038477656,
+                  277.26059984008174,
+                  -815.3117597672253
+                ]
+              ],
+              "displacement_spectrum": [
+                -1677.9002918753704,
+                -676.6814600606405,
+                -676.6814594521021,
+                -676.6814585466861
+              ],
+              "schur": [
+                -132.50801093865655,
+                1.1028871711005195e-05,
+                -337.2116535120945,
+                -337.21165423338954
+              ]
+            },
+            "sin": {
+              "hh": [
+                -6.975769323512325,
+                -7.6094763117518935,
+                -8.854364492273243,
+                -8.854366234188552
+              ],
+              "hu": [
+                [
+                  2.6123033351221445,
+                  -5.224605617889416,
+                  7.836908066933962,
+                  -3.918454629391283
+                ],
+                [
+                  10.425058708192573,
+                  1.3672207703153914,
+                  -2.0508311822386567,
+                  1.0254161176805763
+                ],
+                [
+                  2.565379441559824e-07,
+                  4.902017046534672e-07,
+                  -2.90884914737564e-07,
+                  -3.9137154483950366e-08
+                ],
+                [
+                  -4.5524284610770627e-07,
+                  -9.307237267792863e-08,
+                  -1.2277731632123293e-07,
+                  9.100179123427412e-07
+                ]
+              ],
+              "uu": [
+                [
+                  -16.253573577419747,
+                  2.0692111205970316,
+                  -3.1038173729577814,
+                  1.5519084357935862
+                ],
+                [
+                  2.0692111205970316,
+                  -19.357391465391366,
+                  6.207633231858824,
+                  -3.103816653354225
+                ],
+                [
+                  -3.1038173729577814,
+                  6.207633231858824,
+                  -24.530419965945608,
+                  4.655724954170883
+                ],
+                [
+                  1.5519084357935862,
+                  -3.103816653354225,
+                  4.655724954170883,
+                  -17.54683266591618
+                ]
+              ],
+              "displacement_spectrum": [
+                -32.031310150664126,
+                -15.21897018668271,
+                -15.218969549963559,
+                -15.218967787362512
+              ],
+              "schur": [
+                -3.513780201376901,
+                1.0064285886457469e-05,
+                -8.854364492273222,
+                -8.854366234188491
+              ]
+            }
+          },
+          "hh0": [
+            -346.1201302193837,
+            -346.1201307878179,
+            -346.12013188679066,
+            -346.12013181099945
+          ],
+          "scalar_relaxed": -136.02179114003346,
+          "scalar_pinned": -345.8919609323191,
+          "scalar_Schur_subtract_full_Q0": 2.529501115822814
+        },
+        {
+          "k": 0.4,
+          "pinned_coeff": [
+            0.002745270776924389,
+            0.002047281018907894,
+            0.0006509702949754549,
+            0.0006509724302598529
+          ],
+          "V": 8.855177806925075e-08,
+          "TT": 0.0006509713626181466,
+          "inferred_scalar": -0.0003255179237703484,
+          "phases": {
+            "cos": {
+              "hh": [
+                -326.6423718493235,
+                -325.0886677357724,
+                -322.1515133332676,
+                -322.15151245987175
+              ],
+              "hu": [
+                [
+                  -141.31007040198725,
+                  282.62014541555374,
+                  -423.9302183554702,
+                  211.96510878877987
+                ],
+                [
+                  -445.37463058204327,
+                  -58.409788618354135,
+                  87.61468416873328,
+                  -43.80733965932008
+                ],
+                [
+                  -6.493942972992291e-07,
+                  1.7609209444595375e-06,
+                  -1.6746816028367917e-06,
+                  2.8984516366644303e-07
+                ],
+                [
+                  7.480388801254604e-07,
+                  -1.7384727751812434e-06,
+                  -7.274895478988815e-07,
+                  2.2250202770986624e-07
+                ]
+              ],
+              "uu": [
+                [
+                  -709.9645557108076,
+                  119.57204024527478,
+                  -179.35805730593455,
+                  89.67903176007908
+                ],
+                [
+                  119.57204024527478,
+                  -889.3226139238416,
+                  358.71612611907983,
+                  -179.35806334295017
+                ],
+                [
+                  -179.35805730593455,
+                  358.71612611907983,
+                  -1188.252719748562,
+                  269.0370934934947
+                ],
+                [
+                  89.67903176007908,
+                  -179.35806334295017,
+                  269.0370934934947,
+                  -784.697078002194
+                ]
+              ],
+              "displacement_spectrum": [
+                -1621.7013692106607,
+                -650.1785382486518,
+                -650.1785303812323,
+                -650.1785295448611
+              ],
+              "schur": [
+                -126.55083457176698,
+                1.0005904414356337e-05,
+                -322.1515133332676,
+                -322.15151245987175
+              ]
+            },
+            "sin": {
+              "hh": [
+                -18.844369496408206,
+                -20.559114375363084,
+                -23.818426687066324,
+                -23.81842699201814
+              ],
+              "hu": [
+                [
+                  7.085280326152493,
+                  -14.170556026605812,
+                  21.25583401798099,
+                  -10.627917030290066
+                ],
+                [
+                  28.166199395779035,
+                  3.6939264452772247,
+                  -5.540888399746971,
+                  2.7704466432212578
+                ],
+                [
+                  -2.9545338973762866e-07,
+                  1.4898732470381103e-06,
+                  -2.119844375930944e-06,
+                  1.0358845307471831e-06
+                ],
+                [
+                  -4.362217232318592e-07,
+                  -1.0592315827075958e-06,
+                  1.1590671146101637e-07,
+                  -5.093904256322449e-07
+                ]
+              ],
+              "uu": [
+                [
+                  -43.9296524023956,
+                  5.622659547933235,
+                  -8.43399148700322,
+                  4.21699322081305
+                ],
+                [
+                  5.622659547933235,
+                  -52.36364181824346,
+                  16.867971703435067,
+                  -8.433986718651237
+                ],
+                [
+                  -8.43399148700322,
+                  16.867971703435067,
+                  -66.42028309257911,
+                  12.650980852307308
+                ],
+                [
+                  4.21699322081305,
+                  -8.433986718651237,
+                  12.650980852307308,
+                  -47.44381697517796
+                ]
+              ],
+              "displacement_spectrum": [
+                -86.80242036325069,
+                -41.11832716862427,
+                -41.11832684815126,
+                -41.11831990836989
+              ],
+              "schur": [
+                -9.446371696436758,
+                1.0424761821781203e-05,
+                -23.818426687066232,
+                -23.818426992018107
+              ]
+            }
+          },
+          "hh0": [
+            -346.1201302193837,
+            -346.1201307878179,
+            -346.12013188679066,
+            -346.12013181099945
+          ],
+          "scalar_relaxed": -135.99720626820374,
+          "scalar_pinned": -345.48674134573173,
+          "scalar_Schur_subtract_full_Q0": 0.9107269588730059
+        },
+        {
+          "k": 0.48,
+          "pinned_coeff": [
+            0.002744062844093977,
+            0.0020464175783283262,
+            0.0006506440412491719,
+            0.0006506438131856833
+          ],
+          "V": 6.174362234226377e-08,
+          "TT": 0.000650643927219224,
+          "inferred_scalar": -0.0003254709079649992,
+          "phases": {
+            "cos": {
+              "hh": [
+                -318.5870086958066,
+                -316.39422833146034,
+                -312.35361806108057,
+                -312.3536133326061
+              ],
+              "hu": [
+                [
+                  -138.21703214919864,
+                  276.4340851167504,
+                  -414.6511280063267,
+                  207.32556213193254
+                ],
+                [
+                  -433.4633395059045,
+                  -56.847655495368315,
+                  85.271491448246,
+                  -42.63573594365754
+                ],
+                [
+                  -2.0262349704781393e-06,
+                  5.627394711729683e-06,
+                  -6.998947684300205e-06,
+                  2.602695550006177e-06
+                ],
+                [
+                  8.253324599120463e-07,
+                  -3.963995258658241e-06,
+                  -7.345595864928037e-07,
+                  -1.5923719111886798e-06
+                ]
+              ],
+              "uu": [
+                [
+                  -691.3649977390135,
+                  117.14972707321101,
+                  -175.72458073830893,
+                  87.86230267058383
+                ],
+                [
+                  117.14972707321101,
+                  -867.0895871666851,
+                  351.44921097465857,
+                  -175.72460500906817
+                ],
+                [
+                  -175.72458073830893,
+                  351.44921097465857,
+                  -1159.9639351454618,
+                  263.5869011439937
+                ],
+                [
+                  87.86230267058383,
+                  -175.72460500906817,
+                  263.5869011439937,
+                  -764.5835681240488
+                ]
+              ],
+              "displacement_spectrum": [
+                -1584.63171469383,
+                -632.7901459650295,
+                -632.7901154685977,
+                -632.7901120477527
+              ],
+              "schur": [
+                -122.68079579971482,
+                1.2469803493786458e-05,
+                -312.3536180610805,
+                -312.3536133326061
+              ]
+            },
+            "sin": {
+              "hh": [
+                -26.621442865256448,
+                -29.04600722867,
+                -33.55034593150641,
+                -33.550350659960785
+              ],
+              "hu": [
+                [
+                  10.036883394712941,
+                  -20.073745806391415,
+                  30.110619073538732,
+                  -15.055311474904183
+                ],
+                [
+                  39.793343367419595,
+                  5.218794547059882,
+                  -7.828184503759797,
+                  3.914101405640321
+                ],
+                [
+                  -1.642480232142152e-06,
+                  6.4952113591343575e-06,
+                  -6.35542424504143e-06,
+                  2.998291110041749e-06
+                ],
+                [
+                  1.3937379781346164e-06,
+                  -3.711739414748172e-06,
+                  -7.256498946427622e-07,
+                  -1.2915408550539381e-06
+                ]
+              ],
+              "uu": [
+                [
+                  -62.07973712352318,
+                  7.975081465235497,
+                  -11.962632747491725,
+                  5.981303808807844
+                ],
+                [
+                  7.975081465235497,
+                  -74.04236025501504,
+                  23.925214991268895,
+                  -11.962608546729658
+                ],
+                [
+                  -11.962632747491725,
+                  23.925214991268895,
+                  -93.98003360036145,
+                  17.943918614277187
+                ],
+                [
+                  5.981303808807844,
+                  -11.962608546729658,
+                  17.943918614277187,
+                  -67.06417365421925
+                ]
+              ],
+              "displacement_spectrum": [
+                -122.8896863843276,
+                -58.09221840234193,
+                -58.092215724831526,
+                -58.092184121617855
+              ],
+              "schur": [
+                -13.300503315803834,
+                8.043700013615762e-06,
+                -33.5503459315056,
+                -33.550350659960515
+              ]
+            }
+          },
+          "hh0": [
+            -346.1201302193837,
+            -346.1201307878179,
+            -346.12013188679066,
+            -346.12013181099945
+          ],
+          "scalar_relaxed": -135.98129911551865,
+          "scalar_pinned": -345.20845156106304,
+          "scalar_Schur_subtract_full_Q0": 0.6324971559558275
+        }
+      ],
+      "V_to_TT": 0.0010965658035951415,
+      "inferred_S_to_TT": -0.49853866034586986,
+      "V_suppression": 2867.014204338715,
+      "direct_S_first_slope_to_TT": 0.26324075566279126,
+      "sensitivity": [
+        {
+          "count": 2,
+          "degree": 1,
+          "max_k": 0.16,
+          "direct_intercept": -0.09433866780267426,
+          "direct_slope_over_TT": 0.27113761823792437,
+          "fitted_S_over_TT": -0.49381761279872854,
+          "V_over_TT": 0.003775841566725049
+        },
+        {
+          "count": 3,
+          "degree": 2,
+          "max_k": 0.24,
+          "direct_intercept": -0.09433867661454078,
+          "direct_slope_over_TT": 0.27374336325941895,
+          "fitted_S_over_TT": -0.4932509805733807,
+          "V_over_TT": 0.0040906078690822415
+        },
+        {
+          "count": 4,
+          "degree": 2,
+          "max_k": 0.32,
+          "direct_intercept": -0.09433867804690141,
+          "direct_slope_over_TT": 0.27406714640497204,
+          "fitted_S_over_TT": -0.4946132791894489,
+          "V_over_TT": 0.0033542474649322467
+        },
+        {
+          "count": 4,
+          "degree": 3,
+          "max_k": 0.32,
+          "direct_intercept": -0.09433867627350244,
+          "direct_slope_over_TT": 0.27361392756513264,
+          "fitted_S_over_TT": -0.4929267365231376,
+          "V_over_TT": 0.004265870823227711
+        },
+        {
+          "count": 6,
+          "degree": 2,
+          "max_k": 0.48,
+          "direct_intercept": -0.09433867861427325,
+          "direct_slope_over_TT": 0.2742128692875237,
+          "fitted_S_over_TT": -0.4961072470303016,
+          "V_over_TT": 0.002474541742373651
+        },
+        {
+          "count": 6,
+          "degree": 3,
+          "max_k": 0.48,
+          "direct_intercept": -0.09433867833753008,
+          "direct_slope_over_TT": 0.27411641388189006,
+          "fitted_S_over_TT": -0.4948953467965399,
+          "V_over_TT": 0.0031991412013415784
+        }
+      ]
+    },
+    "rung16_SM_content": {
+      "rows": [
+        {
+          "k": 0.16,
+          "pinned_coeff": [
+            0.009079832902142218,
+            0.008423905706125799,
+            0.007119529583081763,
+            0.007116819469524246
+          ],
+          "V": 1.040233365619172e-05,
+          "TT": 0.007118174526407713,
+          "inferred_scalar": -0.0035404221565621917,
+          "phases": {
+            "cos": {
+              "hh": [
+                -3007.9860004348975,
+                -3001.386456143884,
+                -2988.316155535288,
+                -2988.316196783241
+              ],
+              "hu": [
+                [
+                  -1296.581441945099,
+                  2593.1629099126776,
+                  -3889.744399887236,
+                  1944.8721751143462
+                ],
+                [
+                  -4111.9265367593725,
+                  -539.269053413158,
+                  808.9035871182552,
+                  -404.4517797097543
+                ],
+                [
+                  -5.439451177259249e-06,
+                  -1.0682080074919355e-05,
+                  1.0156045773870972e-05,
+                  -6.217724177595738e-06
+                ],
+                [
+                  3.259907803791881e-06,
+                  -2.482982631592054e-06,
+                  1.4629786978713431e-05,
+                  -2.6606322941482952e-05
+                ]
+              ],
+              "uu": [
+                [
+                  -6878.091530737069,
+                  1750.627350232383,
+                  -2625.941029515181,
+                  1312.9705111074522
+                ],
+                [
+                  1750.627350232382,
+                  -9504.032638922237,
+                  5251.882120506376,
+                  -2625.9410043501744
+                ],
+                [
+                  -2625.9410295151815,
+                  5251.882120506374,
+                  -13880.601288534788,
+                  3938.91156335761
+                ],
+                [
+                  1312.9705111074522,
+                  -2625.941004350173,
+                  3938.911563357608,
+                  -7972.233647807378
+                ]
+              ],
+              "displacement_spectrum": [
+                -20226.625356587363,
+                -6002.777969014526,
+                -6002.777920993597,
+                -6002.77785940598
+              ],
+              "schur": [
+                -1657.3772802296564,
+                0.00016738256408643792,
+                -2988.316155535288,
+                -2988.316196783241
+              ]
+            },
+            "sin": {
+              "hh": [
+                -30.131932668672718,
+                -36.755669232291176,
+                -49.874163475744766,
+                -49.87423773358589
+              ],
+              "hu": [
+                [
+                  8.960876009532122,
+                  -17.92174257158586,
+                  26.882609952666478,
+                  -13.44131289120488
+                ],
+                [
+                  50.35578897321169,
+                  6.604027366356805,
+                  -9.906069206457511,
+                  4.953018166875633
+                ],
+                [
+                  3.259708530857397e-06,
+                  1.4030718102724751e-05,
+                  1.3837832636873897e-07,
+                  -3.3263808450669985e-09
+                ],
+                [
+                  1.4557163889439876e-05,
+                  -4.028806491237442e-06,
+                  -3.880791753283333e-06,
+                  1.1060366121324773e-05
+                ]
+              ],
+              "uu": [
+                [
+                  -79.0908098138363,
+                  11.158578943429866,
+                  -16.737859570595983,
+                  8.368933147364185
+                ],
+                [
+                  11.158578943429868,
+                  -95.82868235931727,
+                  33.475739365145586,
+                  -16.737881759088346
+                ],
+                [
+                  -16.737859570595973,
+                  33.47573936514561,
+                  -123.72515634024947,
+                  25.106808857827637
+                ],
+                [
+                  8.368933147364189,
+                  -16.737881759088346,
+                  25.10680885782764,
+                  -86.06495332579807
+                ]
+              ],
+              "displacement_spectrum": [
+                -164.1750034826203,
+                -73.51154933913477,
+                -73.5115307494196,
+                -73.51151826802649
+              ],
+              "schur": [
+                -22.18413465991448,
+                0.00021662166329861066,
+                -49.874163475742215,
+                -49.874237733580934
+              ]
+            }
+          },
+          "hh0": [
+            -3038.4531169511192,
+            -3038.453095540098,
+            -3038.4531378694983,
+            -3038.453153330908
+          ],
+          "scalar_relaxed": -1679.5614148895709,
+          "scalar_pinned": -3038.11793310357,
+          "scalar_Schur_subtract_full_Q0": 36.811169980429426
+        },
+        {
+          "k": 0.32,
+          "pinned_coeff": [
+            0.009090125680995209,
+            0.008419917376807275,
+            0.00710842216378552,
+            0.007108539069312234
+          ],
+          "V": 2.010326355029733e-06,
+          "TT": 0.007108480616550417,
+          "inferred_scalar": -0.003536734894683159,
+          "phases": {
+            "cos": {
+              "hh": [
+                -2919.439705264499,
+                -2893.4563119764434,
+                -2843.5731818896875,
+                -2843.5731791073413
+              ],
+              "hu": [
+                [
+                  -1270.29775504517,
+                  2540.595554448284,
+                  -3810.8933372151623,
+                  1905.4466403116658
+                ],
+                [
+                  -3964.066131804747,
+                  -519.8775313914708,
+                  779.8163293090811,
+                  -389.9081379749408
+                ],
+                [
+                  -1.915380562216277e-05,
+                  -1.6374191027753565e-05,
+                  -1.0558330093543087e-05,
+                  6.984575652214538e-06
+                ],
+                [
+                  3.4007820428401927e-06,
+                  -3.6965013271428847e-07,
+                  5.126340542744774e-06,
+                  7.286292307210764e-06
+                ]
+              ],
+              "uu": [
+                [
+                  -6645.665815343367,
+                  1717.4684885595232,
+                  -2576.202737517669,
+                  1288.1013664307418
+                ],
+                [
+                  1717.4684885595227,
+                  -9221.868656219061,
+                  5152.405554492789,
+                  -2576.202745535497
+                ],
+                [
+                  -2576.2027375176676,
+                  5152.405554492789,
+                  -13515.54013629298,
+                  3864.3041444345454
+                ],
+                [
+                  1288.1013664307416,
+                  -2576.2027455354964,
+                  3864.304144434546,
+                  -7719.0836211900605
+                ]
+              ],
+              "displacement_spectrum": [
+                -19741.363367397404,
+                -5786.931686744759,
+                -5786.931605692398,
+                -5786.931569210907
+              ],
+              "schur": [
+                -1591.1668501198396,
+                0.0001849931641118019,
+                -2843.5731818896875,
+                -2843.5731791073413
+              ]
+            },
+            "sin": {
+              "hh": [
+                -117.67115645646373,
+                -143.75349182786113,
+                -193.83032067636873,
+                -193.83032165776086
+              ],
+              "hu": [
+                [
+                  35.28272026272417,
+                  -70.56540724224345,
+                  105.84813217424772,
+                  -52.92406794272905
+                ],
+                [
+                  196.94388919448483,
+                  25.82872142090228,
+                  -38.743052347779745,
+                  19.37152229973407
+                ],
+                [
+                  -1.3269188239088898e-06,
+                  -4.354014299164282e-06,
+                  2.4648641581037112e-06,
+                  1.014185110526595e-05
+                ],
+                [
+                  3.783293531108298e-06,
+                  -1.6218146948038115e-05,
+                  2.254961906583666e-06,
+                  -5.064239035781277e-06
+                ]
+              ],
+              "uu": [
+                [
+                  -309.5162642253131,
+                  44.0166887422392,
+                  -66.02504680472859,
+                  33.01254287355583
+                ],
+                [
+                  44.01668874223918,
+                  -375.54125317623306,
+                  132.0500826026788,
+                  -66.02504394874654
+                ],
+                [
+                  -66.02504680472859,
+                  132.0500826026788,
+                  -485.58303285607485,
+                  99.03755840398723
+                ],
+                [
+                  33.01254287355583,
+                  -66.02504394874656,
+                  99.03755840398719,
+                  -337.0267067995516
+                ]
+              ],
+              "displacement_spectrum": [
+                -645.1435451023044,
+                -287.50793564334845,
+                -287.50790239002947,
+                -287.50787392149005
+              ],
+              "schur": [
+                -86.31514080016956,
+                0.00011185323373297251,
+                -193.83032067636827,
+                -193.8303216577601
+              ]
+            }
+          },
+          "hh0": [
+            -3038.4531169511192,
+            -3038.453095540098,
+            -3038.4531378694983,
+            -3038.453153330908
+          ],
+          "scalar_relaxed": -1677.4819909200091,
+          "scalar_pinned": -3037.110861720963,
+          "scalar_Schur_subtract_full_Q0": 9.216874932487906
+        },
+        {
+          "k": 0.08,
+          "pinned_coeff": [
+            0.009085868887119581,
+            0.008428133050160802,
+            0.007127754269835578,
+            0.007125908502530208
+          ],
+          "V": 3.67193464690754e-05,
+          "TT": 0.00712683138697129,
+          "inferred_scalar": -0.003501251668418009,
+          "phases": {
+            "cos": {
+              "hh": [
+                -3030.79104280875,
+                -3029.1346719293924,
+                -3025.8288313768344,
+                -3025.828863834582
+              ],
+              "hu": [
+                [
+                  -1303.2832459334,
+                  2606.5664952794123,
+                  -3909.849769670185,
+                  1954.9248635086328
+                ],
+                [
+                  -4149.940572641276,
+                  -544.2544983821123,
+                  816.3817692581176,
+                  -408.19086467465286
+                ],
+                [
+                  -1.0268960869964752e-05,
+                  -3.1638126210071864e-05,
+                  6.733846083002195e-06,
+                  1.2999732978898468e-05
+                ],
+                [
+                  -7.5080264219058805e-06,
+                  4.570106226014866e-06,
+                  1.3643998312812604e-06,
+                  1.0188119371072373e-05
+                ]
+              ],
+              "uu": [
+                [
+                  -6937.8012307211175,
+                  1759.0611883541571,
+                  -2638.5917799627673,
+                  1319.2958730846267
+                ],
+                [
+                  1759.0611883541562,
+                  -9576.393135200591,
+                  5277.183611713554,
+                  -2638.591764448096
+                ],
+                [
+                  -2638.5917799627673,
+                  5277.183611713555,
+                  -13974.046384872514,
+                  3957.8876858993253
+                ],
+                [
+                  1319.2958730846276,
+                  -2638.591764448095,
+                  3957.887685899325,
+                  -8037.214507319628
+                ]
+              ],
+              "displacement_spectrum": [
+                -20350.643078746936,
+                -6058.270813226274,
+                -6058.270713027803,
+                -6058.270653112853
+              ],
+              "schur": [
+                -1674.5001162766305,
+                0.0001622062295609794,
+                -3025.8288313768344,
+                -3025.828863834582
+              ]
+            },
+            "sin": {
+              "hh": [
+                -7.578222475583745,
+                -9.240642056412144,
+                -12.558525874058649,
+                -12.558525911938013
+              ],
+              "hu": [
+                [
+                  2.249056195826416,
+                  -4.498129222154358,
+                  6.747211594770887,
+                  -3.373604923167263
+                ],
+                [
+                  12.65991679677799,
+                  1.6603151839614085,
+                  -2.4904864184379942,
+                  1.245226573021439
+                ],
+                [
+                  -7.200047077475665e-06,
+                  3.339658855646959e-06,
+                  3.562191860728639e-06,
+                  -7.503320884807137e-06
+                ],
+                [
+                  7.508082339333267e-06,
+                  -3.410642347365844e-06,
+                  1.091862391353629e-05,
+                  4.253799908555947e-06
+                ]
+              ],
+              "uu": [
+                [
+                  -19.8810889190017,
+                  2.7993826150554475,
+                  -4.199064302121942,
+                  2.0995308647834294
+                ],
+                [
+                  2.799382615055449,
+                  -24.080171700716548,
+                  8.398132157116319,
+                  -4.199071790976882
+                ],
+                [
+                  -4.199064302121944,
+                  8.398132157116319,
+                  -31.07853385320677,
+                  6.298601670977083
+                ],
+                [
+                  2.09953086478343,
+                  -4.199071790976884,
+                  6.2986016709770825,
+                  -21.63071795392404
+                ]
+              ],
+              "displacement_spectrum": [
+                -41.22631608220016,
+                -18.481414578444618,
+                -18.48139970881838,
+                -18.481382057385925
+              ],
+              "schur": [
+                -5.5844111781931955,
+                0.0001766692751328236,
+                -12.558525874051627,
+                -12.558525911929948
+              ]
+            }
+          },
+          "hh0": [
+            -3038.4531169511192,
+            -3038.453095540098,
+            -3038.4531378694983,
+            -3038.453153330908
+          ],
+          "scalar_relaxed": -1680.0845274548237,
+          "scalar_pinned": -3038.369265284334,
+          "scalar_Schur_subtract_full_Q0": 147.187997301523
+        },
+        {
+          "k": 0.24,
+          "pinned_coeff": [
+            0.009084482094352352,
+            0.008422477612855372,
+            0.007113979178064743,
+            0.007113307809989655
+          ],
+          "V": 5.497959834356024e-06,
+          "TT": 0.0071136434940627866,
+          "inferred_scalar": -0.0035409873851791705,
+          "phases": {
+            "cos": {
+              "hh": [
+                -2970.576142872519,
+                -2955.824354764707,
+                -2926.983900366563,
+                -2926.9839149031723
+              ],
+              "hu": [
+                [
+                  -1285.5286918673846,
+                  2571.0574032051263,
+                  -3856.586114857044,
+                  1928.2930622952063
+                ],
+                [
+                  -4049.5082098143794,
+                  -531.0830545443109,
+                  796.6245861860091,
+                  -398.31228239865095
+                ],
+                [
+                  -4.033087542877281e-06,
+                  -1.1200911374589614e-05,
+                  3.96351003384714e-06,
+                  1.1937234008551317e-05
+                ],
+                [
+                  1.1382514462456868e-05,
+                  6.997977014131522e-06,
+                  -4.5031130251790376e-07,
+                  -2.443080809414916e-06
+                ]
+              ],
+              "uu": [
+                [
+                  -6780.0095026010495,
+                  1736.6995847937442,
+                  -2605.0493952962643,
+                  1302.5246815603232
+                ],
+                [
+                  1736.699584793744,
+                  -9385.059009764644,
+                  5210.09882489433,
+                  -2605.0493834064096
+                ],
+                [
+                  -2605.0493952962643,
+                  5210.098824894329,
+                  -13726.808230919602,
+                  3907.5740933820402
+                ],
+                [
+                  1302.5246815603236,
+                  -2605.04938340641,
+                  3907.5740933820407,
+                  -7865.446802835768
+                ]
+              ],
+              "displacement_spectrum": [
+                -20022.344167480533,
+                -5911.659866744223,
+                -5911.659788018676,
+                -5911.65972387762
+              ],
+              "schur": [
+                -1629.3500327345218,
+                0.000264247934865125,
+                -2926.983900366563,
+                -2926.9839149031723
+              ]
+            },
+            "sin": {
+              "hh": [
+                -67.12242426342893,
+                -81.92917652284922,
+                -110.87835608358846,
+                -110.8784127716844
+              ],
+              "hu": [
+                [
+                  20.029892059045913,
+                  -40.05977669159701,
+                  60.08964575742503,
+                  -30.044843696152533
+                ],
+                [
+                  112.24390644477222,
+                  14.720505743460961,
+                  -22.080764218285353,
+                  11.040393653715432
+                ],
+                [
+                  6.3859078757476624e-06,
+                  1.2855149478547778e-05,
+                  -4.276284504622865e-06,
+                  -1.0131066458193116e-06
+                ],
+                [
+                  -1.7797740154144814e-05,
+                  -2.3497714418776832e-06,
+                  -6.849192145250302e-06,
+                  2.15918026672721e-05
+                ]
+              ],
+              "uu": [
+                [
+                  -176.33941787395037,
+                  24.961461402518232,
+                  -37.442218514441166,
+                  18.721101695339627
+                ],
+                [
+                  24.961461402518232,
+                  -213.78163722511871,
+                  74.88438895321312,
+                  -37.44220114789996
+                ],
+                [
+                  -37.44221851444116,
+                  74.88438895321313,
+                  -276.18532659364985,
+                  56.16329615263208
+                ],
+                [
+                  18.721101695339616,
+                  -37.44220114789996,
+                  56.163296152632064,
+                  -191.94037133024102
+                ]
+              ],
+              "displacement_spectrum": [
+                -366.67063034416753,
+                -163.85873191540992,
+                -163.8587134308445,
+                -163.85867733253795
+              ],
+              "schur": [
+                -49.34232434558693,
+                0.0001924082106086189,
+                -110.87835608358728,
+                -110.8784127716802
+              ]
+            }
+          },
+          "hh0": [
+            -3038.4531169511192,
+            -3038.453095540098,
+            -3038.4531378694983,
+            -3038.453153330908
+          ],
+          "scalar_relaxed": -1678.6923570801089,
+          "scalar_pinned": -3037.698567135948,
+          "scalar_Schur_subtract_full_Q0": 16.370983104472597
+        },
+        {
+          "k": 0.4,
+          "pinned_coeff": [
+            0.009097945693288338,
+            0.0084182492487271,
+            0.007102851529488998,
+            0.007102907959005382
+          ],
+          "V": 1.8150483081685478e-06,
+          "TT": 0.007102879744260002,
+          "inferred_scalar": -0.00352670560734006,
+          "phases": {
+            "cos": {
+              "hh": [
+                -2855.767610185306,
+                -2815.654028901725,
+                -2740.4387823627203,
+                -2740.4387571920834
+              ],
+              "hu": [
+                [
+                  -1251.1253955353618,
+                  2502.2509133170797,
+                  -3753.376406865603,
+                  1876.6881784905722
+                ],
+                [
+                  -3857.479721662551,
+                  -505.8990099764645,
+                  758.8485425850229,
+                  -379.42420727407796
+                ],
+                [
+                  -2.5298877655148675e-05,
+                  2.257185156124495e-05,
+                  -1.9184556187287505e-05,
+                  8.609552512673729e-06
+                ],
+                [
+                  1.3114586384638908e-05,
+                  -3.238770919813581e-05,
+                  -1.2429518132633568e-05,
+                  -2.4476372571083533e-07
+                ]
+              ],
+              "uu": [
+                [
+                  -6477.934956721472,
+                  1693.196285113663,
+                  -2539.794380176486,
+                  1269.8972362611694
+                ],
+                [
+                  1693.1962851136634,
+                  -9017.729437645698,
+                  5079.589036221705,
+                  -2539.794491103059
+                ],
+                [
+                  -2539.7943801764873,
+                  5079.589036221707,
+                  -13250.720618172627,
+                  3809.6917423143095
+                ],
+                [
+                  1269.8972362611698,
+                  -2539.79449110306,
+                  3809.69174231431,
+                  -7536.1826457807565
+                ]
+              ],
+              "displacement_spectrum": [
+                -19388.557133308892,
+                -5631.33695948329,
+                -5631.336792951407,
+                -5631.33677257697
+              ],
+              "schur": [
+                -1543.8408286017261,
+                0.00020050102284585591,
+                -2740.4387823627203,
+                -2740.438757192083
+              ]
+            },
+            "sin": {
+              "hh": [
+                -180.58642873545818,
+                -220.85680817170658,
+                -296.3755856018942,
+                -296.3756132145233
+              ],
+              "hu": [
+                [
+                  54.481733128316975,
+                  -108.96336146287288,
+                  163.44504255694727,
+                  -81.72251078425433
+                ],
+                [
+                  302.5766060583142,
+                  39.68214855425401,
+                  -59.523203099757424,
+                  29.761653760558694
+                ],
+                [
+                  -9.54786582132111e-06,
+                  3.0011112996866002e-05,
+                  -4.307839665879443e-05,
+                  1.9488616021858653e-05
+                ],
+                [
+                  -8.795675291533742e-06,
+                  -3.065656269017824e-05,
+                  6.527609924239265e-06,
+                  -7.388190215584973e-06
+                ]
+              ],
+              "uu": [
+                [
+                  -475.7463738707064,
+                  68.06103883935538,
+                  -102.091618790793,
+                  51.04575410750754
+                ],
+                [
+                  68.06103883935532,
+                  -577.837933369322,
+                  204.18298880470095,
+                  -102.09150953352486
+                ],
+                [
+                  -102.09161879079295,
+                  204.18298880470104,
+                  -747.9903952682594,
+                  153.1372852947319
+                ],
+                [
+                  51.045754107507534,
+                  -102.09150953352489,
+                  153.13728529473187,
+                  -518.2845604995875
+                ]
+              ],
+              "displacement_spectrum": [
+                -994.711602881322,
+                -441.7159420467039,
+                -441.715929252763,
+                -441.71578882708565
+              ],
+              "schur": [
+                -132.09586729879388,
+                0.00021826692281479154,
+                -296.3755856018909,
+                -296.3756132145213
+              ]
+            }
+          },
+          "hh0": [
+            -3038.4531169511192,
+            -3038.453095540098,
+            -3038.4531378694983,
+            -3038.453153330908
+          ],
+          "scalar_relaxed": -1675.93669590052,
+          "scalar_pinned": -3036.3540389207637,
+          "scalar_Schur_subtract_full_Q0": 5.905497664054261
+        },
+        {
+          "k": 0.48,
+          "pinned_coeff": [
+            0.009107520588216322,
+            0.00841595698350803,
+            0.007095709549506846,
+            0.007095748626992122
+          ],
+          "V": 1.1493037172121233e-06,
+          "TT": 0.007095729088322027,
+          "inferred_scalar": -0.0035146909314699073,
+          "phases": {
+            "cos": {
+              "hh": [
+                -2781.026483475476,
+                -2724.115999297709,
+                -2620.4701706928063,
+                -2620.4700810846425
+              ],
+              "hu": [
+                [
+                  -1228.3074043831202,
+                  2456.6152628427553,
+                  -3684.922934524484,
+                  1842.4613995937202
+                ],
+                [
+                  -3732.0757848642297,
+                  -489.4526650175869,
+                  734.1791735741294,
+                  -367.0893730571804
+                ],
+                [
+                  -4.50817831859568e-05,
+                  0.00010609544791371443,
+                  -0.00014693603523168274,
+                  4.580135997203337e-05
+                ],
+                [
+                  2.0899466283117977e-05,
+                  -9.07515367265092e-05,
+                  3.157863994778273e-07,
+                  -3.332507936542557e-05
+                ]
+              ],
+              "uu": [
+                [
+                  -6280.378326921016,
+                  1664.2122134845488,
+                  -2496.3181565648147,
+                  1248.1593174959148
+                ],
+                [
+                  1664.2122134845492,
+                  -8776.696744034472,
+                  4992.637370810517,
+                  -2496.3186406850155
+                ],
+                [
+                  -2496.318156564816,
+                  4992.637370810518,
+                  -12937.228272134196,
+                  3744.477864053663
+                ],
+                [
+                  1248.1593174959153,
+                  -2496.3186406850164,
+                  3744.4778640536633,
+                  -7320.510827521122
+                ]
+              ],
+              "displacement_spectrum": [
+                -18969.997903404532,
+                -5448.272515731267,
+                -5448.271931814035,
+                -5448.271819660974
+              ],
+              "schur": [
+                -1488.6162894146892,
+                0.0002512025939722662,
+                -2620.470170692804,
+                -2620.470081084641
+              ]
+            },
+            "sin": {
+              "hh": [
+                -254.4007799794801,
+                -311.54100562525014,
+                -415.6255113422345,
+                -415.6256034288293
+              ],
+              "hu": [
+                [
+                  77.33003806000445,
+                  -154.65961725622617,
+                  231.9894268731873,
+                  -115.99475845043628
+                ],
+                [
+                  426.81539157599036,
+                  55.97568715337073,
+                  -83.96338690881876,
+                  41.98188458681089
+                ],
+                [
+                  -4.129622282630952e-05,
+                  0.00013523217975063644,
+                  -0.00014362749980173983,
+                  6.475947398476616e-05
+                ],
+                [
+                  3.840355025308929e-05,
+                  -7.325636820934355e-05,
+                  -2.0785158680141792e-05,
+                  -3.2125736459470395e-05
+                ]
+              ],
+              "uu": [
+                [
+                  -671.4682828315872,
+                  96.76389745713354,
+                  -145.14608518733385,
+                  72.57277860165274
+                ],
+                [
+                  96.76389745713354,
+                  -816.6141498420403,
+                  290.2911090316606,
+                  -145.14556276347744
+                ],
+                [
+                  -145.14608518733388,
+                  290.29110903166077,
+                  -1058.5232667751973,
+                  217.71848439140652
+                ],
+                [
+                  72.57277860165273,
+                  -145.14556276347744,
+                  217.71848439140643,
+                  -731.9459274184136
+                ]
+              ],
+              "displacement_spectrum": [
+                -1409.2920677607258,
+                -623.0867821860625,
+                -623.0867137615404,
+                -623.0860631589088
+              ],
+              "schur": [
+                -185.44884844726192,
+                0.00013063839526239462,
+                -415.62551134220143,
+                -415.6256034288176
+              ]
+            }
+          },
+          "hh0": [
+            -3038.4531169511192,
+            -3038.453095540098,
+            -3038.4531378694983,
+            -3038.453153330908
+          ],
+          "scalar_relaxed": -1674.0651378619511,
+          "scalar_pinned": -3035.427263454956,
+          "scalar_Schur_subtract_full_Q0": 4.106673249589353
+        }
+      ],
+      "V_to_TT": 0.0018535201811148377,
+      "inferred_S_to_TT": -0.49732473173876734,
+      "V_suppression": 638.2913752669012,
+      "direct_S_first_slope_to_TT": 2.636639958893224,
+      "sensitivity": [
+        {
+          "count": 2,
+          "degree": 1,
+          "max_k": 0.16,
+          "direct_intercept": -1.1652280848196304,
+          "direct_slope_over_TT": 2.6500640505882083,
+          "fitted_S_over_TT": -0.48924730610401784,
+          "V_over_TT": 0.006380573594672897
+        },
+        {
+          "count": 3,
+          "degree": 2,
+          "max_k": 0.24,
+          "direct_intercept": -1.16522827874931,
+          "direct_slope_over_TT": 2.655008035129287,
+          "fitted_S_over_TT": -0.48827179224223827,
+          "V_over_TT": 0.00692601974447226
+        },
+        {
+          "count": 4,
+          "degree": 2,
+          "max_k": 0.32,
+          "direct_intercept": -1.1652283155477532,
+          "direct_slope_over_TT": 2.656464711493369,
+          "fitted_S_over_TT": -0.4906359448368425,
+          "V_over_TT": 0.005607969146898691
+        },
+        {
+          "count": 4,
+          "degree": 3,
+          "max_k": 0.32,
+          "direct_intercept": -1.1652282699877752,
+          "direct_slope_over_TT": 2.654538216750745,
+          "fitted_S_over_TT": -0.48770912865913657,
+          "V_over_TT": 0.00723971314718764
+        },
+        {
+          "count": 6,
+          "degree": 2,
+          "max_k": 0.48,
+          "direct_intercept": -1.1652284045510009,
+          "direct_slope_over_TT": 2.6582031260000503,
+          "fitted_S_over_TT": -0.4931658373279035,
+          "V_over_TT": 0.004190765474532877
+        },
+        {
+          "count": 6,
+          "degree": 3,
+          "max_k": 0.48,
+          "direct_intercept": -1.1652283056257409,
+          "direct_slope_over_TT": 2.6564328718608503,
+          "fitted_S_over_TT": -0.49107194581055624,
+          "V_over_TT": 0.005388805824248734
+        }
+      ]
+    }
+  },
+  "pullback": {
+    "pinned": {
+      "max_displacement_error": 0.014166960912005255,
+      "exact_geodesic": {
+        "stable_objective": 0.005698508452207027,
+        "lower_bound": 0.003090558111794709,
+        "upper_bound": 0.006181012650046178,
+        "max_abs_edge_fraction": 0.009944074614813916
+      },
+      "three_point_curve": {
+        "stable_objective": 0.005698508452213316,
+        "lower_bound": 0.0030905581118007407,
+        "upper_bound": 0.006181012650054191,
+        "max_abs_edge_fraction": 0.00994407461469787
+      }
+    },
+    "optimized": {
+      "max_displacement_error": 3.7415837731910595e-08,
+      "exact_geodesic": {
+        "stable_objective": 5.885651316808236e-14,
+        "lower_bound": 3.329001586723862e-14,
+        "upper_bound": 6.658003166956751e-14,
+        "max_abs_edge_fraction": 1.0292134602259146e-07
+      },
+      "three_point_curve": {
+        "stable_objective": 5.885685016059464e-14,
+        "lower_bound": 3.3290210233176116e-14,
+        "upper_bound": 6.658042040139182e-14,
+        "max_abs_edge_fraction": 1.0292223544268522e-07
+      }
+    },
+    "analytic_inverse": {
+      "max_displacement_error": 0.0,
+      "exact_geodesic": {
+        "stable_objective": 2.768984768684799e-30,
+        "lower_bound": 1.60542942267613e-30,
+        "upper_bound": 3.2108588453522596e-30,
+        "max_abs_edge_fraction": 5.81320322712274e-16
+      },
+      "three_point_curve": {
+        "stable_objective": 9.430807393118403e-22,
+        "lower_bound": 5.174710306634557e-22,
+        "upper_bound": 1.03494206132164e-21,
+        "max_abs_edge_fraction": 7.716383088052224e-11
+      }
+    },
+    "optimizer": [
+      {
+        "success": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "value": -3.903634437309269e-13,
+        "reevaluated": -3.903634437309269e-13,
+        "gradient_at_return": 4.0903342171059794e-07,
+        "gradient_linf": 4.0903342171059794e-07,
+        "iterations": 61,
+        "max_inner": 0.009877401967605618,
+        "max_outer": 0.010275043871625771
+      },
+      {
+        "success": false,
+        "message": "ABNORMAL: ",
+        "value": 0.0052230579089487875,
+        "reevaluated": 0.005223057908965968,
+        "gradient_at_return": 1.141016397187721e-06,
+        "gradient_linf": 1.141016397187721e-06,
+        "iterations": 17,
+        "max_inner": 0.0013273897295988317,
+        "max_outer": 3.090987167648439e-07
+      },
+      {
+        "success": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "value": 0.005223057908584499,
+        "reevaluated": 0.005223057908584499,
+        "gradient_at_return": 1.7345091886165353e-06,
+        "gradient_linf": 1.7345091886165353e-06,
+        "iterations": 30,
+        "max_inner": 0.001830775767834149,
+        "max_outer": 2.81521959727562e-07
+      }
+    ],
+    "ratios": {
+      "direct_abs": 14597956196.280596,
+      "stable": 96819799847.67407,
+      "pinned": 0.005698508452213316,
+      "raw_at_opt": -3.903634437309269e-13,
+      "stable_at_opt": 5.885685016059464e-14,
+      "constant_origin": 410.1787530645805
+    }
+  }
+}

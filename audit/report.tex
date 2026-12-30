@@ -1,0 +1,57 @@
+% Pandoc template for the audit. All data and prose are in the adjacent Markdown and JSON files.
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=20mm,bottom=19mm,left=19mm,right=19mm,headheight=15pt,headsep=6.5mm,footskip=11mm]{geometry}
+\usepackage{fontspec,unicode-math}
+\setmainfont{texgyrepagella}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\setsansfont{Avenir Next}
+\setmonofont[Scale=0.82]{Menlo}
+\setmathfont{texgyrepagella-math.otf}
+\usepackage{graphicx,array,longtable,booktabs,calc,etoolbox,enumitem,ragged2e}
+\usepackage[table]{xcolor}
+\usepackage{titlesec,fancyhdr,xurl,hyperref,bookmark}
+\definecolor{ink}{HTML}{122E45}
+\definecolor{teal}{HTML}{006D73}
+\definecolor{muted}{HTML}{496476}
+\definecolor{lite}{HTML}{BED5DC}
+\definecolor{bodycolor}{HTML}{183242}
+\hypersetup{pdfauthor={Independent technical audit},pdftitle={Gravity 2 / Independent technical audit},
+ colorlinks=true,linkcolor=teal,urlcolor=teal,filecolor=teal,bookmarksopen=true,bookmarksdepth=1,
+ pdfdisplaydoctitle=true}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\fontsize{8.6}{9}\selectfont\bfseries\color{teal}GRAVITY 2\quad\textcolor{muted}{/}\quad TECHNICAL AUDIT}
+\fancyhead[R]{\sffamily\fontsize{8.6}{9}\selectfont\color{muted}26 DEC 2026}
+\fancyfoot[L]{\sffamily\fontsize{8.4}{9}\selectfont\color{muted}A SPHERE, DOUBLING\quad\textcolor{teal}{/}\quad THE DARK CELL}
+\fancyfoot[R]{\sffamily\small\bfseries\color{teal}\thepage}
+\renewcommand{\headrule}{\color{lite}\hrule width\headwidth height0.55pt}
+\renewcommand{\footrule}{\color{lite}\hrule width\headwidth height0.40pt\vskip3pt}
+\titleformat{\section}{\sffamily\bfseries\color{ink}\fontsize{18.8}{22.3}\selectfont}{}{0em}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{teal}\fontsize{12.6}{15}\selectfont}{}{0em}{}
+\titlespacing*{\section}{0pt}{0em}{0.65em}
+\titlespacing*{\subsection}{0pt}{0.78em}{.35em}
+\newcounter{none}
+\setcounter{secnumdepth}{-1}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6.1pt plus 0.4pt minus 0.5pt}
+\setlength{\tabcolsep}{5.0pt}
+\setlength\LTpre{5pt}
+\setlength\LTpost{5pt}
+\setlength\LTleft{0pt plus 1fill}
+\setlength\LTright{0pt plus 1fill}
+\setlength{\emergencystretch}{1.7em}
+\setlist{leftmargin=1.55em,topsep=3pt,itemsep=5pt,parsep=0pt,labelsep=.5em}
+\setlist[enumerate]{font=\sffamily\bfseries\color{teal}}
+\setlist[itemize]{label=\textcolor{teal}{\textbullet}}
+\providecommand{\tightlist}{}
+\newcommand{\pandocbounded}[1]{\makebox[\linewidth][c]{\resizebox{.986\linewidth}{!}{#1}}}
+\newcommand{\passthrough}[1]{#1}
+\AtBeginEnvironment{longtable}{\sffamily\fontsize{9.55}{11.8}\selectfont\renewcommand{\arraystretch}{1.21}\arrayrulecolor{teal}\color{ink}}
+\raggedbottom
+\widowpenalty=4000 \clubpenalty=4000
+\begin{document}
+\color{bodycolor}
+\fontsize{11.75}{16.1}\selectfont
+\RaggedRight
+\hyphenpenalty=3000
+$body$
+\end{document}

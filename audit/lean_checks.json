@@ -1,0 +1,1960 @@
+{
+  "summary": {
+    "toolchain": "leanprover/lean4:v4.29.0-rc8",
+    "totals": {
+      "modules": 121,
+      "all_thmInfo": 2632,
+      "Realization_root": 2589,
+      "YM194_filter": 1636,
+      "Nine_module_all": 13
+    },
+    "dependencies": {
+      "all_thmInfo": "#[propext, Quot.sound, Classical.choice]",
+      "Nine_module_all": "#[]"
+    },
+    "inventory": {
+      "count": 2632,
+      "source_headings": 1311,
+      "inline_attributes": {
+        "@[simp]": 25
+      },
+      "source_inside_filter": 1307,
+      "source_outside_filter": 4,
+      "filtered_without_heading": 329,
+      "retained_simp_suffixed": 128,
+      "retained_eq_numbered": 120,
+      "exclusions": {
+        "._proof_": 953,
+        "namespace": 43
+      }
+    },
+    "lexical_theorem_lemma_matches": 1286,
+    "warnings": 74,
+    "warning_categories": {
+      "unused simp argument": 40,
+      "reducibility": 2,
+      "unreachable tactic": 3,
+      "unused tactic": 4,
+      "unused variable": 5,
+      "deprecated name": 9,
+      "tactic style": 5,
+      "unused section variable": 6
+    },
+    "flagged_source_files": [],
+    "margin_occurrences": 77,
+    "label_kinds": {
+      "theorem": 71,
+      "def": 1,
+      "module": 2,
+      "shorthand": 3
+    },
+    "distinct_named_declarations": 64
+  },
+  "modules": {
+    "Realization.Tenet.ComplexLift": {
+      "sha256": "1ca98d12a229f3afae748b45f7964c637ea49f699415565c97b314bc2b86b9d9",
+      "imports": [],
+      "source_matches": 4,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 13,
+      "YM194_filter": 0
+    },
+    "Realization.Tenet.TwinOctonion": {
+      "sha256": "898f4dada4ef1d18bcb0a81dd60b13b217b032ca9166972902dd0159b9aea308",
+      "imports": [
+        "Realization.Tenet.ComplexLift"
+      ],
+      "source_matches": 5,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 9,
+      "YM194_filter": 8
+    },
+    "Realization.Tenet.Composition": {
+      "sha256": "4b441dd19185ba9b270c612c20e8515588f07debf0179c3df3862ed6597a3746",
+      "imports": [],
+      "source_matches": 2,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 2,
+      "YM194_filter": 2
+    },
+    "Realization.Tenet.PrimeRung": {
+      "sha256": "ecfdfe0a0ad11554a3528c03dc24929e778bcb02771373f256d701c0726721ae",
+      "imports": [
+        "Realization.Tenet.ComplexLift",
+        "Realization.Tenet.Composition"
+      ],
+      "source_matches": 2,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 2,
+      "YM194_filter": 2
+    },
+    "Realization.Tenet.Octonion": {
+      "sha256": "82b768f54d04ea65a6ad72e69f0cf5c4c6ac1837926d52da003b4feb98468d88",
+      "imports": [
+        "Realization.Tenet.Composition"
+      ],
+      "source_matches": 5,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 25,
+      "YM194_filter": 25
+    },
+    "Realization.Tenet.TripleRung": {
+      "sha256": "1e16ee46cb25eaacb9a738187eee6e839569d568b61b5ad7f090ce387ea6f53f",
+      "imports": [],
+      "source_matches": 2,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 11,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.Eternal": {
+      "sha256": "b00ddbd0a8e3caefb91f6dfe1f2fdd646f50a568173a986b224df019f77b8523",
+      "imports": [
+        "Realization.Tenet.Octonion"
+      ],
+      "source_matches": 2,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 10,
+      "YM194_filter": 8
+    },
+    "Realization.Tenet.Sedenion": {
+      "sha256": "d5756c5eb7f35211eb2f01f5c315868ce2e9b41449d6a6f7f56a3b6754efd15a",
+      "imports": [
+        "Realization.Tenet.Octonion"
+      ],
+      "source_matches": 4,
+      "issues": [],
+      "warnings": 4,
+      "thmInfo": 24,
+      "YM194_filter": 24,
+      "warning_records": [
+        {
+          "line": 46,
+          "column": 6,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Oct.neg_a"
+        },
+        {
+          "line": 46,
+          "column": 17,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Oct.neg_b"
+        },
+        {
+          "line": 46,
+          "column": 52,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Oct.mk_a"
+        },
+        {
+          "line": 46,
+          "column": 62,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Oct.mk_b"
+        }
+      ]
+    },
+    "Realization.Tenet.Cocycle": {
+      "sha256": "f34c2b644da725bf3409cf30a6f5096cf70849cd4e94abaea6410a1d3db20fb9",
+      "imports": [],
+      "source_matches": 0,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 3,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.Tower": {
+      "sha256": "9e3033e0d0127c2e484b6c990d01b054b36de58d98f8f599ff8f60e1ebbeab63",
+      "imports": [
+        "Realization.Tenet.Sedenion",
+        "Realization.Tenet.Cocycle"
+      ],
+      "source_matches": 46,
+      "issues": [],
+      "warnings": 11,
+      "thmInfo": 72,
+      "YM194_filter": 61,
+      "warning_records": [
+        {
+          "line": 60,
+          "column": 89,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: c.szero"
+        },
+        {
+          "line": 74,
+          "column": 35,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: c.mzero"
+        },
+        {
+          "line": 118,
+          "column": 0,
+          "category": "reducibility",
+          "message": "Definition `Realization.Tenet.Tower.intCDBase` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`"
+        },
+        {
+          "line": 136,
+          "column": 0,
+          "category": "reducibility",
+          "message": "Definition `Realization.Tenet.Tower.cdzBase` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`"
+        },
+        {
+          "line": 309,
+          "column": 50,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: (cdzBase n).mzero"
+        },
+        {
+          "line": 310,
+          "column": 4,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: cdz_zadd n"
+        },
+        {
+          "line": 317,
+          "column": 4,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: cdz_zadd n"
+        },
+        {
+          "line": 323,
+          "column": 50,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: (cdzBase n).mzero"
+        },
+        {
+          "line": 330,
+          "column": 69,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: (cdzBase n).nzero"
+        },
+        {
+          "line": 364,
+          "column": 34,
+          "category": "unreachable tactic",
+          "message": "this tactic is never executed"
+        },
+        {
+          "line": 364,
+          "column": 34,
+          "category": "unused tactic",
+          "message": "'ring' tactic does nothing"
+        }
+      ]
+    },
+    "Realization.Tenet.Admissible": {
+      "sha256": "682fe86b6d91e63bd05fd56d0cb9be5afe6a644f7d083896101e266f2db247bf",
+      "imports": [],
+      "source_matches": 4,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 16,
+      "YM194_filter": 4
+    },
+    "Realization.Tenet.Keystone": {
+      "sha256": "6ec3939dd97fbb82af003a69ac1fe106d3357da13dac89a45f4dc40e2b28234a",
+      "imports": [],
+      "source_matches": 1,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 4,
+      "YM194_filter": 2
+    },
+    "Realization.Tenet.Weld": {
+      "sha256": "b1b2d09b793039dec8c365cb8a7ddd538d2716e216b9d7c4da112ea0989cbfe4",
+      "imports": [
+        "Realization.Tenet.Keystone"
+      ],
+      "source_matches": 1,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 4
+    },
+    "Realization.Tenet.Doubling": {
+      "sha256": "55ae8beeec1e497669515b54a61a8555009e855bca96969566ab4fa03fe88006",
+      "imports": [
+        "Realization.Tenet.Tower",
+        "Realization.Tenet.Composition"
+      ],
+      "source_matches": 7,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 12,
+      "YM194_filter": 7
+    },
+    "Realization.Tenet.Correspondence": {
+      "sha256": "8bad012abef306d40c3c886b5eeebb7abdaa3ab9c727918162d2d65857563a31",
+      "imports": [
+        "Realization.Tenet.TwinOctonion",
+        "Realization.Tenet.Doubling",
+        "Realization.Tenet.Weld"
+      ],
+      "source_matches": 9,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 15,
+      "YM194_filter": 9
+    },
+    "Realization.Tenet.LockEigenvalue": {
+      "sha256": "e284a2a810cf66ee350dd6799ce111000783b51f2cdd1936490cd791f022c900",
+      "imports": [],
+      "source_matches": 2,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 2,
+      "YM194_filter": 2
+    },
+    "Realization.Tenet.TwinEigenvalue": {
+      "sha256": "3eb8f3cca624bf6bc3db994a47fb3557936e3283f99f8bc6c1631bfa4187a2d1",
+      "imports": [
+        "Realization.Tenet.LockEigenvalue",
+        "Realization.Tenet.Admissible"
+      ],
+      "source_matches": 1,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 4,
+      "YM194_filter": 1
+    },
+    "Realization.Tenet.ThroneEigenvalue": {
+      "sha256": "7c9794fbd487cfc93c0b804398f642f855bacebbbc7042c0d60505364456ac79",
+      "imports": [
+        "Realization.Tenet.LockEigenvalue",
+        "Realization.Tenet.Admissible"
+      ],
+      "source_matches": 4,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 18,
+      "YM194_filter": 4
+    },
+    "Realization.Tenet.ZeroDivisorCount": {
+      "sha256": "33adfd6fafa5001ad39cb7da04769c4b0344f6466ee51353c2e17c6e420ef78c",
+      "imports": [],
+      "source_matches": 88,
+      "issues": [],
+      "warnings": 13,
+      "thmInfo": 389,
+      "YM194_filter": 141,
+      "warning_records": [
+        {
+          "line": 293,
+          "column": 35,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: true_and"
+        },
+        {
+          "line": 293,
+          "column": 56,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: false_and"
+        },
+        {
+          "line": 331,
+          "column": 59,
+          "category": "unused variable",
+          "message": "unused variable `hll`"
+        },
+        {
+          "line": 1055,
+          "column": 8,
+          "category": "deprecated name",
+          "message": "`Finset.filter_card_add_filter_neg_card_eq_card` has been deprecated: Use `Finset.card_filter_add_card_filter_not` instead"
+        },
+        {
+          "line": 1068,
+          "column": 63,
+          "category": "deprecated name",
+          "message": "`Nat.xor_eq_zero` has been deprecated: Use `Nat.xor_eq_zero_iff` instead"
+        },
+        {
+          "line": 1162,
+          "column": 8,
+          "category": "deprecated name",
+          "message": "`Finset.filter_card_add_filter_neg_card_eq_card` has been deprecated: Use `Finset.card_filter_add_card_filter_not` instead"
+        },
+        {
+          "line": 1173,
+          "column": 17,
+          "category": "deprecated name",
+          "message": "`Finset.filter_card_add_filter_neg_card_eq_card` has been deprecated: Use `Finset.card_filter_add_card_filter_not` instead"
+        },
+        {
+          "line": 1212,
+          "column": 17,
+          "category": "deprecated name",
+          "message": "`Finset.filter_card_add_filter_neg_card_eq_card` has been deprecated: Use `Finset.card_filter_add_card_filter_not` instead"
+        },
+        {
+          "line": 1233,
+          "column": 30,
+          "category": "unused variable",
+          "message": "unused variable `hd0`"
+        },
+        {
+          "line": 1284,
+          "column": 67,
+          "category": "deprecated name",
+          "message": "`Nat.xor_eq_zero` has been deprecated: Use `Nat.xor_eq_zero_iff` instead"
+        },
+        {
+          "line": 1286,
+          "column": 15,
+          "category": "deprecated name",
+          "message": "`Finset.filter_card_add_filter_neg_card_eq_card` has been deprecated: Use `Finset.card_filter_add_card_filter_not` instead"
+        },
+        {
+          "line": 1364,
+          "column": 64,
+          "category": "deprecated name",
+          "message": "`Nat.xor_eq_zero` has been deprecated: Use `Nat.xor_eq_zero_iff` instead"
+        },
+        {
+          "line": 1383,
+          "column": 64,
+          "category": "deprecated name",
+          "message": "`Nat.xor_eq_zero` has been deprecated: Use `Nat.xor_eq_zero_iff` instead"
+        }
+      ]
+    },
+    "Realization.Tenet.Generation.Boxes": {
+      "sha256": "b4202c73d26a5da0bef3a1ee2dfa2afdd663d9287f2f6787d9ab10cb4b489764",
+      "imports": [
+        "Realization.Tenet.ZeroDivisorCount"
+      ],
+      "source_matches": 5,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 19,
+      "YM194_filter": 14
+    },
+    "Realization.Tenet.Generation.Spinor": {
+      "sha256": "4f10275043f683d762c6944bd822011acd9b7e27ebb946d470905e38ec81038e",
+      "imports": [
+        "Realization.Tenet.Generation.Boxes"
+      ],
+      "source_matches": 9,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 11,
+      "YM194_filter": 10
+    },
+    "Realization.Tenet.Generation.Hypercharge": {
+      "sha256": "c742dcf678f8a06ede64496d24099c9eb30697b7a2789a6a371a181d2587f07f",
+      "imports": [
+        "Realization.Tenet.Generation.Spinor"
+      ],
+      "source_matches": 16,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 39,
+      "YM194_filter": 35
+    },
+    "Realization.Tenet.Generation.Forces": {
+      "sha256": "47e46d0495451bff55112a504f9a7bb3b361979d1d5dd43104ed591c209c92ae",
+      "imports": [
+        "Realization.Tenet.Generation.Hypercharge"
+      ],
+      "source_matches": 20,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 27,
+      "YM194_filter": 26
+    },
+    "Realization.Tenet.FreeWeave": {
+      "sha256": "7e1689e44f2261b9898ad7cf6556347286177fdcdf4c7880033d33569c1e474f",
+      "imports": [
+        "Realization.Tenet.ZeroDivisorCount"
+      ],
+      "source_matches": 8,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 8,
+      "YM194_filter": 8
+    },
+    "Realization.Tenet.Generation.Readings": {
+      "sha256": "180cbdb9a29258d60181c39d03ad4235b50185dbba8e8d6bf7667a07d3be784d",
+      "imports": [
+        "Realization.Tenet.Generation.Forces",
+        "Realization.Tenet.FreeWeave"
+      ],
+      "source_matches": 42,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 68,
+      "YM194_filter": 57
+    },
+    "Realization.Tenet.Generation.Circuit": {
+      "sha256": "c662b7293227bf3749244843e8fae114e591e3d6c1ff1198a42d60a57c728a01",
+      "imports": [
+        "Realization.Tenet.Generation.Readings"
+      ],
+      "source_matches": 35,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 61,
+      "YM194_filter": 40
+    },
+    "Realization.Tenet.Generation.CircuitA6": {
+      "sha256": "cdd8b5530736096525875c0aad977338cfd2abebfe8ef6ab93e5d92596ece841",
+      "imports": [
+        "Realization.Tenet.Generation.Circuit"
+      ],
+      "source_matches": 4,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 7,
+      "YM194_filter": 4
+    },
+    "Realization.Tenet.Generation.Gauge.Base": {
+      "sha256": "1823a75f874854eef5cd55e73aa4b54b1137258f47c59ee2887fac3c3e0fc99c",
+      "imports": [
+        "Realization.Tenet.Generation.Readings"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.Generation.Gauge.Gluons": {
+      "sha256": "0d0c9b08615210f6f545d0b97f50871e37fc4289fc2daa298a57ad11f41cc187",
+      "imports": [
+        "Realization.Tenet.Generation.Gauge.Base"
+      ],
+      "source_matches": 9,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 20,
+      "YM194_filter": 9
+    },
+    "Realization.Tenet.Generation.Gauge.Electroweak": {
+      "sha256": "5d62f464202c744002e3329d947e829f6559e52cab721ef0773fe5c63314ecc6",
+      "imports": [
+        "Realization.Tenet.Generation.Gauge.Base"
+      ],
+      "source_matches": 12,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 25,
+      "YM194_filter": 12
+    },
+    "Realization.Tenet.Generation.Gauge.StandardModel": {
+      "sha256": "1e959c64f22bb4518bc95ddeda7d1657dceb59718d98d122630aa11eee24eda3",
+      "imports": [
+        "Realization.Tenet.Generation.Gauge.Gluons",
+        "Realization.Tenet.Generation.Gauge.Electroweak"
+      ],
+      "source_matches": 8,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 16,
+      "YM194_filter": 8
+    },
+    "Realization.Tenet.Generation.Gauge.Unification": {
+      "sha256": "84b33100176b055e571f25c386d753646ab908cfda84cc73df0b7245261a2c19",
+      "imports": [
+        "Realization.Tenet.Generation.Gauge.StandardModel"
+      ],
+      "source_matches": 5,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 8,
+      "YM194_filter": 5
+    },
+    "Realization.Tenet.FieldCount": {
+      "sha256": "d0b78fae0759cd6f3be358d49842d59d8b6f0bc0720c5d9cf8f3faf8f60441aa",
+      "imports": [],
+      "source_matches": 9,
+      "issues": [],
+      "warnings": 1,
+      "thmInfo": 18,
+      "YM194_filter": 16,
+      "warning_records": [
+        {
+          "line": 81,
+          "column": 12,
+          "category": "tactic style",
+          "message": "Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+        }
+      ]
+    },
+    "Realization.Tenet.Generation.Gauge.Yukawa": {
+      "sha256": "710fd3dd6e62d56b2074a004a9df9fef160238b224b760b3628c31847401d6a6",
+      "imports": [
+        "Realization.Tenet.Generation.Gauge.StandardModel",
+        "Realization.Tenet.FieldCount"
+      ],
+      "source_matches": 13,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 23,
+      "YM194_filter": 16
+    },
+    "Realization.Tenet.Generation.Gauge.Masses": {
+      "sha256": "34f646a88bf50ae19d3b73143ae8481b937592c8b56a155630fd30ebf0044a6a",
+      "imports": [
+        "Realization.Tenet.Generation.Gauge.Yukawa",
+        "Realization.Tenet.Generation.Gauge.Unification"
+      ],
+      "source_matches": 20,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 36,
+      "YM194_filter": 20
+    },
+    "Realization.Tenet.Generation.Gauge.Lorentz": {
+      "sha256": "778d2508aff47e10fd00c35ecfcdd94aa2848a9e50f8806bf5a898206b13a62e",
+      "imports": [
+        "Realization.Tenet.Cocycle"
+      ],
+      "source_matches": 23,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 42,
+      "YM194_filter": 23
+    },
+    "Realization.Tenet.Generation.Gauge": {
+      "sha256": "b1f8dd539256108856c2873fc96a135f4fdc659ef439cb3222630af3df406fac",
+      "imports": [
+        "Realization.Tenet.Generation.Gauge.Base",
+        "Realization.Tenet.Generation.Gauge.Gluons",
+        "Realization.Tenet.Generation.Gauge.Electroweak",
+        "Realization.Tenet.Generation.Gauge.StandardModel",
+        "Realization.Tenet.Generation.Gauge.Unification",
+        "Realization.Tenet.Generation.Gauge.Masses",
+        "Realization.Tenet.Generation.Gauge.Lorentz",
+        "Realization.Tenet.Generation.Gauge.Yukawa"
+      ],
+      "source_matches": 0,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 0,
+      "YM194_filter": 0
+    },
+    "Realization.Tenet.Generation.CircuitT": {
+      "sha256": "6eb5a51c71336bb5626c5e5f8eea455bc57b3f1a4906212fe6463351af576ba5",
+      "imports": [
+        "Realization.Tenet.Generation.Circuit"
+      ],
+      "source_matches": 11,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 19,
+      "YM194_filter": 11
+    },
+    "Realization.Tenet.Generation": {
+      "sha256": "e83a89deea3494c319fc99303be6ab4ffc47511ae4552d436a23442f826c8d8c",
+      "imports": [
+        "Realization.Tenet.Generation.Boxes",
+        "Realization.Tenet.Generation.Spinor",
+        "Realization.Tenet.Generation.Hypercharge",
+        "Realization.Tenet.Generation.Forces",
+        "Realization.Tenet.Generation.Readings",
+        "Realization.Tenet.Generation.CircuitA6",
+        "Realization.Tenet.Generation.Gauge",
+        "Realization.Tenet.Generation.CircuitT",
+        "Realization.Tenet.Generation.Circuit"
+      ],
+      "source_matches": 0,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 0,
+      "YM194_filter": 0
+    },
+    "Realization.Tenet.Ascent": {
+      "sha256": "7d5e271cfde5a3c688b1aea3a9a60c5722596875ab11517ff765892b19944773",
+      "imports": [
+        "Realization.Tenet.ZeroDivisorCount"
+      ],
+      "source_matches": 16,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 28,
+      "YM194_filter": 20
+    },
+    "Realization.Tenet.FreeWeaveT": {
+      "sha256": "d9e7d20a08b6adf81de7520b9aa7949d147c1ad635ee59bbe06a526b01e43edc",
+      "imports": [
+        "Realization.Tenet.FreeWeave"
+      ],
+      "source_matches": 4,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 7,
+      "YM194_filter": 4
+    },
+    "Realization.Tenet.Periodicity": {
+      "sha256": "c9cdc4a42eb2f0c06db5f78bc238ac65fee84480795aa9416b235e79dee3423e",
+      "imports": [
+        "Realization.Tenet.Cocycle",
+        "Realization.Tenet.Generation.Circuit",
+        "Realization.Tenet.Ascent"
+      ],
+      "source_matches": 13,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 27,
+      "YM194_filter": 14
+    },
+    "Realization.Tenet.E8Core.Defs": {
+      "sha256": "18e5da52de246d65f4001d3d9a98a6a361d6084196a7c29a7b095b397dc83bab",
+      "imports": [
+        "Realization.Tenet.Cocycle"
+      ],
+      "source_matches": 5,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 7,
+      "YM194_filter": 5
+    },
+    "Realization.Tenet.E8Core.Chunk00": {
+      "sha256": "00062d2a106d2dfd245950316ac3b26b98bec7e1e729b09b0d07bf9e7f700d82",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk01": {
+      "sha256": "949bc7d90638a34f3bd14ce35be6c77f13e6d7a2738a2a46802a5ede4ab8218d",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk02": {
+      "sha256": "4d450d1c8eb14a47d4912eb4b0cadffae9bdb2e852d17516e2db0725a420c0fe",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk03": {
+      "sha256": "cfc5881761f83eeb712b831672598f7f76c4acbe91552f405642188f0e675fe4",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk04": {
+      "sha256": "1d905107ce77a0d60a0803788716cfa511d87991e2b5ce7eeaa35553284ac1aa",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk05": {
+      "sha256": "0aefcf1e269d3b53364f9a927d0f76dfe9faae6ad3a1286ed82c4096e28027b5",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk06": {
+      "sha256": "7289faa48ab25f8436d0c5003c3d7a5e3b0954ae5ba45291d1e07cd8d108f66e",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk07": {
+      "sha256": "389ea0874573d9d76194a59fa5778f28c6ad7cac684d68d9c2b437a95b155d06",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk08": {
+      "sha256": "030041014b36dcf10efc0670cecb39b9a759a265fa7b994d09eb0ed0f7fffc9b",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk09": {
+      "sha256": "32ab438bdf78c052fe053be81832a6ad1baabec84479d8e1972782a0328248d2",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk10": {
+      "sha256": "a0ae3ac127621c06e5b8960b2541d3e80b473c09fb378e995bbd394f581b020d",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk11": {
+      "sha256": "b23dda5434b24db83400df7cfdf40900761ad57b63a840801c8802730a3acc68",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk12": {
+      "sha256": "cb7d3d3eadf2d70f3e284bf92b374b5afbcdbd4f6b643179cc4ef3e6ba656416",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk13": {
+      "sha256": "e15121982d6fe667d92955911d39a5a9ec624562e1b65525d14158f4826337b7",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk14": {
+      "sha256": "cb2caa69ee1e96170b4195cdc82fb00d08c874f557c9944bb4e263d0c639bfa1",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk15": {
+      "sha256": "f65ab85d045975a04aa4dd06a910aa665b65c8455fe53e46923e721bd7dbcbcb",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk16": {
+      "sha256": "a2e82f0cf159b5d7dd07d1bbaac23f7504bde2a63608abd7ab154b3ea863e161",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk17": {
+      "sha256": "237123732c0285effec81986408915eacc4e9caf2fe7516b3ce121c8f9b4ee96",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk18": {
+      "sha256": "e322e355e81afcb8fa5ab09665c6b2cb59d743a836f442520335218c2123322c",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk19": {
+      "sha256": "4d500f656fadb509fc11a6508c904ebce52c18e6ae507522d2dea3986b295da7",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk20": {
+      "sha256": "8cc5e846e65c9fe2a87325416090c386caee357526e469f0951f6c010b241c0f",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk21": {
+      "sha256": "0be31457bd5405b63781c36ffdc8f1b053b77c961c0fd2c4988719d029eb3fa4",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk22": {
+      "sha256": "c874ebc1357de2173cbdd9a88120b55b6ddd97e079510e4852b0e56fd851ce87",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.Chunk23": {
+      "sha256": "2a81aaac9ac7aed0710edbf4e0f4b9e3ac9409c23d8a88002e4b418cf6d2ff22",
+      "imports": [
+        "Realization.Tenet.E8Core.Defs"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.E8Core.All": {
+      "sha256": "c7e62c8bcb3d553c11a42c10c7cf3e5859e3ce1fc28cc31b897aaf36d82526f1",
+      "imports": [
+        "Realization.Tenet.E8Core.Chunk00",
+        "Realization.Tenet.E8Core.Chunk01",
+        "Realization.Tenet.E8Core.Chunk02",
+        "Realization.Tenet.E8Core.Chunk03",
+        "Realization.Tenet.E8Core.Chunk04",
+        "Realization.Tenet.E8Core.Chunk05",
+        "Realization.Tenet.E8Core.Chunk06",
+        "Realization.Tenet.E8Core.Chunk07",
+        "Realization.Tenet.E8Core.Chunk08",
+        "Realization.Tenet.E8Core.Chunk09",
+        "Realization.Tenet.E8Core.Chunk10",
+        "Realization.Tenet.E8Core.Chunk11",
+        "Realization.Tenet.E8Core.Chunk12",
+        "Realization.Tenet.E8Core.Chunk13",
+        "Realization.Tenet.E8Core.Chunk14",
+        "Realization.Tenet.E8Core.Chunk15",
+        "Realization.Tenet.E8Core.Chunk16",
+        "Realization.Tenet.E8Core.Chunk17",
+        "Realization.Tenet.E8Core.Chunk18",
+        "Realization.Tenet.E8Core.Chunk19",
+        "Realization.Tenet.E8Core.Chunk20",
+        "Realization.Tenet.E8Core.Chunk21",
+        "Realization.Tenet.E8Core.Chunk22",
+        "Realization.Tenet.E8Core.Chunk23"
+      ],
+      "source_matches": 7,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 7,
+      "YM194_filter": 7
+    },
+    "Realization.Tenet.Survey": {
+      "sha256": "461101fd4dd14189d6ae06f2d72c9cb629775e68917d855d637fad1e13980ed5",
+      "imports": [
+        "Realization.Tenet.Cocycle"
+      ],
+      "source_matches": 7,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 19,
+      "YM194_filter": 8
+    },
+    "Realization.Tenet.Chirality": {
+      "sha256": "9b12c1b0b5dac4de1d615f4c2d95a3b6899e6b64e08ec606bbdf6df4f30ec6a9",
+      "imports": [
+        "Realization.Tenet.Cocycle"
+      ],
+      "source_matches": 4,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 5,
+      "YM194_filter": 4
+    },
+    "Realization.Tenet.ZeroDivisorFlags": {
+      "sha256": "e7e09450e448eeae19c725f09515fd2a24778491d35e8e6987e31cb0c74b4bb3",
+      "imports": [
+        "Realization.Tenet.Cocycle"
+      ],
+      "source_matches": 4,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 8,
+      "YM194_filter": 4
+    },
+    "Realization.Tenet.Latch": {
+      "sha256": "e27381eea2cd5d61609cb757c3ed2f8789560d4c7b09ba8607618281d58692f3",
+      "imports": [
+        "Realization.Tenet.Keystone"
+      ],
+      "source_matches": 12,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 29,
+      "YM194_filter": 12
+    },
+    "Realization.Tenet.SplitLaw": {
+      "sha256": "ee0a1aaf93d3798c40359be5412127190afdd73d1b1ef1029b9c651d6bce4406",
+      "imports": [],
+      "source_matches": 22,
+      "issues": [],
+      "warnings": 1,
+      "thmInfo": 52,
+      "YM194_filter": 35,
+      "warning_records": [
+        {
+          "line": 190,
+          "column": 123,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: List.length_append"
+        }
+      ]
+    },
+    "Realization.Tenet.SplitDoubling": {
+      "sha256": "18681a4c75abb2cc6da444fb89a89971a86682ec7b9c13b32cb5600914f8055d",
+      "imports": [
+        "Realization.Tenet.SplitLaw"
+      ],
+      "source_matches": 15,
+      "issues": [],
+      "warnings": 1,
+      "thmInfo": 17,
+      "YM194_filter": 15,
+      "warning_records": [
+        {
+          "line": 86,
+          "column": 67,
+          "category": "unused variable",
+          "message": "unused variable `hw`"
+        }
+      ]
+    },
+    "Realization.Tenet.MinimalThrone": {
+      "sha256": "07f84e7ae64c354d7efb6fdcf62d0cf0931d44b8914b58261fb0a1649ae3a480",
+      "imports": [
+        "Realization.Tenet.Keystone"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 3,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.Generation.Gauge.YukawaForced": {
+      "sha256": "58cc2bbde1032d1c04eb562becff1e922cb7863af8735184efd0c68a17e84886",
+      "imports": [
+        "Realization.Tenet.Generation.Gauge.Yukawa"
+      ],
+      "source_matches": 13,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 25,
+      "YM194_filter": 13
+    },
+    "Realization.Tenet.Generation.ReadingChannels": {
+      "sha256": "e7660377e375a39c01dbae0249da760db52d4f8437f3233f0cb03782405a6a5b",
+      "imports": [
+        "Realization.Tenet.Generation.Readings"
+      ],
+      "source_matches": 4,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 5,
+      "YM194_filter": 4
+    },
+    "Realization.Tenet.LatchBridge": {
+      "sha256": "5226f6cff837ad03becde32d1d6372ffdcee29982d3921151ff76e7a03cbc18b",
+      "imports": [
+        "Realization.Tenet.Correspondence",
+        "Realization.Tenet.ZeroDivisorCount",
+        "Realization.Tenet.Latch"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 12,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.OctonionMachine": {
+      "sha256": "8418af0acbd852f2f05acc95bc74ca0159ae2d0a742296531b7f4343ac821d29",
+      "imports": [
+        "Realization.Tenet.Cocycle"
+      ],
+      "source_matches": 11,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 21,
+      "YM194_filter": 11
+    },
+    "Realization.Tenet.OctonionMachine64": {
+      "sha256": "68236d1bf842cc7e467b67ede86ead40228aaa5b89f790bb17956ab23f6e6370",
+      "imports": [
+        "Realization.Tenet.OctonionMachine"
+      ],
+      "source_matches": 23,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 45,
+      "YM194_filter": 23
+    },
+    "Realization.Tenet.OctonionMachineLaw": {
+      "sha256": "1920e0ecbad7bd704fc82569de7635bd3a1e4ca2d7c2316cf4de52f2d75bd5e4",
+      "imports": [
+        "Realization.Tenet.ZeroDivisorCount"
+      ],
+      "source_matches": 47,
+      "issues": [],
+      "warnings": 13,
+      "thmInfo": 101,
+      "YM194_filter": 74,
+      "warning_records": [
+        {
+          "line": 58,
+          "column": 47,
+          "category": "unused variable",
+          "message": "unused variable `hwv`"
+        },
+        {
+          "line": 219,
+          "column": 102,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Nat.add_zero"
+        },
+        {
+          "line": 220,
+          "column": 56,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Nat.zero_xor"
+        },
+        {
+          "line": 222,
+          "column": 36,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: z0"
+        },
+        {
+          "line": 222,
+          "column": 40,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: zp"
+        },
+        {
+          "line": 222,
+          "column": 44,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: zq"
+        },
+        {
+          "line": 222,
+          "column": 48,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: zpq"
+        },
+        {
+          "line": 222,
+          "column": 73,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: zl'"
+        },
+        {
+          "line": 222,
+          "column": 78,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: eps_zero_left"
+        },
+        {
+          "line": 223,
+          "column": 37,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: if_true"
+        },
+        {
+          "line": 224,
+          "column": 4,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: ite_true"
+        },
+        {
+          "line": 224,
+          "column": 14,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: ite_false"
+        },
+        {
+          "line": 263,
+          "column": 88,
+          "category": "tactic style",
+          "message": "Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+        }
+      ]
+    },
+    "Realization.Tenet.EllChirality": {
+      "sha256": "2853a6460eb5238af6a92d90c17d5b26bcbd3db4a4141e751f95bc0f5e0bda7c",
+      "imports": [
+        "Realization.Tenet.Cocycle"
+      ],
+      "source_matches": 10,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 20,
+      "YM194_filter": 10
+    },
+    "Realization.Tenet.FloorHowe": {
+      "sha256": "1cda22d094df89ec87630e5300c4b8c900ce29c9ceaa173c6aae697ce518dc52",
+      "imports": [],
+      "source_matches": 4,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 8,
+      "YM194_filter": 4
+    },
+    "Realization.Tenet.Covariance": {
+      "sha256": "d2a4092d3f2e58796bc0121edf413ce77d6636d182e93d964dcc9d0416c9a102",
+      "imports": [],
+      "source_matches": 19,
+      "issues": [],
+      "warnings": 1,
+      "thmInfo": 27,
+      "YM194_filter": 25,
+      "warning_records": [
+        {
+          "line": 199,
+          "column": 84,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Matrix.one_apply"
+        }
+      ]
+    },
+    "Realization.Tenet.StressBalance": {
+      "sha256": "8b27a56fa21cc464bbb723df705953eeddaced7111f354a2679252147d2aa33d",
+      "imports": [
+        "Realization.Tenet.Covariance"
+      ],
+      "source_matches": 19,
+      "issues": [],
+      "warnings": 1,
+      "thmInfo": 19,
+      "YM194_filter": 19,
+      "warning_records": [
+        {
+          "line": 118,
+          "column": 61,
+          "category": "unused variable",
+          "message": "unused variable `hc`"
+        }
+      ]
+    },
+    "Realization.Tenet.InducedScalar": {
+      "sha256": "5fa9ae40d38058883d45e8239bf5f41bceec769db67ebe930801aa1568e49592",
+      "imports": [],
+      "source_matches": 12,
+      "issues": [],
+      "warnings": 7,
+      "thmInfo": 17,
+      "YM194_filter": 16,
+      "warning_records": [
+        {
+          "line": 75,
+          "column": 15,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Matrix.mul_apply"
+        },
+        {
+          "line": 75,
+          "column": 33,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Fin.sum_univ_four"
+        },
+        {
+          "line": 75,
+          "column": 52,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Matrix.one_apply"
+        },
+        {
+          "line": 84,
+          "column": 58,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Matrix.diagonal_apply"
+        },
+        {
+          "line": 89,
+          "column": 40,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Matrix.diagonal_apply"
+        },
+        {
+          "line": 89,
+          "column": 63,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Matrix.one_apply"
+        },
+        {
+          "line": 117,
+          "column": 55,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Matrix.one_apply"
+        }
+      ]
+    },
+    "Realization.Tenet.StressSpace": {
+      "sha256": "99ba8656499d6391dcd0d8cdf856180bcea36e49710a773447d9fc70f220362c",
+      "imports": [
+        "Realization.Tenet.Covariance",
+        "Realization.Tenet.StressBalance"
+      ],
+      "source_matches": 22,
+      "issues": [],
+      "warnings": 9,
+      "thmInfo": 30,
+      "YM194_filter": 27,
+      "warning_records": [
+        {
+          "line": 61,
+          "column": 0,
+          "category": "unused section variable",
+          "message": "automatically included section variable(s) unused in theorem `Realization.Tenet.StressSpace.pairOf_pairIdx`: [CharZero K]"
+        },
+        {
+          "line": 69,
+          "column": 0,
+          "category": "unused section variable",
+          "message": "automatically included section variable(s) unused in theorem `Realization.Tenet.StressSpace.pairSign_antisymm`: [CharZero K]"
+        },
+        {
+          "line": 88,
+          "column": 0,
+          "category": "unused section variable",
+          "message": "automatically included section variable(s) unused in theorem `Realization.Tenet.StressSpace.mom_transpose`: [CharZero K]"
+        },
+        {
+          "line": 110,
+          "column": 0,
+          "category": "unused section variable",
+          "message": "automatically included section variable(s) unused in theorem `Realization.Tenet.StressSpace.stressOf_transpose`: [CharZero K]"
+        },
+        {
+          "line": 112,
+          "column": 96,
+          "category": "unused tactic",
+          "message": "'ring' tactic does nothing"
+        },
+        {
+          "line": 112,
+          "column": 96,
+          "category": "unreachable tactic",
+          "message": "this tactic is never executed"
+        },
+        {
+          "line": 124,
+          "column": 0,
+          "category": "unused section variable",
+          "message": "automatically included section variable(s) unused in theorem `Realization.Tenet.StressSpace.oddOf_zero`: [CharZero K]"
+        },
+        {
+          "line": 128,
+          "column": 0,
+          "category": "unused section variable",
+          "message": "automatically included section variable(s) unused in theorem `Realization.Tenet.StressSpace.oddOf_add`: [CharZero K]"
+        },
+        {
+          "line": 272,
+          "column": 83,
+          "category": "tactic style",
+          "message": "Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+        }
+      ]
+    },
+    "Realization.Tenet.Transduction": {
+      "sha256": "927c00f2b6e6731f87a72bb421c2c261dd19e943c0b7e499abd017d681c804a1",
+      "imports": [],
+      "source_matches": 5,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 10,
+      "YM194_filter": 8
+    },
+    "Realization.Tenet.Lorentzian": {
+      "sha256": "2987d4ff18c0ee61bb1e99494b16ba87cda2e427f3bdacf35d8c1c562c33dbbe",
+      "imports": [
+        "Realization.Tenet.Covariance"
+      ],
+      "source_matches": 20,
+      "issues": [],
+      "warnings": 6,
+      "thmInfo": 22,
+      "YM194_filter": 22,
+      "warning_records": [
+        {
+          "line": 173,
+          "column": 55,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Matrix.diagonal_apply"
+        },
+        {
+          "line": 173,
+          "column": 78,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Matrix.one_apply"
+        },
+        {
+          "line": 177,
+          "column": 55,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Matrix.diagonal_apply"
+        },
+        {
+          "line": 177,
+          "column": 78,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Matrix.one_apply"
+        },
+        {
+          "line": 219,
+          "column": 48,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Matrix.diagonal_apply"
+        },
+        {
+          "line": 223,
+          "column": 35,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Matrix.one_mul"
+        }
+      ]
+    },
+    "Realization.Tenet.KernelSign": {
+      "sha256": "ead3bb9ad077e76298c4b526b74f65d4bfa0a055100645871833d3f247600a5d",
+      "imports": [
+        "Realization.Tenet.Covariance"
+      ],
+      "source_matches": 11,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 11,
+      "YM194_filter": 11
+    },
+    "Realization.Tenet.Scale": {
+      "sha256": "c043789cca6bf38032651ba8189558ebcae191ec9b4cd1cff3126702e98dfbc4",
+      "imports": [],
+      "source_matches": 11,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 11,
+      "YM194_filter": 11
+    },
+    "Realization.Tenet.HypercubicForms": {
+      "sha256": "2af7e6d0a88f8f9251e01f90b59878fb046ff758a1fe887963d94e0124a37a55",
+      "imports": [],
+      "source_matches": 7,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 7,
+      "YM194_filter": 7
+    },
+    "Realization.Feynman.DoublingConservation": {
+      "sha256": "397558b7ada7ad36968e203a9b9b44b9138957f5fbbec26a8793a34d7926af46",
+      "imports": [
+        "Realization.Tenet.ZeroDivisorCount"
+      ],
+      "source_matches": 6,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 6,
+      "YM194_filter": 6
+    },
+    "Realization.Feynman.Window": {
+      "sha256": "b72544d7d3b80ef07b0a7113b2fe563f2511201b9b2d37f0cff075851164e48e",
+      "imports": [
+        "Realization.Tenet.ZeroDivisorCount"
+      ],
+      "source_matches": 4,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 4,
+      "YM194_filter": 4
+    },
+    "Realization.Feynman.Channel": {
+      "sha256": "0a49b1950ebe4ba125a613148a1bd2947bd7e5d207b228626252b88832c79d6f",
+      "imports": [
+        "Realization.Tenet.ZeroDivisorCount"
+      ],
+      "source_matches": 2,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 2,
+      "YM194_filter": 2
+    },
+    "Realization.Feynman.Curvature": {
+      "sha256": "77e56737f969560db69432c880efd8ddba9d56b5413d7afa5f3ebafb28841dbc",
+      "imports": [
+        "Realization.Feynman.DoublingConservation"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 3,
+      "YM194_filter": 3
+    },
+    "Realization.Feynman.Charge": {
+      "sha256": "e962d1846387e7c13d478101d108f88f47f74f7223ba8987481e850a48d1cb8a",
+      "imports": [
+        "Realization.Tenet.ZeroDivisorCount"
+      ],
+      "source_matches": 3,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 7,
+      "YM194_filter": 3
+    },
+    "Realization.Feynman.Metric": {
+      "sha256": "053d95b43e7edd73c9c90eee34aac8462d2ee49c73c9dca6d71ebb24cf788839",
+      "imports": [
+        "Realization.Tenet.ZeroDivisorCount"
+      ],
+      "source_matches": 2,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 2,
+      "YM194_filter": 2
+    },
+    "Realization.Feynman.Depth": {
+      "sha256": "4558d74b4c152fc60b86a598ccc40a71c2dfa819e59ae1d98b7e571a36045c6a",
+      "imports": [
+        "Realization.Feynman.Window"
+      ],
+      "source_matches": 4,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 4,
+      "YM194_filter": 4
+    },
+    "Realization.Tenet.Selection": {
+      "sha256": "bd5930100e2a993dacc06d5ce73bfb441d3ae5dccfdd06c476dd21a90877f5c0",
+      "imports": [
+        "Realization.Tenet.Covariance",
+        "Realization.Tenet.StressBalance",
+        "Realization.Tenet.StressSpace",
+        "Realization.Tenet.Scale",
+        "Realization.Tenet.KernelSign"
+      ],
+      "source_matches": 44,
+      "issues": [],
+      "warnings": 2,
+      "thmInfo": 59,
+      "YM194_filter": 47,
+      "warning_records": [
+        {
+          "line": 473,
+          "column": 27,
+          "category": "unused simp argument",
+          "message": "This simp argument is unused: Matrix.diagonal_apply"
+        },
+        {
+          "line": 478,
+          "column": 82,
+          "category": "tactic style",
+          "message": "Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+        }
+      ]
+    },
+    "Realization.Tenet.ConformalScalar": {
+      "sha256": "55cab4662024ff9f8703b2489320dcf50f047d93f2f410eb18009ab695071994",
+      "imports": [
+        "Realization.Tenet.FieldCount"
+      ],
+      "source_matches": 16,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 28,
+      "YM194_filter": 25
+    },
+    "Realization.Tenet.SphereTear": {
+      "sha256": "bbf53068885b5721f0adce7ac4275084abb2766b10e6449f9403fceb87a3cb7a",
+      "imports": [
+        "Realization.Tenet.OctonionMachineLaw"
+      ],
+      "source_matches": 62,
+      "issues": [],
+      "warnings": 4,
+      "thmInfo": 147,
+      "YM194_filter": 73,
+      "warning_records": [
+        {
+          "line": 85,
+          "column": 25,
+          "category": "unreachable tactic",
+          "message": "this tactic is never executed"
+        },
+        {
+          "line": 73,
+          "column": 63,
+          "category": "tactic style",
+          "message": "Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+        },
+        {
+          "line": 85,
+          "column": 25,
+          "category": "unused tactic",
+          "message": "'abel' tactic does nothing"
+        },
+        {
+          "line": 445,
+          "column": 23,
+          "category": "unused tactic",
+          "message": "'done' tactic does nothing"
+        }
+      ]
+    },
+    "Realization.Tenet.NineOctahedron": {
+      "sha256": "541b30cd2d74afde014fc003a24958c4957d50231be7ddcd32ecbfea45604aa9",
+      "imports": [],
+      "source_matches": 13,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 13,
+      "YM194_filter": 13
+    },
+    "Realization.Tenet.Generation.ShellSteps": {
+      "sha256": "13c3abbee6ca0ec7b02bbe823fd023daef44a82f56c3c259cfe047bcb463a8d2",
+      "imports": [],
+      "source_matches": 9,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 9,
+      "YM194_filter": 9
+    },
+    "Realization.Tenet.Generation.AssociatorCount": {
+      "sha256": "e33165b9c191f84c16fa4c8b2e389006dca1c720b1bf642c512f68f59e443f80",
+      "imports": [
+        "Realization.Tenet.Cocycle"
+      ],
+      "source_matches": 91,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 171,
+      "YM194_filter": 93
+    },
+    "Realization.Tenet.Generation.Gauge.Lorentz64Boosts": {
+      "sha256": "cb7ede55b1f9159aaab3ea56bffa3cbff978ea4162215c39e5e73ec412f19b45",
+      "imports": [
+        "Realization.Tenet.Generation.Gauge.Lorentz"
+      ],
+      "source_matches": 19,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 41,
+      "YM194_filter": 22
+    },
+    "Realization.Tenet.Generation.Gauge.Lorentz64So10ClosureA": {
+      "sha256": "0290990d93fc5b500e425926aed13057a85687de4f7095e39d772c66241d4ea1",
+      "imports": [
+        "Realization.Tenet.Generation.Gauge.Lorentz64Boosts"
+      ],
+      "source_matches": 1,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 2,
+      "YM194_filter": 1
+    },
+    "Realization.Tenet.Generation.Gauge.Lorentz64So10ClosureB": {
+      "sha256": "7113f410d07b4b6ed8b96f9b8461c64d430f0ed67fae42b0076e08b721303cd9",
+      "imports": [
+        "Realization.Tenet.Generation.Gauge.Lorentz64Boosts"
+      ],
+      "source_matches": 1,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 2,
+      "YM194_filter": 1
+    },
+    "Realization.Tenet.Generation.Gauge.Lorentz64So10ClosureC": {
+      "sha256": "cd7dfc108548d66005b7b7dfaa5fceda0ff0535e284238a75e634b858d6c75e5",
+      "imports": [
+        "Realization.Tenet.Generation.Gauge.Lorentz64Boosts"
+      ],
+      "source_matches": 1,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 2,
+      "YM194_filter": 1
+    },
+    "Realization.Tenet.Generation.Gauge.Lorentz64Transfer": {
+      "sha256": "f51d3cc0b9f435dea3f5c0577747824d6b44b0f8a355dd69016668c7c6f47eb7",
+      "imports": [
+        "Realization.Tenet.Generation.Gauge.Lorentz64Boosts"
+      ],
+      "source_matches": 14,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 18,
+      "YM194_filter": 14
+    },
+    "Realization.Tenet.Generation.GenerationsAt256": {
+      "sha256": "ebafbba0a4688782beab913f11d18a2235c8d581d01d0937f8487df90186f3ec",
+      "imports": [
+        "Realization.Tenet.Generation.Gauge.Lorentz64Boosts"
+      ],
+      "source_matches": 18,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 34,
+      "YM194_filter": 18
+    },
+    "Realization.Tenet.Generation.GenerationsAt256Right": {
+      "sha256": "1f8610655dad5f32a2a50f832abe67c7c856448ff6fac5c13c0251f0cf814ea2",
+      "imports": [
+        "Realization.Tenet.Generation.GenerationsAt256"
+      ],
+      "source_matches": 5,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 10,
+      "YM194_filter": 5
+    },
+    "Realization.Tenet.CocycleBridge": {
+      "sha256": "19da9f35136d7ced973247e8eccecf9329559c4f76cc24d32656af124a0d70f8",
+      "imports": [
+        "Realization.Tenet.ZeroDivisorCount",
+        "Realization.Tenet.Cocycle"
+      ],
+      "source_matches": 2,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 5,
+      "YM194_filter": 3
+    },
+    "Realization.Tenet.Rung64CapstoneWeld": {
+      "sha256": "77ea452c7e4718c301d56c97385ed97ad79e459e321cb77bee7b816888a0a714",
+      "imports": [
+        "Realization.Tenet.Generation.Gauge.Lorentz64Transfer"
+      ],
+      "source_matches": 9,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 18,
+      "YM194_filter": 9
+    },
+    "Realization.Tenet.ConformalCurvatureDerivation": {
+      "sha256": "dac85ec5cb504879b819198df75f51a9d91dbb25959f3fa8af100f97a2355f0e",
+      "imports": [
+        "Realization.Tenet.ConformalScalar"
+      ],
+      "source_matches": 16,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 28,
+      "YM194_filter": 25
+    },
+    "Realization.Tenet.SelectionAndSpanCapstone": {
+      "sha256": "ac56cdc69ad47dcd5868f763dab79ea39e046dbd05c16a13759ca905f37d18e3",
+      "imports": [
+        "Realization.Tenet.Selection",
+        "Realization.Tenet.Generation.Gauge.StandardModel"
+      ],
+      "source_matches": 13,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 14,
+      "YM194_filter": 13
+    },
+    "Realization.Tenet.GluonDerivationSpan": {
+      "sha256": "ca6a4cdc0fb56aef4f5081cae34644a75310bdb736efd20b6ae69797a5f9d6c8",
+      "imports": [
+        "Realization.Tenet.Cocycle"
+      ],
+      "source_matches": 9,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 50,
+      "YM194_filter": 25
+    },
+    "Realization.Tenet.StasisHorizonAndCavity": {
+      "sha256": "13f5dafdaabab60190277633d49b8fda0f9fdc9a0186dab482380210e9dbfa3f",
+      "imports": [],
+      "source_matches": 15,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 41,
+      "YM194_filter": 32
+    },
+    "Realization.Tenet.RecursiveBusPacking": {
+      "sha256": "cfc976a1259e87517bbf236880723b8034c44d37b1559443eaa658859f06c268",
+      "imports": [
+        "Realization.Tenet.Selection",
+        "Realization.Tenet.SelectionAndSpanCapstone"
+      ],
+      "source_matches": 16,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 25,
+      "YM194_filter": 25
+    },
+    "Realization.Tenet.TotalUnificationCapstone": {
+      "sha256": "580d499789b61ec856f8b3789344ed398a1b961ad4d06251b3591747e5387077",
+      "imports": [
+        "Realization.Tenet.Selection",
+        "Realization.Tenet.SelectionAndSpanCapstone",
+        "Realization.Tenet.RecursiveBusPacking",
+        "Realization.Tenet.NineOctahedron",
+        "Realization.Tenet.StasisHorizonAndCavity"
+      ],
+      "source_matches": 22,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 53,
+      "YM194_filter": 40
+    },
+    "Realization": {
+      "sha256": "9767f2cfcc41e997a0d6bd71f1429e29d9f3f222bf8a7a3e6d8b2841f2a67935",
+      "imports": [
+        "Realization.Tenet.ComplexLift",
+        "Realization.Tenet.TwinOctonion",
+        "Realization.Tenet.Composition",
+        "Realization.Tenet.PrimeRung",
+        "Realization.Tenet.Octonion",
+        "Realization.Tenet.TripleRung",
+        "Realization.Tenet.Eternal",
+        "Realization.Tenet.Sedenion",
+        "Realization.Tenet.Tower",
+        "Realization.Tenet.Admissible",
+        "Realization.Tenet.Keystone",
+        "Realization.Tenet.Weld",
+        "Realization.Tenet.Doubling",
+        "Realization.Tenet.Correspondence",
+        "Realization.Tenet.LockEigenvalue",
+        "Realization.Tenet.TwinEigenvalue",
+        "Realization.Tenet.ThroneEigenvalue",
+        "Realization.Tenet.ZeroDivisorCount",
+        "Realization.Tenet.Generation",
+        "Realization.Tenet.Ascent",
+        "Realization.Tenet.FreeWeave",
+        "Realization.Tenet.FreeWeaveT",
+        "Realization.Tenet.Periodicity",
+        "Realization.Tenet.E8Core.All",
+        "Realization.Tenet.Survey",
+        "Realization.Tenet.Chirality",
+        "Realization.Tenet.ZeroDivisorFlags",
+        "Realization.Tenet.Latch",
+        "Realization.Tenet.SplitLaw",
+        "Realization.Tenet.SplitDoubling",
+        "Realization.Tenet.MinimalThrone",
+        "Realization.Tenet.Generation.Gauge.YukawaForced",
+        "Realization.Tenet.Generation.ReadingChannels",
+        "Realization.Tenet.LatchBridge",
+        "Realization.Tenet.OctonionMachine",
+        "Realization.Tenet.OctonionMachine64",
+        "Realization.Tenet.OctonionMachineLaw",
+        "Realization.Tenet.Cocycle",
+        "Realization.Tenet.EllChirality",
+        "Realization.Tenet.FloorHowe",
+        "Realization.Tenet.StressBalance",
+        "Realization.Tenet.FieldCount",
+        "Realization.Tenet.InducedScalar",
+        "Realization.Tenet.StressSpace",
+        "Realization.Tenet.Covariance",
+        "Realization.Tenet.Transduction",
+        "Realization.Tenet.Lorentzian",
+        "Realization.Tenet.KernelSign",
+        "Realization.Tenet.Scale",
+        "Realization.Tenet.HypercubicForms",
+        "Realization.Feynman.DoublingConservation",
+        "Realization.Feynman.Window",
+        "Realization.Feynman.Channel",
+        "Realization.Feynman.Curvature",
+        "Realization.Feynman.Charge",
+        "Realization.Feynman.Metric",
+        "Realization.Feynman.Depth",
+        "Realization.Tenet.Selection",
+        "Realization.Tenet.ConformalScalar",
+        "Realization.Tenet.SphereTear",
+        "Realization.Tenet.NineOctahedron",
+        "Realization.Tenet.Generation.ShellSteps",
+        "Realization.Tenet.Generation.AssociatorCount",
+        "Realization.Tenet.Generation.Gauge.Lorentz64So10ClosureA",
+        "Realization.Tenet.Generation.Gauge.Lorentz64So10ClosureB",
+        "Realization.Tenet.Generation.Gauge.Lorentz64So10ClosureC",
+        "Realization.Tenet.Generation.Gauge.Lorentz64Transfer",
+        "Realization.Tenet.Generation.GenerationsAt256Right",
+        "Realization.Tenet.CocycleBridge",
+        "Realization.Tenet.Rung64CapstoneWeld",
+        "Realization.Tenet.ConformalCurvatureDerivation",
+        "Realization.Tenet.SelectionAndSpanCapstone",
+        "Realization.Tenet.GluonDerivationSpan",
+        "Realization.Tenet.StasisHorizonAndCavity",
+        "Realization.Tenet.RecursiveBusPacking",
+        "Realization.Tenet.TotalUnificationCapstone"
+      ],
+      "source_matches": 0,
+      "issues": [],
+      "warnings": 0,
+      "thmInfo": 0,
+      "YM194_filter": 0
+    }
+  }
+}

@@ -1,0 +1,49 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=954bp,paperheight=792bp,left=637bp,right=24bp,top=27bp,bottom=24bp,noheadfoot]{geometry}
+\usepackage{fontspec,unicode-math,graphicx,eso-pic,xcolor,ragged2e}
+\usepackage[unicode,colorlinks=true]{hyperref}
+\usepackage{bookmark}
+\setmainfont{texgyrepagella}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\setsansfont{Avenir Next}
+\setmathfont{texgyrepagella-math.otf}
+\definecolor{navy}{HTML}{122E45}
+\definecolor{ink}{HTML}{183242}
+\definecolor{paper}{HTML}{F5F9FA}
+\definecolor{edge}{HTML}{C2D3DA}
+\definecolor{quiet}{HTML}{405C6F}
+\definecolor{link}{HTML}{00676E}
+\definecolor{Keep}{HTML}{00685C}
+\definecolor{Correct}{HTML}{AD391B}
+\definecolor{Test}{HTML}{70478E}
+\definecolor{Clarify}{HTML}{455E70}
+\definecolor{Qualify}{HTML}{85511A}
+\hypersetup{pdftitle={Gravity 2 / Reading copy with review notes},pdfauthor={Independent technical audit},
+    pdfdisplaydoctitle=true,filecolor=link,linkcolor=link,urlcolor=link,bookmarksopen=true}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedright
+\newcommand{\sheet}[6]{%
+\AddToShipoutPictureBG*{\AtPageLowerLeft{\makebox[0pt][l]{\includegraphics[page=#2]{../#1.pdf}}%
+\hspace*{612bp}{\color{edge}\rule{1bp}{792bp}}{\color{paper}\rule{341bp}{792bp}}}}%
+\pdfbookmark[1]{#3 #2 / #4}{#6}%
+{\sffamily\bfseries\color{link}\fontsize{9.1bp}{11bp}\selectfont GRAVITY 2\enspace/\enspace REVIEW\hfill\textcolor{quiet}{\MakeUppercase{#3}\quad #5}\par}%
+\vspace{9bp}{\color{edge}\hrule height .85bp}\vspace{16bp}%
+{\sffamily\bfseries\fontsize{20bp}{24bp}\selectfont\color{navy}#4\par}%
+\vspace{25bp}}
+\newcommand{\review}[6]{%
+\noindent\begin{minipage}{\linewidth}
+{\sffamily\bfseries\fontsize{9.5bp}{12bp}\selectfont\textcolor{#1}{\MakeUppercase{#1}}\enspace\textcolor{edge}{/}\enspace\textcolor{quiet}{#2}%
+\hfill\href[page=#4]{Gravity_2_Audit.pdf}{Audit #3\enspace·\enspace p.\,#4}\par}%
+\vspace{4bp}
+{\sffamily\bfseries\fontsize{13.1bp}{16bp}\selectfont\color{navy}#5\par}
+\vspace{5bp}%
+{\fontsize{11.4bp}{16bp}\selectfont\color{ink}\RaggedRight #6\par}
+\end{minipage}\par}
+\newcommand{\inter}{\vspace{13bp}\vfill\textcolor{edge}{\rule{29bp}{1.5bp}}\par\vspace{11bp}}
+\newcommand{\finishnotes}[1]{\vspace{17bp}\vfill{\color{edge}\hrule height .8bp}\vspace{9bp}
+{\sffamily\fontsize{9.5bp}{12bp}\selectfont\color{quiet}#1 numbers give the source lines.\par
+\href{Revision_Checklist.pdf}{\textbf{Revision checklist}}\hfill\href{Gravity_2_Audit.pdf}{\textbf{Technical audit}}\par}}
+\begin{document}
+% INSERT PAGES
+\end{document}

@@ -1,0 +1,81 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=19mm,bottom=18mm,left=19mm,right=19mm]{geometry}
+\usepackage{fontspec,unicode-math,xcolor,ragged2e,hyperref}
+\setmainfont{texgyrepagella}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\setsansfont{Avenir Next}
+\setmathfont{texgyrepagella-math.otf}
+\definecolor{navy}{HTML}{122E45}
+\definecolor{ink}{HTML}{183242}
+\definecolor{link}{HTML}{006D73}
+\definecolor{edge}{HTML}{BED5DC}
+\definecolor{soft}{HTML}{EAF4F3}
+\definecolor{muted}{HTML}{496476}
+\definecolor{warn}{HTML}{A53A19}
+\hypersetup{colorlinks=true,filecolor=link,linkcolor=link,unicode=true}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\barline}{\par\vspace{5pt}{\color{edge}\hrule height .6pt}}
+\newcommand{\groupname}[1]{\vspace{15pt}\noindent{\sffamily\bfseries\fontsize{13.4}{16}\selectfont\color{navy}#1\par}\barline\vspace{6pt}}
+\newcommand{\jump}[3]{\href[page=#2]{#1}{\sffamily\bfseries #3}}
+\newcommand{\audit}[2]{\jump{Gravity_2_Audit.pdf}{#1}{#2}}
+\newcommand{\route}[3]{\noindent\makebox[44pt][l]{\small\color{muted}#1}%
+\begin{minipage}[t]{\dimexpr\linewidth-44pt}\raggedright\audit{#1}{#2}\par
+{\fontsize{10.5}{12.6}\selectfont #3\par}\end{minipage}\par\vspace{9.8pt}}
+\newcommand{\boxnum}[1]{\begingroup\setlength{\fboxsep}{5pt}\colorbox{soft}{\makebox[16pt]{\sffamily\bfseries\fontsize{12.7}{13.3}\selectfont #1}}\endgroup}
+\newcommand{\figjump}[2]{\href[page=1]{../figures/#1.pdf}{\boxnum{#2}}\hspace{3pt}}
+\begin{document}
+\color{ink}\raggedright\hyphenpenalty=10000
+{\sffamily\bfseries\fontsize{9.5}{12}\selectfont\color{link}GRAVITY 2\quad\textcolor{muted}{/}\quad INDEPENDENT TECHNICAL REVIEW\hfill\textcolor{muted}{26 DEC 2026}\par}\barline
+\vspace{18pt}
+{\sffamily\bfseries\color{navy}\fontsize{29.5}{34}\selectfont The Eternal XOR\par}
+{\sffamily\fontsize{17.6}{22.5}\selectfont\color{muted} A sphere, doubling\quad\textcolor{edge}{/}\quad Light that holds itself\par}
+\vspace{18pt}
+{\setlength{\fboxsep}{12pt}\noindent\colorbox{soft}{\begin{minipage}{\dimexpr\linewidth-24pt}
+{\sffamily\bfseries\fontsize{11.2}{14}\selectfont\color{warn}MAJOR REVISION\par}
+\vspace{4pt}
+\fontsize{12.4}{16.3}\selectfont
+The stated filling restores a unit clock with \mbox{$\det C=1/729$}. A continuous path from empty to filled can keep every eigenvalue positive. A physical law must still explain how a singular interface forms, stays stable and limits leakage.
+\end{minipage}}\par}
+\groupname{Start here}
+{\fontsize{11.3}{14.5}\selectfont
+\jump{Revision_Checklist.pdf}{1}{Revision checklist}\hfill
+\jump{Reading_Copy.pdf}{1}{Main paper}\hfill
+\jump{Reading_Copy.pdf}{15}{Companion}\hfill
+\audit{1}{Full audit}\par}
+\vspace{5pt}
+{\fontsize{10.8}{13.5}\selectfont
+Read all 25 original pages with margin notes linked to the evidence. The checklist gives the priority edits and suggested wording.\par}
+\groupname{Go to the evidence\hfill{\fontsize{9}{11}\selectfont\textcolor{muted}{PRINTED AUDIT PAGES}}}
+\vspace{3pt}
+\begin{minipage}[t]{.48\linewidth}
+\route{5}{Doubling and codes}{Lengths, zero products and lifts}
+\route{9}{Generations and masses}{Input scales and fitted quantities}
+\route{11}{The selected metric}{Positive cone, Wick rotation and frames}
+\route{15}{Gravity at large scales}{Averaging, response and cutoff tests}
+\route{19}{From pressure to a wall}{Two explicit counterexamples}
+\route{21}{Which mass closes?}{Stiffness, shell, cap and radial stability}
+\route{28}{Cavity and lifetime}{Resonance and the transverse potential}
+\end{minipage}\hfill
+\begin{minipage}[t]{.485\linewidth}
+\route{30}{The clock experiment}{Constant input and shuffled batches}
+\route{32}{Shots and controls}{The archive, transfer and thermal fit}
+\route{36}{Circuit benchmarks}{Mitigation, rates, timings and phase}
+\route{43}{Sky and detection}{Abundance, distances and sensor noise}
+\route{50}{The evidence score}{Shared assumptions and open tests}
+\route{55}{Lean verification}{Project inventory and review proofs}
+\route{58}{Exact clock threshold}{Convergence and growth at 6.020600 dB}
+\end{minipage}
+\groupname{Original figures\hfill{\fontsize{9}{11}\selectfont\textcolor{muted}{SELECT A NUMBER TO ENLARGE}}}
+\noindent\begin{minipage}[t]{.56\linewidth}
+\audit{53}{Main figure notes}\par\vspace{5pt}
+\figjump{sphere_tears}{1}\figjump{one_in_eight}{2}\figjump{sign_table}{3}\figjump{left_and_right}{4}\figjump{which_counts_attract}{5}\figjump{stasis_horizon_xi_sixth}{6}\figjump{three_cell_ignition_fez}{7}\figjump{tech_tree_fez}{8}
+\end{minipage}\hfill
+\begin{minipage}[t]{.39\linewidth}
+\audit{54}{Companion figure notes}\par\vspace{5pt}
+\figjump{cube_three_spheres_cell}{1}\figjump{dark_cell_four_proofs_fez}{2}\figjump{simons_observatory_and_impulse}{3}\figjump{hypothesis_network_ledger}{4}
+\end{minipage}
+\vfill
+{\color{edge}\hrule height .6pt}\vspace{7pt}
+{\sffamily\fontsize{9.3}{12.6}\selectfont\color{muted}
+Select \textbf{GRAVITY 2} on a review page to return here. Use the bookmarks or Back after viewing a figure. Research links open online. Named code and data files accompany the local edition.\par}
+\end{document}

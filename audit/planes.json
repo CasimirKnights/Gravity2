@@ -1,0 +1,116 @@
+{
+  "codes": {
+    "fano": {
+      "length": 7,
+      "X_checks": 7,
+      "Z_checks": 7,
+      "rank_X": 3,
+      "rank_Z": 3,
+      "logical_qubits": 1,
+      "d_X": 3,
+      "d_Z": 3,
+      "logical_X_weights": {
+        "3": 7,
+        "7": 1
+      },
+      "logical_Z_weights": {
+        "3": 7,
+        "7": 1
+      }
+    },
+    "rm15": {
+      "length": 15,
+      "X_checks": 8,
+      "Z_checks": 36,
+      "rank_X": 4,
+      "rank_Z": 10,
+      "logical_qubits": 1,
+      "d_X": 7,
+      "d_Z": 3,
+      "logical_X_weights": {
+        "7": 15,
+        "15": 1
+      },
+      "logical_Z_weights": {
+        "3": 35,
+        "5": 168,
+        "7": 435,
+        "9": 280,
+        "11": 105,
+        "15": 1
+      }
+    },
+    "whole_hyperplane_normals": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "all_eight_subsets_same_X": 6435
+  },
+  "markings": {
+    "8": {
+      "planes_by_broken_pair_count": {
+        "0": 1
+      },
+      "ordered_triples_covered": 168,
+      "example": {}
+    },
+    "16": {
+      "planes_by_broken_pair_count": {
+        "0": 8,
+        "12": 7
+      },
+      "ordered_triples_covered": 2520,
+      "example": {
+        "points": [
+          1,
+          2,
+          3,
+          12,
+          13,
+          14,
+          15
+        ],
+        "marked": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "nonzero_O": [
+          1,
+          12,
+          2,
+          2
+        ],
+        "zero_O": [
+          1,
+          2,
+          12,
+          0
+        ]
+      }
+    },
+    "32": {
+      "planes_by_broken_pair_count": {
+        "0": 50,
+        "12": 105
+      },
+      "ordered_triples_covered": 26040,
+      "example": {}
+    },
+    "64": {
+      "planes_by_broken_pair_count": {
+        "0": 310,
+        "12": 1085
+      },
+      "ordered_triples_covered": 234360,
+      "example": {}
+    }
+  }
+}

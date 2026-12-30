@@ -1,0 +1,609 @@
+{
+  "pages": 100,
+  "bookmarks": 106,
+  "internal_links": 385,
+  "web_links": 38,
+  "raster_dpi": 108,
+  "comparison": [
+    {
+      "label": "Index",
+      "source": "index.tex",
+      "page": 1,
+      "raster_sha256": "a1556a3f789015552771940d09da901c6a382eb906fbfb99b0b8585a2d66bc65"
+    },
+    {
+      "label": "C1",
+      "source": "Revision_Checklist.pdf",
+      "page": 1,
+      "raster_sha256": "a11465a9164a1dd6994894dfe62696418ce71982c62f9d21026bd93f23f577db"
+    },
+    {
+      "label": "C2",
+      "source": "Revision_Checklist.pdf",
+      "page": 2,
+      "raster_sha256": "0118203c559324e6a914be9483b1c2e651c5ae936b8fcfbd307da9a5902db3a0"
+    },
+    {
+      "label": "C3",
+      "source": "Revision_Checklist.pdf",
+      "page": 3,
+      "raster_sha256": "b3d0d2ad30c39028ce1179621128c706851e784694d744afbb80de3f5bf60423"
+    },
+    {
+      "label": "M1",
+      "source": "Reading_Copy.pdf",
+      "page": 1,
+      "raster_sha256": "1cfdf52c14d96db2e928a8ca83ac2c84f14543c50c7d2801338866baaa94d89d"
+    },
+    {
+      "label": "M2",
+      "source": "Reading_Copy.pdf",
+      "page": 2,
+      "raster_sha256": "5cd95fce23b26094889db55483dd1fb3c9a29437ab18ed83ddcfb607c7748a29"
+    },
+    {
+      "label": "M3",
+      "source": "Reading_Copy.pdf",
+      "page": 3,
+      "raster_sha256": "ab0238cc5c34dadf089e878549e9e54abdc53788e914e1ab7528ebc97f0241f4"
+    },
+    {
+      "label": "M4",
+      "source": "Reading_Copy.pdf",
+      "page": 4,
+      "raster_sha256": "4a5d9fc1b4c6f40dae954d402b35974673984a755e9dd0bfe1860cc1cf45896d"
+    },
+    {
+      "label": "M5",
+      "source": "Reading_Copy.pdf",
+      "page": 5,
+      "raster_sha256": "f15fe84545395df87f869bdb39fa21b95c88aefa85d145e0450099869c1bf52f"
+    },
+    {
+      "label": "M6",
+      "source": "Reading_Copy.pdf",
+      "page": 6,
+      "raster_sha256": "e7ad13ac793e303f746268e6e76f1888d454abf3f5af07c423073b2b575a04de"
+    },
+    {
+      "label": "M7",
+      "source": "Reading_Copy.pdf",
+      "page": 7,
+      "raster_sha256": "a038b8df7fa62bb3bd510435c9acf342398634fa8d87d8a47cd8099f0a232f4f"
+    },
+    {
+      "label": "M8",
+      "source": "Reading_Copy.pdf",
+      "page": 8,
+      "raster_sha256": "7863d89777672fb872df307178491291bf14629d3b6bc58916d8a3f01cbc650f"
+    },
+    {
+      "label": "M9",
+      "source": "Reading_Copy.pdf",
+      "page": 9,
+      "raster_sha256": "9991ee0e2d6a9f6d862599068776860d6bcdf64bff502b44dd141ce7549c0e8f"
+    },
+    {
+      "label": "M10",
+      "source": "Reading_Copy.pdf",
+      "page": 10,
+      "raster_sha256": "50f0268592d1c727c77f24adfe9dd6603559a1e39980678b78aacde64d9409f0"
+    },
+    {
+      "label": "M11",
+      "source": "Reading_Copy.pdf",
+      "page": 11,
+      "raster_sha256": "6f6c63be5ed815c7d5c342c13112119af6f61845d5b7066424124d94bbd181e7"
+    },
+    {
+      "label": "M12",
+      "source": "Reading_Copy.pdf",
+      "page": 12,
+      "raster_sha256": "938b36755502e0d7342a46ecb318b31726932944b67b4fa033c1e26370076b27"
+    },
+    {
+      "label": "M13",
+      "source": "Reading_Copy.pdf",
+      "page": 13,
+      "raster_sha256": "acdc980ecf95869359a2dc71696c54869770ed01eeaa39db95086554d5c8a113"
+    },
+    {
+      "label": "M14",
+      "source": "Reading_Copy.pdf",
+      "page": 14,
+      "raster_sha256": "f2f0fc60e7f2f49b4ac1c826b0d672844aadc24e07245d315d7b2b2c07733567"
+    },
+    {
+      "label": "D1",
+      "source": "Reading_Copy.pdf",
+      "page": 15,
+      "raster_sha256": "7d13cfae657b4bad5598aea01b299ff0083e03cb1039026594faacd931049aec"
+    },
+    {
+      "label": "D2",
+      "source": "Reading_Copy.pdf",
+      "page": 16,
+      "raster_sha256": "271824d6f2c1af8fff9bdcccc75dfdb5fc39b7f60868f76de6b97949b2415998"
+    },
+    {
+      "label": "D3",
+      "source": "Reading_Copy.pdf",
+      "page": 17,
+      "raster_sha256": "f9555b459b6526288153a3164c10d51ad58a1a6335041c56533e950d75b57ea7"
+    },
+    {
+      "label": "D4",
+      "source": "Reading_Copy.pdf",
+      "page": 18,
+      "raster_sha256": "2b72302e24e79261d00e171e9e5fbae0144719c8075b1b27d139c9a1aa712b93"
+    },
+    {
+      "label": "D5",
+      "source": "Reading_Copy.pdf",
+      "page": 19,
+      "raster_sha256": "437319222b334f758f61ecc828fbe5aecb53fb79a27f68d3462a7ba2af00b036"
+    },
+    {
+      "label": "D6",
+      "source": "Reading_Copy.pdf",
+      "page": 20,
+      "raster_sha256": "bfc0ad32c773f84596fdcb759742e40f9bd28514d7c1da9f55d5a6b9c422e75c"
+    },
+    {
+      "label": "D7",
+      "source": "Reading_Copy.pdf",
+      "page": 21,
+      "raster_sha256": "84d458adf7ec9c763bb5b1f6de68de03aa63e691ed054127b39878ca3a6cb0ea"
+    },
+    {
+      "label": "D8",
+      "source": "Reading_Copy.pdf",
+      "page": 22,
+      "raster_sha256": "d60f9cb43c5dcaad14449b42a56eb8bfcd6e54456f621ab409f5c38854b94384"
+    },
+    {
+      "label": "D9",
+      "source": "Reading_Copy.pdf",
+      "page": 23,
+      "raster_sha256": "6d2ec86ef3420910e1979ba4a6d09f898d962dc4d0192b4dc43ddf4a305d9859"
+    },
+    {
+      "label": "D10",
+      "source": "Reading_Copy.pdf",
+      "page": 24,
+      "raster_sha256": "f79f3606f3a4fb39f91308e9cb7563cf5985125170945250728a3e8a6d1b6904"
+    },
+    {
+      "label": "D11",
+      "source": "Reading_Copy.pdf",
+      "page": 25,
+      "raster_sha256": "4f6770b36c93bb35fd3f904255bc1abeaad7f42f4eacaa2037eac4c1eeb9bac7"
+    },
+    {
+      "label": "A1",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 1,
+      "raster_sha256": "3e617d9b669c6370af384811e64a31a6012ac00118eeba9cc55f8b0aeeae29a5"
+    },
+    {
+      "label": "A2",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 2,
+      "raster_sha256": "e2886275eebacaa9c45236518cf3f38638e4cb87275c23413aa174c8ffa004a2"
+    },
+    {
+      "label": "A3",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 3,
+      "raster_sha256": "1634c245f77f7c585e2362851e4fa3e5f4bea5be4b37303e15918eb49ed60ac0"
+    },
+    {
+      "label": "A4",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 4,
+      "raster_sha256": "4d933e5e1b7312cbf3ae7d1882036ef73650501962821b69e68a94fd6e247e1c"
+    },
+    {
+      "label": "A5",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 5,
+      "raster_sha256": "86d0c2487e87aec4e5c8488ce06ab62b26feb9b130102b946974025ad3b83d74"
+    },
+    {
+      "label": "A6",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 6,
+      "raster_sha256": "95c61e93042feae71cafb37d2e3e34e8f8c3c5cefc5a7b2363a89d9f6d081457"
+    },
+    {
+      "label": "A7",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 7,
+      "raster_sha256": "49112a5e0d9c1495b9aa4dde2baecbb152aa38667751915b1e2c9fe91e5c72b4"
+    },
+    {
+      "label": "A8",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 8,
+      "raster_sha256": "36315a27c20aafd54630dbb53523962294efa59007e4890095744ae49f0c6780"
+    },
+    {
+      "label": "A9",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 9,
+      "raster_sha256": "7885ea67410b4ba37171c0d432cc96038262a504c32f56b019c8e74b8cf6d82e"
+    },
+    {
+      "label": "A10",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 10,
+      "raster_sha256": "28aaaefe4b334bb0b0efe0b17a830bac6f0f7a9c1b603b46078883fae10237e3"
+    },
+    {
+      "label": "A11",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 11,
+      "raster_sha256": "553557cbfa30cdb168c94dc84e7590e3baa7eb56194cf1d6dbaab5b47891f509"
+    },
+    {
+      "label": "A12",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 12,
+      "raster_sha256": "37c19caad9b9ef19bbe765a3baaf65bbb634ff447d9d3022f3934cf08bb60300"
+    },
+    {
+      "label": "A13",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 13,
+      "raster_sha256": "5c9c4d2d5c94c228dead3f22fa79da063f247859b3a327b04bb6a4c0a7a82edc"
+    },
+    {
+      "label": "A14",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 14,
+      "raster_sha256": "b0131f80446992159284ef4b05e60ff33199b4ce6d76a069f0f1a02e0fea34e6"
+    },
+    {
+      "label": "A15",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 15,
+      "raster_sha256": "be1396364d8b70acf4937356c50df3bf319f9beed451681ad82b978485615f74"
+    },
+    {
+      "label": "A16",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 16,
+      "raster_sha256": "8a04b735dc26204cd9042550a7fcb4b8a781762e57ba205b76012f8102d319a1"
+    },
+    {
+      "label": "A17",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 17,
+      "raster_sha256": "e70a39df50c1484f460e46545ceaa62a7245f35587bbc87b6d7066f5f6766601"
+    },
+    {
+      "label": "A18",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 18,
+      "raster_sha256": "89e39e6716e17ddcc7939185d4b8adc1fde24a4624dceca07cd86d8c0cc030c2"
+    },
+    {
+      "label": "A19",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 19,
+      "raster_sha256": "1d5c0a5c2852b9f8999450f531110f2d1e868b49049d8a622de65b634f1e26a1"
+    },
+    {
+      "label": "A20",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 20,
+      "raster_sha256": "d945ed24b7887d39632d88d4e9e10068dc8a2756f78405f7fefb9ef205ed01b4"
+    },
+    {
+      "label": "A21",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 21,
+      "raster_sha256": "f773be2e91086497b35972235c300b696325f18bfeadd158c60430327ef2e8f5"
+    },
+    {
+      "label": "A22",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 22,
+      "raster_sha256": "fcc075b702b6b650bfd5dee142198a3f062a9b8cb81d018c0856dcecdb9e69fb"
+    },
+    {
+      "label": "A23",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 23,
+      "raster_sha256": "8a0e36854ef77e5af9ee2e36c7c406ed8d8ca07a47d6a5e08285b705cfad268f"
+    },
+    {
+      "label": "A24",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 24,
+      "raster_sha256": "bb8e09fe20bfac60f93e60e76180ce0e5abe4c3525ceb4f282faabc869c7bcc6"
+    },
+    {
+      "label": "A25",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 25,
+      "raster_sha256": "0755397979f93cdd4f482cbef8098ae5136d41017b9f20d3fba76bf034503903"
+    },
+    {
+      "label": "A26",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 26,
+      "raster_sha256": "0994f6a3c7c0cb20d2b63ed9aed316e834c8b8be3cb1e23750f101dee3cba16a"
+    },
+    {
+      "label": "A27",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 27,
+      "raster_sha256": "0da2a6d80d277c4330101a9d37d7d0c4805ae8755ed2154ec8d27dc48aa31243"
+    },
+    {
+      "label": "A28",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 28,
+      "raster_sha256": "ad748056e67eb730668bfe992fc59a954923aa4e8cdb4380835a9ee94949747a"
+    },
+    {
+      "label": "A29",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 29,
+      "raster_sha256": "7582371730e4a11ce13cb669e3464a9448d9f95c53d1a82fb24990df15359c36"
+    },
+    {
+      "label": "A30",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 30,
+      "raster_sha256": "57fa75300ac615159abf983503b80a6f0a0bb911407ea967d2b78ddf680b5b01"
+    },
+    {
+      "label": "A31",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 31,
+      "raster_sha256": "efea92dee93167487998fda4bd20c6432b5c34e27365525124223e3050953d4d"
+    },
+    {
+      "label": "A32",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 32,
+      "raster_sha256": "cf88ea11d5d89477c971477a5433eca2bb27fc66a905475e269e7ead2825d19a"
+    },
+    {
+      "label": "A33",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 33,
+      "raster_sha256": "16cf51b3d8604cbbd9eaee8c5036dc149be45a60d8672973d109382f140a10b8"
+    },
+    {
+      "label": "A34",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 34,
+      "raster_sha256": "7d9fa827a3e2fb866ac078f5f8af65786f9567e0f4f7fb4c3c235de4148aba2a"
+    },
+    {
+      "label": "A35",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 35,
+      "raster_sha256": "67e7985e6f3bc6da1c5a8ed7dea35b029fc2154e982c19d0428df68cbcb2dc00"
+    },
+    {
+      "label": "A36",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 36,
+      "raster_sha256": "1449c18a1e5307903a9aaf156f84a1a106ef914651b4166aae9c568097b79575"
+    },
+    {
+      "label": "A37",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 37,
+      "raster_sha256": "beeaa8b48ba9ceb967a218301f143906ed9b33e9e535a3cced02f3cb7b3f3f71"
+    },
+    {
+      "label": "A38",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 38,
+      "raster_sha256": "7dfb515e14cee9f3f629479e67294f09eece17f2e2261dcd5291ec1308735c4a"
+    },
+    {
+      "label": "A39",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 39,
+      "raster_sha256": "6be5c36165492cc1a70778a82ba2cee88e22ab3bcc214e0eec86455b5258be88"
+    },
+    {
+      "label": "A40",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 40,
+      "raster_sha256": "c729766771a067fd4d59af5d20820e69175f6f9ead85961eab5c985228e28d14"
+    },
+    {
+      "label": "A41",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 41,
+      "raster_sha256": "ee3d770bb6acb4202935e52975aa06c56635800fb199683826e7005456749283"
+    },
+    {
+      "label": "A42",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 42,
+      "raster_sha256": "48c36635618469e07bae120aa41c2e64151726b6917d935f9721af1992f13703"
+    },
+    {
+      "label": "A43",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 43,
+      "raster_sha256": "f09d76fd5757b9ff955cc5c9ed7e4b36f57d3c715cbf5ba2cb6a8b37e9fa0c30"
+    },
+    {
+      "label": "A44",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 44,
+      "raster_sha256": "4f39851175cf71ba1343fcb97e9159b06353876aa1cd285c60669544a95d220f"
+    },
+    {
+      "label": "A45",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 45,
+      "raster_sha256": "7aae9e56afd991c3449d93aa6125c15d41561c79f27f5a97481e9a0aceaf1b7a"
+    },
+    {
+      "label": "A46",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 46,
+      "raster_sha256": "19d676fd21e0c7a488825d19d0a3b59958817123bc77880e5a12169090a9b452"
+    },
+    {
+      "label": "A47",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 47,
+      "raster_sha256": "57f0038a3cfebe1d31e72156d067d3ea23fbe390d063d5c3f1b55b9893608847"
+    },
+    {
+      "label": "A48",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 48,
+      "raster_sha256": "196174a1a45c3046dfd6e6c7696b14cc132f1deccca2ed036a485eae5632e03a"
+    },
+    {
+      "label": "A49",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 49,
+      "raster_sha256": "d76d4beeefa1af45a47a92c46fb02e719a1366482c924ab375b61d4ea9f82a5f"
+    },
+    {
+      "label": "A50",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 50,
+      "raster_sha256": "e3ee41762e36e0871738d99e53c194d53be71ac502398fd32355646729829bbf"
+    },
+    {
+      "label": "A51",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 51,
+      "raster_sha256": "97e0678774c65e2f0f1c4f3a0195802cf0de93c0a2bdc48093653d341fd6c41c"
+    },
+    {
+      "label": "A52",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 52,
+      "raster_sha256": "7fe7a082e9e7c47e7b8487d43e6b8d4f4dd155222cc5825dfa0057d13400ccf6"
+    },
+    {
+      "label": "A53",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 53,
+      "raster_sha256": "852c6a7fe3b24455e0b7f368ddd6a27488061ab004bcc069553a48abce2644d1"
+    },
+    {
+      "label": "A54",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 54,
+      "raster_sha256": "0f25e93a4f073d9b4c71ec36d3301a34ae44bce8750e7a0157e4ab47a476daa8"
+    },
+    {
+      "label": "A55",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 55,
+      "raster_sha256": "0e9d290dff7d64d14f2fdb6ca690af267a986d7674509289c798e7359a418d85"
+    },
+    {
+      "label": "A56",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 56,
+      "raster_sha256": "f01ac57db5f04d20b5bc52c09ca2e9cfc727f2189e2b76a7aad25c58768f9a7b"
+    },
+    {
+      "label": "A57",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 57,
+      "raster_sha256": "73888ec9891162023fc0bb8e2a1d27ae37af98f9ff3f9ae3f6589a0e57dd5e0e"
+    },
+    {
+      "label": "A58",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 58,
+      "raster_sha256": "18acb4f1501e179a2916ef75659f22ca114c7f37d938abd5904c65a7131d2ce1"
+    },
+    {
+      "label": "A59",
+      "source": "Gravity_2_Audit.pdf",
+      "page": 59,
+      "raster_sha256": "20efffe65460a9155f70accddd25ce66d15403efec4424bd84d1d01959e567a2"
+    },
+    {
+      "label": "MF1",
+      "source": "../figures/sphere_tears.pdf",
+      "page": 1,
+      "raster_sha256": "a1d907ae85cfe65afb0327618fba7b36fa0d9ef707372bc4917c65ce7976bb85"
+    },
+    {
+      "label": "MF2",
+      "source": "../figures/one_in_eight.pdf",
+      "page": 1,
+      "raster_sha256": "51626457d64af34fd59568c274631364679d8fbe0c9309145e2633d8ea787f12"
+    },
+    {
+      "label": "MF3",
+      "source": "../figures/sign_table.pdf",
+      "page": 1,
+      "raster_sha256": "fd1c4f758c699098f43fba4e4c6bec0241b1bb24500ae62153b8065e5098fb5c"
+    },
+    {
+      "label": "MF4",
+      "source": "../figures/left_and_right.pdf",
+      "page": 1,
+      "raster_sha256": "59078726149e5a94f9673b92f45160aa6efac7d54ddd4006436943fd11f83efb"
+    },
+    {
+      "label": "MF5",
+      "source": "../figures/which_counts_attract.pdf",
+      "page": 1,
+      "raster_sha256": "b17da02d78f1b1d8c788fe5e81247e3d5c72e74db15116e7920a17138b6faf9b"
+    },
+    {
+      "label": "MF6",
+      "source": "../figures/stasis_horizon_xi_sixth.pdf",
+      "page": 1,
+      "raster_sha256": "cb615a67878831fdf29b9498cc67e8f966ebc5917a7d3a407f4158424d9c249c"
+    },
+    {
+      "label": "MF7",
+      "source": "../figures/three_cell_ignition_fez.pdf",
+      "page": 1,
+      "raster_sha256": "4ad91d11f990bd41a88f1fe04e62f5faa7514dc99e303d87190633c49ba05d39"
+    },
+    {
+      "label": "MF8",
+      "source": "../figures/tech_tree_fez.pdf",
+      "page": 1,
+      "raster_sha256": "1b5c4660becea4892c097bc85683db7cbced65b17e04b405ba7db12a67ae7569"
+    },
+    {
+      "label": "DF1",
+      "source": "../figures/cube_three_spheres_cell.pdf",
+      "page": 1,
+      "raster_sha256": "523ab2a4e864e452e3f7f74873ff4f331bff9bda7f02259554a4355d4ec8ecb1"
+    },
+    {
+      "label": "DF2",
+      "source": "../figures/dark_cell_four_proofs_fez.pdf",
+      "page": 1,
+      "raster_sha256": "e413093c10a9f1c78f14887d17fe93a339f83c61029b59abc0addbecee580e62"
+    },
+    {
+      "label": "DF3",
+      "source": "../figures/simons_observatory_and_impulse.pdf",
+      "page": 1,
+      "raster_sha256": "f8dff808b8a4da3de7e073730d0351d6e94a1291e9355815b1b0838271c1fdff"
+    },
+    {
+      "label": "DF4",
+      "source": "../figures/hypothesis_network_ledger.pdf",
+      "page": 1,
+      "raster_sha256": "7aa4a32cbb9d6d5fa5e1090f9f452338e3fda21e7c2425d68555eba9a1a9785a"
+    }
+  ]
+}

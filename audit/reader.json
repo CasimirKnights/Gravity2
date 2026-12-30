@@ -1,0 +1,461 @@
+{
+  "dpi": 108,
+  "original_panel_px": [
+    918,
+    1188
+  ],
+  "pdf_links": 125,
+  "notes": 75,
+  "pages": [
+    {
+      "page": "M1",
+      "document": "a_sphere_doubling",
+      "number": 1,
+      "review": 1,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "215bf188c9452fc99349f5c5d0314b584ca39f4baa5d175454e3debabd4fab72",
+      "sections": [
+        "5",
+        "4",
+        "12"
+      ],
+      "destinations": [
+        11,
+        9,
+        32
+      ]
+    },
+    {
+      "page": "M2",
+      "document": "a_sphere_doubling",
+      "number": 2,
+      "review": 2,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "f5ca0413f8fc90d0b9404b963c8daec5d104c42ca9e528e2392faa25f00b9d0e",
+      "sections": [
+        "2",
+        "23",
+        "2"
+      ],
+      "destinations": [
+        5,
+        53,
+        5
+      ]
+    },
+    {
+      "page": "M3",
+      "document": "a_sphere_doubling",
+      "number": 3,
+      "review": 3,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "9d26c685f2a44225a67f2085556024a480a7b12cb0d0d2492bee9c06530bdf97",
+      "sections": [
+        "2",
+        "23",
+        "2A"
+      ],
+      "destinations": [
+        5,
+        53,
+        6
+      ]
+    },
+    {
+      "page": "M4",
+      "document": "a_sphere_doubling",
+      "number": 4,
+      "review": 4,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "be3ead8e59f79f321ecf62df05e4165999de063995dd3835f31515864a8bb69f",
+      "sections": [
+        "2",
+        "3",
+        "23"
+      ],
+      "destinations": [
+        5,
+        7,
+        53
+      ]
+    },
+    {
+      "page": "M5",
+      "document": "a_sphere_doubling",
+      "number": 5,
+      "review": 5,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "c36210677045e02d5604acf98fd3ae23e8bdddf5668b272bb1e27738d35c3985",
+      "sections": [
+        "3",
+        "3A",
+        "23"
+      ],
+      "destinations": [
+        7,
+        8,
+        53
+      ]
+    },
+    {
+      "page": "M6",
+      "document": "a_sphere_doubling",
+      "number": 6,
+      "review": 6,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "bfa3997ecf848fee3e76337afd3d0c180714c7c2d3e81781223d386790f7c4a5",
+      "sections": [
+        "3",
+        "4",
+        "23"
+      ],
+      "destinations": [
+        7,
+        9,
+        53
+      ]
+    },
+    {
+      "page": "M7",
+      "document": "a_sphere_doubling",
+      "number": 7,
+      "review": 7,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "a22ad8156158e3edec0b38ce4816530df163d0d59b53e076eb778086e9fb2e1d",
+      "sections": [
+        "5",
+        "5C",
+        "6"
+      ],
+      "destinations": [
+        11,
+        14,
+        15
+      ]
+    },
+    {
+      "page": "M8",
+      "document": "a_sphere_doubling",
+      "number": 8,
+      "review": 8,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "648402133a4b85d24068b51692b8fabf8727c536120850275cf3cc5ce87421e6",
+      "sections": [
+        "7",
+        "9",
+        "9A"
+      ],
+      "destinations": [
+        19,
+        24,
+        25
+      ]
+    },
+    {
+      "page": "M9",
+      "document": "a_sphere_doubling",
+      "number": 9,
+      "review": 9,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "6c48c7aa44065057bd8efddfeca55b3b53c3b91acc1999a98231283eb44b3e4f",
+      "sections": [
+        "18",
+        "10",
+        "3"
+      ],
+      "destinations": [
+        43,
+        28,
+        7
+      ]
+    },
+    {
+      "page": "M10",
+      "document": "a_sphere_doubling",
+      "number": 10,
+      "review": 10,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "b20a9c9a185775e3355c58f5645bd96f18d2804a10391c8837410b74c919f411",
+      "sections": [
+        "17",
+        "4A",
+        "11"
+      ],
+      "destinations": [
+        38,
+        10,
+        30
+      ]
+    },
+    {
+      "page": "M11",
+      "document": "a_sphere_doubling",
+      "number": 11,
+      "review": 11,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "93f3539b99fb18fd9ed5beef6da7c3197c3ba9d1d58c1bb016c34a48dd19f4bc",
+      "sections": [
+        "13",
+        "14",
+        "16A"
+      ],
+      "destinations": [
+        33,
+        34,
+        37
+      ]
+    },
+    {
+      "page": "M12",
+      "document": "a_sphere_doubling",
+      "number": 12,
+      "review": 12,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "280af35eb1f8551e2d36f534312c6d4a48b5e72a4d5b9233503b7fa5e04f0fe5",
+      "sections": [
+        "17D",
+        "15",
+        "17A"
+      ],
+      "destinations": [
+        42,
+        35,
+        39
+      ]
+    },
+    {
+      "page": "M13",
+      "document": "a_sphere_doubling",
+      "number": 13,
+      "review": 13,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "4c5ff1d52400412eddf6abf3a3e940a946c74576e70f7cc0987a2590449b154a",
+      "sections": [
+        "16",
+        "17",
+        "22"
+      ],
+      "destinations": [
+        36,
+        38,
+        52
+      ]
+    },
+    {
+      "page": "M14",
+      "document": "a_sphere_doubling",
+      "number": 14,
+      "review": 14,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "15b13fb1974c0bd11d4ab5445823e6b488f0e23eb695abd43b53f30d0d55d9bb",
+      "sections": [
+        "25",
+        "9",
+        "12"
+      ],
+      "destinations": [
+        55,
+        24,
+        32
+      ]
+    },
+    {
+      "page": "D1",
+      "document": "the_dark_cell",
+      "number": 1,
+      "review": 15,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "b02f5560600c10f29ea5aeb87883dae352e2dab70714332430a4c0be70b4e05e",
+      "sections": [
+        "5",
+        "5B",
+        "7A"
+      ],
+      "destinations": [
+        11,
+        13,
+        20
+      ]
+    },
+    {
+      "page": "D2",
+      "document": "the_dark_cell",
+      "number": 2,
+      "review": 16,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "605b486d2ba5d6b74e63d30b8d595b0a5da4bcd922bdfeb20a27d98e996cbcec",
+      "sections": [
+        "25",
+        "8",
+        "4A"
+      ],
+      "destinations": [
+        55,
+        21,
+        10
+      ]
+    },
+    {
+      "page": "D3",
+      "document": "the_dark_cell",
+      "number": 3,
+      "review": 17,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "52ecb92d13bb74e1f9a41bacfb78f3dfb73cd67bf1764c66145bd015a0bb7ded",
+      "sections": [
+        "24",
+        "7",
+        "8"
+      ],
+      "destinations": [
+        54,
+        19,
+        21
+      ]
+    },
+    {
+      "page": "D4",
+      "document": "the_dark_cell",
+      "number": 4,
+      "review": 18,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "434c7ba379d38bebcafd6db13d17998e839b89b9c0f4320b6c7d7d2214344c62",
+      "sections": [
+        "18",
+        "12",
+        "13"
+      ],
+      "destinations": [
+        43,
+        32,
+        33
+      ]
+    },
+    {
+      "page": "D5",
+      "document": "the_dark_cell",
+      "number": 5,
+      "review": 19,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "faf6d7d35371394626cdaa80ef4c82ebf88e5c24c3920301fc32f430b698985c",
+      "sections": [
+        "24",
+        "10",
+        "15"
+      ],
+      "destinations": [
+        54,
+        28,
+        35
+      ]
+    },
+    {
+      "page": "D6",
+      "document": "the_dark_cell",
+      "number": 6,
+      "review": 20,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "6507e02013dcf62c6d8bfe227db5287d69b73919534fb1557aee6115bc406ef6",
+      "sections": [
+        "11A",
+        "12",
+        "20"
+      ],
+      "destinations": [
+        31,
+        32,
+        45
+      ]
+    },
+    {
+      "page": "D7",
+      "document": "the_dark_cell",
+      "number": 7,
+      "review": 21,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "845922a32e61cb80356c7dc6c5c040426839cbce99edc0192578a0d828fbc1f2",
+      "sections": [
+        "20C",
+        "18",
+        "20A"
+      ],
+      "destinations": [
+        48,
+        43,
+        46
+      ]
+    },
+    {
+      "page": "D8",
+      "document": "the_dark_cell",
+      "number": 8,
+      "review": 22,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "d3d1d88ca2fcc7c1d6188ab1e8a0dcfc358681823ba4a062df566f7c356ffe26",
+      "sections": [
+        "22",
+        "10A",
+        "8B"
+      ],
+      "destinations": [
+        52,
+        29,
+        23
+      ]
+    },
+    {
+      "page": "D9",
+      "document": "the_dark_cell",
+      "number": 9,
+      "review": 23,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "ae71a91f9c5acdd1d745b8e1de048cfff6a2516ee7f5b9a3be92ddcdbecf342e",
+      "sections": [
+        "8A",
+        "22",
+        "6B"
+      ],
+      "destinations": [
+        22,
+        52,
+        17
+      ]
+    },
+    {
+      "page": "D10",
+      "document": "the_dark_cell",
+      "number": 10,
+      "review": 24,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "fe67f6122c44a80e151091c9eb65953532c2cd120ff4daedbfe5995bc79aa161",
+      "sections": [
+        "21",
+        "21A",
+        "21"
+      ],
+      "destinations": [
+        50,
+        51,
+        50
+      ]
+    },
+    {
+      "page": "D11",
+      "document": "the_dark_cell",
+      "number": 11,
+      "review": 25,
+      "differing_rgb_bytes": 0,
+      "sha256_original_ppm": "b2b9c452e791415ba2e23608866519bb6ec5e493669a170878f95ade89f1b2e6",
+      "sections": [
+        "21A",
+        "21",
+        "22"
+      ],
+      "destinations": [
+        51,
+        50,
+        52
+      ]
+    }
+  ]
+}

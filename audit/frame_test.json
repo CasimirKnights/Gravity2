@@ -1,0 +1,74 @@
+{
+  "binary_scale_exponent": 72,
+  "mean_divisor": 113336795588871485128704,
+  "mean": {
+    "n": 1575,
+    "trace_positive": 1575,
+    "centered_cubic_positive": 1575,
+    "centered_cubic_zero": 0,
+    "above_0449": 1575,
+    "abs_normalized_cubic": {
+      "min": 0.04493924187469785,
+      "p10": 0.12895152896600753,
+      "median": 0.18829486927690267,
+      "p90": 0.19906228119294866,
+      "max": 0.22242067962938677
+    }
+  },
+  "each_chain": {
+    "n": 37800,
+    "trace_positive": 37800,
+    "centered_cubic_positive": 37800,
+    "centered_cubic_zero": 0,
+    "above_0449": 37306,
+    "abs_normalized_cubic": {
+      "min": 0.025326641083519133,
+      "p10": 0.12210534139696542,
+      "median": 0.1809189123121206,
+      "p90": 0.20369253190150322,
+      "max": 0.2486067280717596
+    }
+  },
+  "leave_one_out": {
+    "n": 37800,
+    "trace_positive": 37800,
+    "centered_cubic_positive": 37800,
+    "centered_cubic_zero": 0,
+    "above_0449": 37758,
+    "abs_normalized_cubic": {
+      "min": 0.04432069099435078,
+      "p10": 0.1289135977307609,
+      "median": 0.1882490451338565,
+      "p90": 0.19913573576475482,
+      "max": 0.22316175359791826
+    }
+  },
+  "zero_mixed_and_shear_controls": true,
+  "metric_only": {
+    "orthogonal_for_J_max_error": 8.827765425765397e-15,
+    "local_flattened_metric_max_error": 8.13424766142965e-15,
+    "local_continued_covariance_imag_fraction": {
+      "min": 0.3582395495054246,
+      "p10": 0.4063477083185666,
+      "median": 0.43588238462570744,
+      "p90": 0.43913864775134204,
+      "max": 0.46096647665717727
+    },
+    "continued_balance_max_relative": 6.08175659019721e-15
+  },
+  "floating_average_binary_scale_exponent": 71,
+  "as_rounded_mean": {
+    "n": 1575,
+    "trace_positive": 1575,
+    "centered_cubic_positive": 1575,
+    "centered_cubic_zero": 0,
+    "above_0449": 1575,
+    "abs_normalized_cubic": {
+      "min": 0.04493924187469787,
+      "p10": 0.12895152896600753,
+      "median": 0.18829486927690267,
+      "p90": 0.19906228119294872,
+      "max": 0.22242067962938677
+    }
+  }
+}

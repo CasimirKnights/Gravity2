@@ -1,0 +1,172 @@
+{
+  "number": 1000000,
+  "minimum_projected_area_m2": 25.0,
+  "noise_variance_per_s": 6.245908928043977e-36,
+  "readout_axes": 3,
+  "sensor_radius_m": 0.023316394740337237,
+  "uniform_mass_limit_kg": 0.7622220269551933,
+  "max_multiplier_sphere_bound": 1.1729697975776388,
+  "point_dB": 80.0,
+  "response": {
+    "planck": {
+      "mass_ug": 21.76434342051127,
+      "trial_bounds": {
+        "local_flux": {
+          "inverse_speed": 2.807820804881894e-06,
+          "solid_sphere": 0.08834226513344541,
+          "density_limited": 0.11042783141680676,
+          "point_at_80dB": 0.22139490885315247
+        },
+        "local_field": {
+          "inverse_speed": 3.4494488583037155e-06,
+          "solid_sphere": 0.10852976268097188,
+          "density_limited": 0.13566220335121484,
+          "point_at_80dB": 0.29491759282363406
+        },
+        "MB_component": {
+          "inverse_speed": 4.741088937376103e-06,
+          "solid_sphere": 0.14916854209453098,
+          "density_limited": 0.1864606776181637,
+          "point_at_80dB": 0.44225628986318455
+        },
+        "MB_rms_speed": {
+          "inverse_speed": 8.211806922738151e-06,
+          "solid_sphere": 0.2583674937987045,
+          "density_limited": 0.3229593672483806,
+          "point_at_80dB": 0.7604466194511528
+        }
+      },
+      "max_relative_integral_error": 2.6645352591003757e-15,
+      "crossover_speed": 46598.07242336145,
+      "saturation_speed": 130831.92412916798
+    },
+    "caption": {
+      "mass_ug": 15.0,
+      "trial_bounds": {
+        "local_flux": {
+          "inverse_speed": 2.807820804881894e-06,
+          "solid_sphere": 0.04196236031716154,
+          "density_limited": 0.052452950396451925,
+          "point_at_80dB": 0.11503315990350428
+        },
+        "local_field": {
+          "inverse_speed": 3.4494488583037155e-06,
+          "solid_sphere": 0.051551372379638215,
+          "density_limited": 0.06443921547454777,
+          "point_at_80dB": 0.16087834250000055
+        },
+        "MB_component": {
+          "inverse_speed": 4.741088937376103e-06,
+          "solid_sphere": 0.0708546934120509,
+          "density_limited": 0.08856836676506363,
+          "point_at_80dB": 0.2553474693326092
+        },
+        "MB_rms_speed": {
+          "inverse_speed": 8.211806922738151e-06,
+          "solid_sphere": 0.12272392894438798,
+          "density_limited": 0.153404911180485,
+          "point_at_80dB": 0.5071957553710267
+        }
+      },
+      "max_relative_integral_error": 2.220446049250313e-15,
+      "crossover_speed": 38684.839249637225,
+      "saturation_speed": 83131.39891927189
+    },
+    "cap": {
+      "mass_ug": 12.820567669354533,
+      "trial_bounds": {
+        "local_flux": {
+          "inverse_speed": 2.807820804881894e-06,
+          "solid_sphere": 0.03065433513439957,
+          "density_limited": 0.03831791891799946,
+          "point_at_80dB": 0.08678306783402003
+        },
+        "local_field": {
+          "inverse_speed": 3.4494488583037155e-06,
+          "solid_sphere": 0.03765929832401176,
+          "density_limited": 0.0470741229050147,
+          "point_at_80dB": 0.12317953128687764
+        },
+        "MB_component": {
+          "inverse_speed": 4.741088937376103e-06,
+          "solid_sphere": 0.051760756575216935,
+          "density_limited": 0.06470094571902117,
+          "point_at_80dB": 0.19862009633202726
+        },
+        "MB_rms_speed": {
+          "inverse_speed": 8.211806922738151e-06,
+          "solid_sphere": 0.08965226022648058,
+          "density_limited": 0.11206532528310073,
+          "point_at_80dB": 0.41052661572938043
+        }
+      },
+      "max_relative_integral_error": 2.4424906541753444e-15,
+      "crossover_speed": 35764.223041035344,
+      "saturation_speed": 68189.82019760745
+    },
+    "area": {
+      "mass_ug": 14.686374789015723,
+      "trial_bounds": {
+        "local_flux": {
+          "inverse_speed": 2.807820804881894e-06,
+          "solid_sphere": 0.040225977325873484,
+          "density_limited": 0.05028247165734186,
+          "point_at_80dB": 0.11076753806059438
+        },
+        "local_field": {
+          "inverse_speed": 3.4494488583037155e-06,
+          "solid_sphere": 0.04941820052035765,
+          "density_limited": 0.06177275065044706,
+          "point_at_80dB": 0.15524797451940023
+        },
+        "MB_component": {
+          "inverse_speed": 4.741088937376103e-06,
+          "solid_sphere": 0.0679227590889166,
+          "density_limited": 0.08490344886114574,
+          "point_at_80dB": 0.24699016719006595
+        },
+        "MB_rms_speed": {
+          "inverse_speed": 8.211806922738151e-06,
+          "solid_sphere": 0.11764566973226429,
+          "density_limited": 0.14705708716533036,
+          "point_at_80dB": 0.49353105859489954
+        }
+      },
+      "max_relative_integral_error": 2.4424906541753444e-15,
+      "crossover_speed": 38278.28489996918,
+      "saturation_speed": 80967.42861603298
+    },
+    "corner": {
+      "mass_ug": 16.44161885341426,
+      "trial_bounds": {
+        "local_flux": {
+          "inverse_speed": 2.807820804881894e-06,
+          "solid_sphere": 0.050415786069849984,
+          "density_limited": 0.06301973258731249,
+          "point_at_80dB": 0.13546532108251955
+        },
+        "local_field": {
+          "inverse_speed": 3.4494488583037155e-06,
+          "solid_sphere": 0.061936529352856415,
+          "density_limited": 0.07742066169107052,
+          "point_at_80dB": 0.1875562669175104
+        },
+        "MB_component": {
+          "inverse_speed": 4.741088937376103e-06,
+          "solid_sphere": 0.085128554211614,
+          "density_limited": 0.1064106927645175,
+          "point_at_80dB": 0.29439587639686243
+        },
+        "MB_rms_speed": {
+          "inverse_speed": 8.211806922738151e-06,
+          "solid_sphere": 0.14744698106939702,
+          "density_limited": 0.18430872633674628,
+          "point_at_80dB": 0.5683873113211955
+        }
+      },
+      "max_relative_integral_error": 2.4424906541753444e-15,
+      "crossover_speed": 40501.15935151705,
+      "saturation_speed": 93136.49433014466
+    }
+  }
+}

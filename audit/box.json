@@ -1,0 +1,118 @@
+{
+  "ym206_sha256": "2967ffd1504ad29969c54d84546f17ea9eb54d4f0eeabf95e77c6d12fc0d6d20",
+  "original": {
+    "positive_fixed_point_bracket": [
+      "0.01467526304899",
+      "0.01467526304900"
+    ],
+    "ratio_F_over_x_at_0p01468": [
+      "1.00036747216",
+      "1.00036747217"
+    ],
+    "factor_over_2m12": [
+      60.10987744866304,
+      60.109877448704
+    ],
+    "contracts_at_0p01468": false,
+    "contracts_at_0p014675": true
+  },
+  "pair_bound": {
+    "positive_fixed_point_bracket": [
+      "0.01469226812432",
+      "0.01469226812433"
+    ],
+    "ratio_F_over_x_at_0p01468": [
+      "0.99905186278",
+      "0.99905186279"
+    ],
+    "factor_over_2m12": [
+      60.17953023721472,
+      60.17953023725568
+    ],
+    "contracts_at_0p01468": true,
+    "contracts_at_0p014675": true
+  },
+  "four_axis_certificate": {
+    "x_max": 0.01468,
+    "upper_first_input": 0.014796,
+    "steps": [
+      {
+        "axis": 0,
+        "first": 0.014796,
+        "second": 0.000109473,
+        "accumulated": 0.000109473
+      },
+      {
+        "axis": 1,
+        "first": 0.029923659,
+        "second": 0.000447914,
+        "accumulated": 0.000666971
+      },
+      {
+        "axis": 2,
+        "first": 0.061217865,
+        "second": 0.001877332,
+        "accumulated": 0.003214224
+      },
+      {
+        "axis": 3,
+        "first": 0.128297578,
+        "second": 0.008298432,
+        "accumulated": 0.014790644
+      }
+    ],
+    "final_coefficient": 0.014790644,
+    "ratio_coefficient_exact": "3697661/3699000"
+  },
+  "controls": [
+    {
+      "weights": [
+        7
+      ],
+      "gap": 0
+    },
+    {
+      "weights": [
+        3,
+        2
+      ],
+      "gap": 0
+    },
+    {
+      "weights": [
+        10,
+        3,
+        0,
+        0
+      ],
+      "gap": 0
+    },
+    {
+      "weights": [
+        7,
+        4,
+        1
+      ],
+      "gap": 2688
+    },
+    {
+      "weights": [
+        4,
+        4,
+        4,
+        1
+      ],
+      "gap": 11136
+    },
+    {
+      "weights": [
+        9,
+        7,
+        4,
+        2,
+        1
+      ],
+      "gap": 115752
+    }
+  ]
+}

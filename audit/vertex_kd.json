@@ -1,0 +1,186 @@
+{
+  "versions": [
+    "3.12.12",
+    "2.4.6",
+    "1.18.1"
+  ],
+  "graph": {
+    "vertices": 721,
+    "edges": 4440
+  },
+  "run_test_4a_cutoff_universality": {
+    "runtime_seconds": 3.329,
+    "t184_p3_sqlite_audit": {
+      "N_2loop_n3_xi_sixth_all_h1_to_8_span": [
+        0.602101,
+        1.953701
+      ],
+      "N_2loop_n3_xi_sixth_h8_span": [
+        0.618116,
+        1.953701
+      ],
+      "ad_hoc_cutoff_mismatch_sign_flip_window_N_over_48": [
+        0.012544,
+        0.040702
+      ],
+      "ad_hoc_cutoff_mismatch_sign_flip_pct": [
+        1.254,
+        4.07
+      ]
+    },
+    "rung64_commutant_and_proper_time_universality_theorem": {
+      "rung64_bundle_proof": {
+        "rung64_real_dimension": 64,
+        "factorization": "R^64 ~= C^2_Lorentz (x) C^16_sedenion (3 Rung-256 right-cosets = 48 Weyl states)",
+        "n_lorentz_generators": 6,
+        "n_sm_gauge_generators": 12,
+        "sm_generator_gram_rank": 12,
+        "max_commutator_norm_C32": 0.0,
+        "max_commutator_norm_R64": 0.0,
+        "sum_Y_exact": 0,
+        "sum_Y3_exact": 0,
+        "tr_su3_sq_Y": 0.0,
+        "tr_su2_sq_Y": -2.7755575615628914e-17
+      },
+      "one_loop_weights_at_xi_sixth": {
+        "48_Weyl_fermions": 48.000000000000014,
+        "12_SM_vectors_plus_ghosts": -48.000000000000014,
+        "32_conformal_scalars_xi_sixth": 0.0,
+        "net_1loop_sum": 0.0
+      },
+      "universal_proper_time_moments_5_profiles": {
+        "sharp_step_theta_x_ge_1": {
+          "M2_moment": 1.0,
+          "Lambda_F_sq_over_Lambda_V_sq": 1.0,
+          "mismatch_pct": 0.0
+        },
+        "schwinger_exp_m1_over_x": {
+          "M2_moment": 1.0,
+          "Lambda_F_sq_over_Lambda_V_sq": 1.0,
+          "mismatch_pct": 0.0
+        },
+        "gaussian_1_m_exp_mx2": {
+          "M2_moment": 1.7724538409,
+          "Lambda_F_sq_over_Lambda_V_sq": 1.0,
+          "mismatch_pct": 0.0
+        },
+        "rational_x2_over_1px2": {
+          "M2_moment": 1.5707963168,
+          "Lambda_F_sq_over_Lambda_V_sq": 1.0,
+          "mismatch_pct": 0.0
+        },
+        "pauli_villars_double_sub": {
+          "M2_moment": 1.3862943511,
+          "Lambda_F_sq_over_Lambda_V_sq": 1.0,
+          "mismatch_pct": 0.0
+        }
+      },
+      "exact_species_cutoff_mismatch_pct": 0.0,
+      "strictly_below_1p255pct_T184_threshold": true
+    },
+    "discrete_cochain_and_h4_quasicrystal_verification": {
+      "periodic_4d_cochain_complex": {
+        "d_squared_zero_max_err": 4.77e-16,
+        "Delta_p_minus_khat2_max_err": 3.55e-15,
+        "D_KD_squared_minus_khat2_I16_max_err": 3.55e-15,
+        "W0_scalar_0cochain": 0.154933390231,
+        "W0_vector_1cochain": 0.154933390231,
+        "W0_Kahler_Dirac_fermion_all_16_cochains": 0.154933390231,
+        "Lambda_F2_over_Lambda_V2_cochain_exact": 1.0,
+        "cochain_cutoff_mismatch_pct": 0.0,
+        "contrast_naive_symmetric_diff_W0_per_doubler": 0.038733347558,
+        "contrast_naive_Lambda_F2_over_Lambda_V2": 0.25,
+        "finite_a_4torus_curved_DEC_Hodge_duality_err_p04_p13": [
+          0.0,
+          1.78e-09
+        ],
+        "finite_a_4torus_d2_lndet_per_degree_p0_to_4": [
+          0.00083746,
+          0.02315523,
+          0.04463553,
+          0.02315522,
+          0.00083746
+        ]
+      },
+      "single_721site_E8_to_H4_quasicrystal_complex": {
+        "kahler_dirac_2skeleton_dim": 14281,
+        "d1_d0_exact_nilpotency_norm": 1.2129427524375329e-14,
+        "D_KD_squared_minus_Hodge_block_diag_norm": 9.65e-14,
+        "XV_orthonormal_1form_match_err": 2.07e-16,
+        "W0_scalar_vs_KD_0form_H4": [
+          0.3763612313,
+          0.3763612313
+        ],
+        "W0_vector_1form_vs_KD_1form_H4": [
+          0.1522406165,
+          0.1522406165
+        ],
+        "shared_proper_time_graph_regulator_W0_tau0p05": 0.3304496153,
+        "shared_proper_time_Lambda_F2_over_Lambda_V2_H4": 1.0,
+        "shared_proper_time_mismatch_pct_H4": 0.0
+      }
+    },
+    "adversarial_unmatched_wilson_vs_chiral_overlap_audit": {
+      "periodic_4d_bz_unmatched_wilson_sweep": [
+        {
+          "r_W": 0.25,
+          "W0_Wilson_4D_BZ": 0.36826015,
+          "W0_cochain_4D_BZ": 0.15421197,
+          "effective_Lambda_F2_over_Lambda_V2": 2.388013,
+          "unmatched_mismatch_pct": 138.801,
+          "exceeds_1p26pct_T184_threshold": true,
+          "spurious_1loop_residual_48r_minus_48": 66.6246
+        },
+        {
+          "r_W": 0.5,
+          "W0_Wilson_4D_BZ": 0.20229865,
+          "W0_cochain_4D_BZ": 0.15421197,
+          "effective_Lambda_F2_over_Lambda_V2": 1.311822,
+          "unmatched_mismatch_pct": 31.182,
+          "exceeds_1p26pct_T184_threshold": true,
+          "spurious_1loop_residual_48r_minus_48": 14.9675
+        },
+        {
+          "r_W": 1.0,
+          "W0_Wilson_4D_BZ": 0.08460643,
+          "W0_cochain_4D_BZ": 0.15421197,
+          "effective_Lambda_F2_over_Lambda_V2": 0.548637,
+          "unmatched_mismatch_pct": -45.136,
+          "exceeds_1p26pct_T184_threshold": true,
+          "spurious_1loop_residual_48r_minus_48": -21.6654
+        },
+        {
+          "r_W": 1.5,
+          "W0_Wilson_4D_BZ": 0.04645417,
+          "W0_cochain_4D_BZ": 0.15421197,
+          "effective_Lambda_F2_over_Lambda_V2": 0.301236,
+          "unmatched_mismatch_pct": -69.876,
+          "exceeds_1p26pct_T184_threshold": true,
+          "spurious_1loop_residual_48r_minus_48": -33.5407
+        }
+      ],
+      "single_721site_H4_wilson_rW_sweep": [
+        {
+          "r_W": 0.5,
+          "W0_coincident_trace_H4": 0.77315423,
+          "c_TT_wave_coeff_H4": -0.09193142
+        },
+        {
+          "r_W": 1.0,
+          "W0_coincident_trace_H4": 0.35656664,
+          "c_TT_wave_coeff_H4": -0.11873674
+        },
+        {
+          "r_W": 1.5,
+          "W0_coincident_trace_H4": 0.21227072,
+          "c_TT_wave_coeff_H4": -0.13172366
+        }
+      ],
+      "H4_unmatched_wilson_W0_rel_shift_rW_0p5_to_1p5_pct": 157.3,
+      "H4_unmatched_wilson_cTT_rel_shift_rW_0p5_to_1p5_pct": 33.51,
+      "neuberger_overlap_ginsparg_wilson_identity_max_err": 0.0,
+      "shared_overlap_kernel_W0_Lambda_F2_over_Lambda_V2": 1.0,
+      "honest_conclusion": "Raw un-matched Wilson-Dirac discretization breaks chiral symmetry at O(a) via the free parameter r_W, shifting W_0 by 157.3% and c_TT by 33.5% across r_W in [0.5, 1.5] (far exceeding the 1.26%-4.07% T184(p3) sign-flip window). In contrast, on a single Rung-64 commutant bundle regulated by one shared covariant proper-time / K\u00e4hler-Dirac (D_KD^2 = (+) Delta_p, r_W = 0) or Ginsparg-Wilson overlap kernel H_W^2, r_Lambda = Lambda_F^2 / Lambda_V^2 == 1 identically (0.000% < 1.255%), locking 48 - 48 = 0."
+    }
+  }
+}

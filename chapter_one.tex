@@ -1,0 +1,184 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[paperwidth=8.5in,paperheight=11in,left=1.15in,right=2.55in,top=1in,bottom=1.05in,marginparwidth=1.65in,marginparsep=0.3in]{geometry}
+\usepackage{newpxtext,newpxmath,microtype,graphicx,xcolor,marginnote,titlesec,caption,amsmath}
+\usepackage[hidelinks]{hyperref}
+\definecolor{soft}{HTML}{666666}\definecolor{flame}{HTML}{C9501A}
+\graphicspath{{figures/}}
+\titleformat{\section}{\Large\itshape}{}{0pt}{}
+\titlespacing*{\section}{0pt}{20pt plus 4pt}{7pt}
+\captionsetup{font={small},labelfont={it,color=soft},textfont={color=soft},labelsep=period,justification=raggedright,singlelinecheck=false,skip=8pt}
+\setlength{\parindent}{1.2em}\linespread{1.08}
+\newcommand{\side}[1]{\marginpar{\raggedright\footnotesize\color{soft}#1}}
+\setlength{\marginparpush}{9pt}
+\newcommand{\lean}[1]{\textsf{\scriptsize #1}}
+\newcommand{\ip}[2]{\langle #1,\,#2\rangle}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\thispagestyle{empty}
+\noindent{\color{flame}\small\scshape The Eternal XOR}\\[26pt]
+{\fontsize{30}{34}\selectfont A sphere, doubling}\\[8pt]
+{\large\itshape Why there are three of everything}\\[20pt]
+\noindent C.~Forrester\\[22pt]
+
+\noindent Take the two numbers of length one, $+1$ and $-1$. Double them and you have a circle, the complex numbers of length one. Double the circle and you have the three-sphere of the quaternions; double that, and you have the seven-sphere of the octonions. At each step two copies of what you had are joined by one rule,
+\begin{equation}
+(a,b)(c,d)=(ac-\bar d\,b,\;\,da+b\bar c),
+\end{equation}
+and at each step the new sphere is closed: multiply two points of it and you land on it again. These are the only spheres that can be multiplied this way. Then you double once more, and the sphere tears.
+
+This paper is about that tear. It mends itself, on every rung, in exactly one way, and the rule that mends it is written in the tear. That is a machine, and we shall see it at work, in the mathematics and on a quantum processor. And something comes out of the tear: one generation of matter, with its forces. Four more doublings give that matter its spin, then three copies of itself, and at three copies, and not at one, gravity pulls instead of pushing. The algebra needs nothing but the rule above. Gravity needs one more, that the shape of space is set by the fields in it, and we shall come to that.
+
+\section{How the sphere tears}
+
+Let $q=(a,b)$ and $x=(c,d)$ be pairs of octonions, and ask how long $qx$ is.\side{Proved, for all elements; and a law of the same form on every rung.\\ \lean{sedenion\_tear},\\ \lean{sphere\_law}\\[3pt] That a doubled algebra keeps lengths only over an associative one is classical.} Expand the square. Four terms are lengths and give $|q|^2|x|^2$. The cross terms are $2\ip{da}{b\bar c}-2\ip{ac}{\bar d\,b}$, and moving $a$ and $b$ across the inner product turns them into
+\[
+2\,\ip{d}{(b\bar c)\,\bar a}-2\,\ip{d}{b\,(\bar c\,\bar a)} .
+\]
+The two differ only in where the brackets stand. So
+\begin{equation}\label{tear}
+|qx|^2=|q|^2|x|^2+2\,\ip{d}{[\,b,\bar c,\bar a\,]},\qquad [u,v,w]=(uv)w-u(vw).
+\end{equation}
+The doubled sphere is kept exactly as long as the algebra \emph{below} it does not care about brackets. The real, complex and quaternion products do not, so the circle, the three-sphere and the seven-sphere close. The octonion product does, and the fifteen-sphere does not close. A failure that costs nothing at eight becomes a wound at sixteen.
+
+The wound has a precise shape. Fix a sedenion $q$ of length one, with halves $a$ and $b$, and let $\delta$ be twice the area spanned by their imaginary parts. The sixteen directions $x$ can point in split four, eight and four (Figure~\ref{tears}). Eight keep their length: they are built from the quaternion that $a$ and $b$ generate, where brackets do not matter. Four are stretched to $1+\delta$ and four are shrunk to $1-\delta$. When the halves are imaginary, perpendicular and of equal length, $\delta=1$, and the last four are crushed to nothing. Two numbers that are not zero have multiplied to zero.
+
+\side{This split was found by D.~K. Biss, J.~D. Christensen, D. Dugger and D.~C. Isaksen, arXiv:0905.2987.}%
+\begin{figure}[h]
+\includegraphics[width=\linewidth]{sphere_tears}
+\caption{Multiplying the sphere of sedenions by one of its own points. Lines: $1-\delta$, $1$, $1+\delta$. Dots: sedenions drawn at random and worked out from the multiplication table.}\label{tears}
+\end{figure}
+
+How often does this happen? Among the basis units the count on rung $n$, dimension $2^n$, is
+\begin{equation}
+(2^n-8)(2^{n-1}-1)(2^{n-2}-1).
+\end{equation}
+\side{Proved for every $n$.\\ \lean{zdCount\_eq\_formula}\\[3pt] G.~P.~Wilmot published the same law in 2025, each pair counted once.}%
+The first factor is the gate. It is zero until the dimension passes eight, and then never again.
+
+\section{The one that closes}
+
+Take three units of a rung, none of them the product of the other two. With their products and the number one they make eight, and the eight multiply among themselves. Call them a \emph{plane}. A plane has a seven-sphere of its own, and there are only two kinds. Either the sphere is whole, and the plane is a copy of the octonions, or it is torn. The sedenions have fifteen planes: eight whole, seven torn.
+
+Now double. There is a new unit, and each of the three we started from may be multiplied by it or left alone. That gives a plane eight ways up to the next rung, eight \emph{lifts}. You would expect a torn sphere to stay torn. Figure~\ref{eight} is what happens.
+
+\begin{figure}[h]
+\includegraphics[width=\linewidth]{one_in_eight}
+\caption{Two planes of the sedenions and their eight lifts to dimension 32. Each dot is one product of two random elements. In seven lifts the lengths scatter. In one, not a single product misses.}\label{eight}
+\end{figure}
+
+One lift in eight closes: exactly one, above a whole sphere and above a torn one, on every rung, for ever.
+\side{Proved for every plane of every rung, and for all real elements.\\ \lean{one\_sphere\_closes}}%
+
+Which one? The tear says. Let $e_w,e_v,e_u$ be units of the plane, and $e_t$ the unit that is their product up to sign. Then
+\begin{equation}\label{break}
+\bigl|(e_w+e_v)(e_u\pm e_t)\bigr|^2=4\mp2\,O(w,v,u),
+\end{equation}
+\side{Proved.\\ \lean{torn\_len}\\[3pt] The same $O$ marks where $e_w+e_v$ divides zero, where $e_v,e_u,e_w$ associate, and where $e_w$ and $e_v$ commute in their action on $e_u$.\\ \lean{torn\_iff\_\dots}\\[3pt] The rule of the marks:\\ \lean{machine\_all}}%
+where $O$ is $0$ if the sphere is whole there, and $\pm2$ if it is torn. When it is torn, one choice of sign gives a product of no length at all and the other gives one twice too large. Over a whole plane these breaks obey a single rule: mark some of its units, and the pair $e_w,e_v$ is broken exactly when one of them is marked and the other is not. A whole sphere has no marks.
+
+Now lift the marked units, and leave the rest. That is the lift that closes. The tear is the instruction for its own repair.
+
+We call this the octonion machine. Feed it a sphere from any rung, whole or torn, and it returns one whole sphere from the rung above. However high the tower goes, and however badly multiplication fails up there, the octonions are threaded through it, and the thread never breaks.
+
+\section{The table that writes itself}
+
+On the basis units the whole of rule (1) is a sign and an index, $e_ie_j=\pm\,e_{i\oplus j}$. The index is found by comparing binary digits. Everything else is in the sign, and the signs make the picture in Figure~\ref{table}.
+
+\begin{figure}[h]
+\centering\includegraphics[width=0.82\linewidth]{sign_table}
+\caption{The multiplication table to dimension 128. Black is a minus sign. Each outlined corner is a whole algebra: the octonions at 8, one generation of matter at 16, matter with spin at 64.}\label{table}
+\end{figure}
+
+Every quarter of it is the quarter before it. Write the rung in halves, with $h=2^n$ and $p,q<h$. Putting the units into rule (1) gives
+\begin{equation}\label{quads}
+\begin{aligned}
+e_pe_q&\to\ \ \varepsilon(p,q), &\qquad e_pe_{q+h}&\to\ \ \varepsilon(q,p),\\
+e_{p+h}e_q&\to-\varepsilon(p,q), & e_{p+h}e_{q+h}&\to\ \ \varepsilon(q,p)\qquad(q\neq0).
+\end{aligned}
+\end{equation}
+\side{Proved on every rung, starting from the integers.\\ \lean{Tower.unitZ\_mul}}%
+The upper left is the old table. The upper right is the old table with rows and columns exchanged. Nothing is chosen. There is no number in it that could have been different.
+
+Keep your eye on that exchange in the upper right. It is the reason there are three generations.
+
+\section{Sixteen, and sixty-four}
+
+At sixteen, just past the tear, the algebra acts on itself as matter. The operations that respect its product and leave one direction alone are the eight gluons. The pair of directions left over carries the weak force. Sixteen explicit states come out labelled as $Q$, $u^c$, $d^c$, $L$, $e^c$ and $\nu^c$, with their charges, and the sums that must vanish for the forces to make sense do vanish. At eight they do not.
+\side{\lean{eig\_joint}, \lean{Y\_spectrum},\\ \lean{su3\_closes}, \lean{octonion\_anomalous}}
+
+At sixty-four there is room for the same sixteen states to turn in space. Three rotations, three boosts and all forty-five generators of $so(10)$ sit there together, each one nothing but a shuffling of the sixty-four units with signs, and every turn in space commutes with every force. Even the $i$ of quantum mechanics is one of those shuffles.
+\side{\lean{so13\_closes},\\ \lean{so13\_commutes\_so10},\\ \lean{omega\_commutes\_so13\_so10}}%
+So sixty-four is matter as we meet it: one generation, with spin, in spacetime. Call it \emph{the 64}.
+
+\section{Left, and then right}
+
+Double the 64 twice. The 256 falls into four blocks of sixty-four: the original, and three translates. Let a unit of the original multiply each block and look at the signs.
+
+\begin{figure}[h]
+\includegraphics[width=\linewidth]{left_and_right}
+\caption{The first sixteen rows and columns of each block, read from the table. The second and third are the first turned about its diagonal. The fourth is that again, with the signs exchanged in every row but the top.}\label{sides}
+\end{figure}
+
+The original is multiplied from the left, as any algebra multiplies itself. But to act on a translate is to reach into the upper right quarter of the table, and there, by \eqref{quads}, rows and columns have been exchanged. Multiplying $e_q$ by $e_p$ has become multiplying $e_p$ by $e_q$. Left has turned into right. Doubling again cannot undo it, because the remaining quarters only change a sign.
+
+So the 256 holds the 64 and three copies of it.
+\side{Proved.\\ \lean{block0\_left},\\ \lean{block1\_right},\\ \lean{block2\_right},\\ \lean{block3\_minus\_right},\\ \lean{left\_ne\_right}}%
+All four carry the same spin and the same forces, so nothing in the forces could tell you which one you were in. The product can. It takes hold of the original from one side and of the three copies from the other.
+
+\begin{center}\large\itshape Those three are the three generations.\end{center}
+
+\noindent That sentence is where mathematics is read as nature. What comes before it is proved, or can be checked from the table in a minute. What follows is the reason to believe it.
+
+\section{One, three, or seven}
+
+The tower does not end at 256. After $k$ doublings above the 64 there are $2^k-1$ right-hand copies, so the algebra offers one generation, or three, or seven. It never offers two. Which does nature take?
+
+Ask gravity. In this theory spacetime has no stiffness of its own. What resists its bending is the fields that live in it: curve the space a little and the number of vibrations each field can hold shifts, and the energy of that shift is the resistance.
+\side{A.~D.~Sakharov's idea of 1967. For a scalar on the unit four-sphere the sum over vibrations is\\[2pt] $\displaystyle\frac1{6t^2}+\Bigl(\frac13-2\xi\Bigr)\frac1t+\dots$\\[2pt] and the second term is the weight.}%
+The shifts can be read from the exact notes of a four-sphere. A fermion adds one to the stiffness. A force carrier takes away four. A Higgs adds $1-6\xi$, where $\xi$ measures how it feels curvature.
+
+And $\xi$ is not free. The law that shapes spacetime here sees shape and not size, and so do light, the fermions and their couplings. Let the Higgs obey the same rule. In a space stretched by $\Omega$,
+\begin{equation}
+\Omega^3(\Box_g-\xi R)\,\frac{\chi}{\Omega}=\Box\chi-(1-6\xi)\,\chi\,\frac{\Box\Omega}{\Omega},
+\end{equation}
+\side{Proved, with the converse: no other value will do.\\ \lean{blind\_iff}}%
+so the stretch disappears only if $\xi=\tfrac16$. Then the Higgs weighs nothing here, however many of them there are, and the stiffness of space with $n$ generations is
+\begin{equation}
+N=16\,n-4\times12 .
+\end{equation}
+Sixteen states of matter in each generation, against twelve force carriers.
+
+\begin{figure}[h]
+\includegraphics[width=\linewidth]{which_counts_attract}
+\caption{The stiffness of space. Filled: the numbers of generations the algebra offers. Below the dashed line gravity would push.}\label{counts}
+\end{figure}
+
+With one generation space would fall apart: gravity would push. With three, matter and the forces balance to the last unit, $48=48$, and the verdict passes to the next order, where the three forces act on one another and on matter. Each of the three tips the balance the same way, and the total comes out between $+0.6$ and $+1.95$. Gravity pulls.
+\side{Two loops, every field cut off at the same cell. The balance is fine: unequal cutoffs, by one to four per cent, could tip it back. For one generation it would take more than half.}%
+It pulls because the other three forces do.
+
+So the first world the tower can build, in which things fall toward each other, has three generations in it.
+
+\section{The machine at work}
+
+The machine can be built. Write the units of a rung in binary and they are the states of a few quantum bits, three for the octonions and four for the sedenions, and multiplying by a unit is a gate. For the octonions every one of these gates is of the kind called Clifford, the kind an ordinary computer can follow at any size. For the sedenions none of them is. The step out of the Clifford gates, which is what gives a quantum computer its power, falls on the rung where the sphere tears.
+
+The whole spheres are useful too. Give each imaginary unit a quantum bit, and choose as parity checks the patterns that meet every whole sphere in an even number of places. At eight the lines do this work, and the result is the seven-bit code of Steane. At sixteen, with fewer checks kept against one of the two kinds of error, it is the fifteen-bit code used to purify the gate called $T$. From thirty-two on it is a family: at 256 there are 255 bits guarding 183, with any three errors corrected. An error goes unseen only when it is made of whole spheres, and the smallest such error has seven parts, because an octonion has seven imaginary units.
+\side{Computed to dimension 256. These are the quantum Reed--Muller codes, known for decades. They see all planes alike, whole and torn. What is found here is that the whole ones are enough to build them.}%
+
+Two pieces of this have run on an IBM processor. The sedenions' own state holds $2.0236$ bits of \emph{magic}, a measure of distance from everything Clifford; the octonions' holds none. Read off the machine, it came to $1.875\pm0.059$.
+\side{\texttt{ibm\_marrakesh}, 7 December 2026, 8{,}192 shots a circuit, against a control with the same gates at other angles.}%
+The fifteen-bit code carried out its $T$ gate with a fidelity of $95.85\pm0.79$ per cent on the quarter or so of the runs that passed every check, and $54$ per cent on all of them. A single bare bit on the same chip did better than either. The code is right, and the chip is not yet quiet enough to gain by it.
+
+These runs test a chip and some arithmetic. They do not test whether the world is made this way. For that we must ask the world.
+
+\section{What a theory owes}
+
+Two others have come to the same balance from the far side. Latham Boyle and Neil Turok asked when the energy and the scale anomaly of the empty vacuum could cancel, and found that it takes exactly forty-eight fermions, three generations.
+\side{arXiv:2110.06258.}%
+They were not thinking about gravity's sign, and we were not thinking about the vacuum. The number is the same because the number is $4\times12$.
+
+There is a short way to break this. Find a fourth light generation, and it is finished: after three the algebra's next word is seven. Show that the Higgs feels curvature with any strength but one sixth, and the argument of the last section goes. And if a proton is seen to decay in any experiment now planned, there are forces here that we have not counted, and each one costs gravity four.
+
+\end{document}

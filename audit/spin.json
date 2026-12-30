@@ -1,0 +1,222 @@
+{
+  "C8_commutant_dims": {
+    "16": 1,
+    "32": 4,
+    "64": 16
+  },
+  "commuting_XOR_diagonals_for_ten": [
+    0,
+    24,
+    40,
+    48
+  ],
+  "omega_shift": 48,
+  "pair": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "all_270_commutators_max": 0,
+  "projector_ranks": {
+    "(6, 2)": 12,
+    "(-6, 2)": 12,
+    "(6, -6)": 4,
+    "(-6, -6)": 4,
+    "(0, -8)": 12,
+    "(0, 4)": 12,
+    "(0, 0)": 4,
+    "(0, 12)": 4
+  },
+  "K3_is_Z5Z4": true,
+  "K3_is_negative_Z5Z4": false,
+  "omega_is_X5X4": false,
+  "pauli_group_commutators": [
+    "-I",
+    "I"
+  ],
+  "test5": 3.986949132893549e-32,
+  "test6": {
+    "SU3": {
+      "return_probability": 0.9999999999999996,
+      "max_commutator_entry": 0.0,
+      "state_overlap_after_force": 0.26294387882945247
+    },
+    "SU2": {
+      "return_probability": 0.9999999999999996,
+      "max_commutator_entry": 0.0,
+      "state_overlap_after_force": 0.1702213487772031
+    },
+    "U1": {
+      "return_probability": 0.9999999999999996,
+      "max_commutator_entry": 0.0,
+      "state_overlap_after_force": 0.9875822984766439
+    },
+    "broken": {
+      "return_probability": 4.9303806576313227e-32,
+      "max_commutator_entry": 1.414213562373095,
+      "state_overlap_after_force": 1.925929944387236e-34
+    }
+  },
+  "stress_input": [
+    0.33999999999999997,
+    0.33999999999999997,
+    0.33999999999999997
+  ],
+  "spin_support": [
+    1,
+    9,
+    17,
+    25,
+    38,
+    46,
+    54,
+    62
+  ],
+  "records": {
+    "Rung32_5q_SpinFailure": {
+      "zeros": [
+        423,
+        4236
+      ],
+      "shots": [
+        8192,
+        8192
+      ],
+      "cz": 170,
+      "prob": [
+        0.0516357421875,
+        0.51708984375
+      ],
+      "twin": 0.04195979899497487,
+      "unclipped_percentile_interval": [
+        0.03237750033957047,
+        0.05210434850382003
+      ]
+    },
+    "Rung64_6q_Broken_Control": {
+      "zeros": [
+        174,
+        1283
+      ],
+      "shots": [
+        8192,
+        8192
+      ],
+      "cz": 290,
+      "prob": [
+        0.021240234375,
+        0.1566162109375
+      ],
+      "twin": 0.03982683982683983,
+      "unclipped_percentile_interval": [
+        0.017857142857142856,
+        0.06255431974494502
+      ]
+    },
+    "Rung64_6q_SU2_Weak": {
+      "zeros": [
+        526,
+        594
+      ],
+      "shots": [
+        8192,
+        8192
+      ],
+      "cz": 454,
+      "prob": [
+        0.064208984375,
+        0.072509765625
+      ],
+      "twin": 0.8540772532188842,
+      "unclipped_percentile_interval": [
+        0.7352927170868347,
+        0.9875682562795772
+      ]
+    },
+    "Rung64_6q_SU3_Colour": {
+      "zeros": [
+        4527,
+        4620
+      ],
+      "shots": [
+        8192,
+        8192
+      ],
+      "cz": 78,
+      "prob": [
+        0.5526123046875,
+        0.56396484375
+      ],
+      "twin": 0.9792965271593945,
+      "unclipped_percentile_interval": [
+        0.9522459504592529,
+        1.007548221002338
+      ]
+    },
+    "Rung64_6q_U1_Hypercharge": {
+      "zeros": [
+        342,
+        313
+      ],
+      "shots": [
+        8192,
+        8192
+      ],
+      "cz": 612,
+      "prob": [
+        0.041748046875,
+        0.0382080078125
+      ],
+      "twin": 1.1567567567567567,
+      "unclipped_percentile_interval": [
+        0.900990099009901,
+        1.4909118127381598
+      ]
+    }
+  }
+}
