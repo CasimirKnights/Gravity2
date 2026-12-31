@@ -4,3 +4,7 @@
 *.toc
 .DS_Store
 __pycache__/
+.lake/
+*.olean
+*.olean.*
+*.ilean

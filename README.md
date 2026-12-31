@@ -79,9 +79,31 @@ The checker tests all 16,384 block relations. It also counts the whole and torn 
 
 The [technical review](audit/Gravity_2_Review.pdf) examines an earlier draft. Read it alongside the [response](audit/AUDIT_RESPONSE_AND_RECONCILIATION_20261227.md) and §§29–30 of the monograph. Those sections cover falsification tests, the cost of the choices in bits and the Lean 4 verification inventory.
 
-This repository includes the papers, their [figures](figures/), the [audit programs and results](audit/README.md) and selected Lean proofs. The theorem names and run IDs in the papers point into the wider research project. A full replay requires additional Lean sources, simulation inputs and raw hardware records.
-
 **I welcome independent attempts to break the result.** Does the phase boundary move when you change the box size or boundary conditions? Does the 1 + 3 split admit a different physical interpretation? Show me the first step where we disagree and give me enough of the calculation to repeat it.
+
+## Check the Lean proofs
+
+The [Gravity2 target](lakefile.toml) covers **57 Lean source files**. Start with the [four-block multiplication rule](Realization/Tenet/Generation/GenerationsAt256Right.lean), [the three-generation argument](gravity2_repair/Families.lean) or the [post-audit proofs](Realization/Tenet/GravityTwoV20Closures.lean). The [theorem index](audit/lean_references.csv) maps the reviewed paper to source files and declarations.
+
+The [file list](Gravity2.sha256) pins the 46 imported modules, seven [GravityTwo proofs](gravity2_repair/), four [review proofs](audit/README.md) and three project files. Check the exact source bytes from the repository root without running Lean.
+
+```sh
+shasum -a 256 -c Gravity2.sha256
+```
+
+The project uses [Lean 4.29.0-rc8](lean-toolchain) and [pinned dependencies](lake-manifest.json). In an existing checkout with the dependencies installed, check that every compiled module is current without recompiling anything.
+
+```sh
+lake build --no-build Gravity2
+```
+
+For a fresh checkout, fetch the Mathlib cache and check it before building the proofs. The cache helper itself may need to compile. The command stops if the Mathlib cache is incomplete.
+
+```sh
+lake exe cache get && lake build --no-build +Mathlib && lake build Gravity2
+```
+
+The [archived audit](audit/README.md) records an earlier workspace-wide check. Its inventory scripts, the separate Wilson bridge and the raw simulation and hardware runs are outside this build.
 
 ## Build the papers
 

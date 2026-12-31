@@ -1,0 +1,23 @@
+# Keep the package ID recorded in the original compiled module traces.
+name = "realization"
+defaultTargets = ["Gravity2"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "e960b84129b3caf423ecf0ea7409a8758a47012c"
+
+[[lean_lib]]
+name = "Gravity2"
+roots = ["Realization.Tenet", "gravity2_repair", "audit.BoundaryAudit", "audit.BoxAudit", "audit.ClockAudit", "audit.FrameAudit"]
+globs = [
+  "Realization.Tenet.+",
+  "gravity2_repair.+",
+  "audit.BoundaryAudit",
+  "audit.BoxAudit",
+  "audit.ClockAudit",
+  "audit.FrameAudit",
+]
