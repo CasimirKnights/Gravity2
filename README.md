@@ -114,4 +114,4 @@ latexmk -pdf -interaction=nonstopmode -halt-on-error \
   a_sphere_doubling.tex the_dark_cell.tex conformal_structure_of_matter_and_geometry.tex
 ```
 
-**Chris Forrester** · *Conformal Structure of Matter and Geometry: Weighing Unification, Photonic Dark Cells, and a 202-Doubling Horizon in Bits* · [Zenodo](https://zenodo.org/records/25757323) · [10.5281/zenodo.25757323](https://doi.org/10.5281/zenodo.25757323)
+**Chris Forrester** · *Conformal Structure of Matter and Geometry: Weighing Unification, Photonic Dark Cells, and a 202-Doubling Horizon in Bits* · [Zenodo, always the latest version](https://doi.org/10.5281/zenodo.25757322) · [v2.3](https://zenodo.org/records/25854640) · [v2.1](https://zenodo.org/records/25757323)
